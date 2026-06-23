@@ -1,0 +1,20 @@
+{
+  "concept_title": "Reactivation",
+  "core_definition": "Reactivation is the process of convincing past customers to buy from you again.",
+  "underlying_mechanism": "Reactivation is a quicker, simpler and more effective way of increasing revenue than attracting new customers, because those who are reactivated already know you and trust you. Your cost of customer acquisition is extremely low. Reactivation works better if you have Permission from your customers to follow up. Reactivation is a great strategy to go back to every now and then to increase revenue. Your old customers already know and trust you, and they're aware of the value you provide. You have their information — you don't have to find them. Most Point-of-Sale (POS) systems keep track of customer data; it's relatively simple to extract a list of customers who haven't purchased from you in a while, then present them a Reactivation offer.",
+  "concrete_examples": [
+    "Netflix: If you cancel a Netflix subscription, three to six months later you'll receive a postcard and/or e-mail invitation with an offer to re-subscribe at a reduced rate. If you don't reply, they'll send another a few months later with a different offer, continuing until you re-subscribe or request removal."
+  ],
+  "diagnostic_questions": [
+    "How long has it been since you've presented an offer to your customers?",
+    "How can you convince your previous customers to purchase from you once again?"
+  ],
+  "system_dependencies": [
+    "Three Universal Currencies",
+    "Three Dimensions of Negotiation",
+    "Pricing Uncertainty Principle",
+    "Permission",
+    "Lifetime Value",
+    "Allowable Acquisition Cost"
+  ]
+}

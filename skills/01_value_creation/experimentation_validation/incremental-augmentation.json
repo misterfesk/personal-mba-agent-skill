@@ -1,0 +1,17 @@
+{
+  "concept_title": "Incremental Augmentation",
+  "core_definition": "Incremental Augmentation is the process of using the Iteration Cycle to add new benefits to an existing offer.",
+  "underlying_mechanism": "Once your Minimum Viable Offer is selling and you've proven that your Critical Assumptions are valid, you're not finished. If you're committed to making your offer as good as it can be, you'll need to keep making small changes that improve the offer to stay competitive and attract more customers. Incremental Augmentation is the process of using the Iteration Cycle to add new benefits to an existing offer. The process is simple: keep making and testing additions to the core offer, continue doing what works, and stop doing what doesn't. Incremental Augmentation helps you improve your offering while minimizing the risk that any single iteration will fail catastrophically. By making and testing changes quickly and incrementally, you can continually improve your offer without betting the farm, helping you create even more value for your customers over time. Keep in mind that Incremental Augmentation can only take you so far — to enter a new market or change the game, you may need to create something completely new and start over with a new prototype.",
+  "concrete_examples": [
+    "Customizing cars: Starting with a stock car, the 'tuner' steadily replaces and upgrades parts — a better engine, spoiler, tinted windows, and chrome hubcaps. The intent of every change is to make the car just a little bit better until it's the best it can be."
+  ],
+  "diagnostic_questions": [
+    "Have you planned for post-launch iteration?",
+    "What features can you eliminate from your Minimum Viable Offer that you can add later, once you've validated your CIAs?"
+  ],
+  "system_dependencies": [
+    "Minimum Viable Offer",
+    "Field Testing",
+    "Feedback"
+  ]
+}

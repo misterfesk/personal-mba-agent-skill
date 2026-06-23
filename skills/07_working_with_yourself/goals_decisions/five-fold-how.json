@@ -1,0 +1,18 @@
+{
+  "concept_title": "Five-Fold How Technique",
+  "core_definition": "The 'Five-Fold How' Technique?",
+  "underlying_mechanism": "The 'Five-Fold How'\n\nAfter applying the Five-Fold Why, you'll probably discover that what you actually want is quite different from what you thought you wanted. Now that you've identified the root cause of your original goals, it's time to figure out how to get what you actually want.\n\nThe Five-Fold How is a way to connect your core desires to physical actions.",
+  "concrete_examples": [
+    "After applying the Five-Fold Why, you'll probably discover that what you actually want is quite different from what you thought you wanted. Now that you've identified the root cause of your original goals, it's time to figure out how to get what you ",
+    "The Five-Fold How is a way to connect your core desires to physical actions."
+  ],
+  "diagnostic_questions": [
+    "What's necessary to achieve your desired end state?",
+    "Can you apply recursive approximation to break that destination down into small, immediate actions?"
+  ],
+  "system_dependencies": [
+    "Five-Fold Why",
+    "Next Action",
+    "Habits"
+  ]
+}

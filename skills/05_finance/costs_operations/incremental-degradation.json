@@ -1,0 +1,22 @@
+{
+  "concept_title": "Incremental Degradation",
+  "core_definition": "Incremental Degradation is the process of making a business offer worse and worse by trying to cut costs. Saving money doesn't help if you need to lower the quality of your offering to do it.",
+  "underlying_mechanism": "Cost saving measures Accumulate over time and end up having an impact on quality. Cutting costs can help increase Profit Margins, but it usually comes at a steep price. Creating and delivering value will always cost at least some amount of money, so there is a lower bound on how much you can cut costs before the cuts begin to diminish the value you provide. Diminishing Returns always kick in. Creating and delivering more value is a much better way to enhance your bottom line — you can never spend less than nothing, but there's no upper bound on the amount of value you can provide.",
+  "concrete_examples": [
+    "Mass-market chocolate manufacturers replaced high-quality cocoa beans with cheaper beans, then replaced cocoa butter with vegetable oils — so much that regulators wouldn't allow them to call it 'milk chocolate' anymore. They added more emulsifiers and preservatives. Eventually, the Accumulated effects undermined taste and quality. Now you can buy 'premium' versions with the original high-quality ingredients.",
+    "Finance and accounting execs get their 'bean counting' reputations from focusing primarily on cutting costs — reducing expenses to make an offer more profitable.",
+    "Control your costs, but remember why your customers are buying from you in the first place."
+  ],
+  "diagnostic_questions": [
+    "Are you trying to cost-save your way to profitability?",
+    "Are the small changes you're making degrading the value you're providing?",
+    "If you have to reduce costs, can you do so in a way that minimizes the impact to your offer's quality?"
+  ],
+  "system_dependencies": [
+    "Profit Margin — cost cutting aims to improve margins",
+    "Quality — the primary casualty of cost cutting",
+    "Accumulation — small degradations compound over time",
+    "Diminishing Returns — cost cutting has diminishing benefits",
+    "Value Creation — creating more value is a better strategy than cutting costs"
+  ]
+}

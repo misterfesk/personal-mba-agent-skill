@@ -1,0 +1,13 @@
+{
+  "concept_title": "Constraint",
+  "core_definition": "A system's performance is limited by the availability of critical input. Eliminate the _Constraint_ and performance will improve. Goldratt's five steps to alleviate a Constraint: 1. Identification: find the limiting factor. 2. Exploitation: make sure resources related to the Constraint aren't wasted. 3. Subordination: redesign the system to support the Constraint. 4. Elevation: permanently increase the capacity of the Constraint. 5. Re-evaluation: after making a change, reevaluate to find the new Constraint. The more quickly you move through these steps, the more your system's Throughput will improve.",
+  "underlying_mechanism": "The performance of a system is always limited by the availability of a critical input.",
+  "concrete_examples": [
+    "If you can identify the constraint and alleviate it, it's possible to increase the Throughput of the system."
+  ],
+  "diagnostic_questions": [
+    "What constraints are holding back the successful operation of the system?",
+    "What can you do to eliminate or alleviate the limiting constraint?"
+  ],
+  "system_dependencies": []
+}

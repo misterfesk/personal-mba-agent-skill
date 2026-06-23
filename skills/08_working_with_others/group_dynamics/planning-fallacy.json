@@ -1,0 +1,14 @@
+{
+  "concept_title": "The Planning Fallacy",
+  "core_definition": "The 'Planning Fallacy'?",
+  "underlying_mechanism": "The 'Planning Fallacy'\n\nPeople are consistently and uniformly horrendous at planning. As uncomfortable as this sounds, any plan created by even the most intelligent and skilled CEO or project manager is very likely to be grossly inaccurate.\n\nAs Jason Fried and David Heinemeir Hannson memorably quip in their book _Rework_, \"Planning is guessing.\"",
+  "concrete_examples": [
+    "People are consistently and uniformly horrendous at planning. As uncomfortable as this sounds, any plan created by even the most intelligent and skilled CEO or project manager is very likely to be grossly inaccurate.",
+    "As Jason Fried and David Heinemeir Hannson memorably quip in their book _Rework_, \"Planning is guessing.\""
+  ],
+  "diagnostic_questions": [
+    "*   Do you consistently rely on plans in your work?",
+    "*   Do you value the plans for the thought process required to make them, or do you rely on them to provide an illusion of certainty that doesn't really exist?"
+  ],
+  "system_dependencies": []
+}

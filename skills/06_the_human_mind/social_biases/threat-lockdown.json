@@ -1,0 +1,18 @@
+{
+  "concept_title": "Threat Lockdown",
+  "core_definition": "_Threat Lockdown_ is a protective mode your mind and body enter to defend against an external threat. Your body comes out of protective mode only once you're sure there's no longer a threat.",
+  "underlying_mechanism": "You're asleep when something goes bump in the night. Immediately you're alert - heart rate increases, pupils dilate, stress hormones flood your system. Your mind prepares to fight, flee, or freeze.",
+  "concrete_examples": [
+    "Threat Lockdown is a protective mode that makes it difficult to do anything other than fixate on the threat. Ancient threats were acute; modern threats are chronic. The stock market crash of 2008 sparked panic even among those not directly affected."
+  ],
+  "diagnostic_questions": [
+    "Are you experiencing threat lockdown right now?",
+    "How quickly do you notice when you're experiencing lockdown?",
+    "What strategies do you use to come out of threat lockdown quickly?"
+  ],
+  "system_dependencies": [
+    "loss-aversion",
+    "cognitive-scope-limitation",
+    "performance-requirements"
+  ]
+}

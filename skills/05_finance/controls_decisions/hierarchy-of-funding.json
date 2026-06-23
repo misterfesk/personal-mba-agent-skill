@@ -1,0 +1,29 @@
+{
+  "concept_title": "Hierarchy of Funding",
+  "core_definition": "If your business needs to buy equipment or hire employees, chances are you require Funding. The Hierarchy of Funding describes various methods of obtaining funding. In order to acquire Funding, it's often necessary to give up control. The higher you climb, the more funding you get and the more control you give up: Personal Cash, Personal Credit, Personal Loan, Unsecured Loan, Secured Loan, Bond, Receivable Financing, Angel Capital, Venture Capital, Public Stock Offering.",
+  "underlying_mechanism": "The Hierarchy of Funding arranges funding sources by how much control you must give up to obtain them. The more control you have to give up, the less attractive the funding. Personal Cash requires giving up no control, while Public Stock Offering requires giving up significant control to shareholders. The hierarchy helps entrepreneurs choose the least costly form of funding for their needs.",
+  "concrete_examples": [
+    "Personal Cash — using your own savings, no control given up",
+    "Personal Credit — using personal credit cards or lines of credit",
+    "Personal Loan — borrowing from a bank or individual based on personal creditworthiness",
+    "Unsecured Loan — borrowing without collateral, higher interest",
+    "Secured Loan — borrowing with collateral (e.g., equipment, property)",
+    "Bond — selling debt instruments to investors",
+    "Receivable Financing — borrowing against accounts receivable",
+    "Angel Capital — investment from wealthy individuals in exchange for equity",
+    "Venture Capital — professional investment firms in exchange for significant equity and control",
+    "Public Stock Offering — selling shares to the public, maximum dilution of control"
+  ],
+  "diagnostic_questions": [
+    "What form of funding does your business need, and how much control are you willing to give up?",
+    "Can you bootstrap further before moving up the hierarchy?",
+    "Is the funding you're pursuing worth the control you'll have to surrender?"
+  ],
+  "system_dependencies": [
+    "Bootstrapping — building a business without outside funding",
+    "Funding — capital needed to operate and grow a business",
+    "Control — the ability to make decisions about the business",
+    "Debt — borrowed money that must be repaid",
+    "Equity — ownership shares in the business"
+  ]
+}

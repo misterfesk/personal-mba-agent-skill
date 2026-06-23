@@ -1,0 +1,15 @@
+{
+  "concept_title": "Tradeoffs",
+  "core_definition": "A Tradeoff is a decision that places higher value on one of several competing options. You can't do everything, resources are limited.",
+  "underlying_mechanism": "We live in a world where time, energy, and resources are finite. There are only 24 hours in a day, you only have so much available energy, and at any given time there's an upper limit on the amount of money you're able to spend. Every minute of every day, you and the people around you are making Tradeoffs. Some are economic (which pair of pants to purchase), some are temporal (visit with friends or go to a movie), some are effort-based (go to the team meeting or complete the TPS report). Predicting how people will make certain Tradeoffs is tricky — values change quickly given the environment and context. Values are preferences — how much we want, desire, or place importance on a particular object, quality, or state of being versus another. When making decisions about what to include in your offering, it pays to look for Patterns — how specific groups of people tend to value some characteristic in a certain context. The decisions you make will never make everyone equally happy, but by paying attention to patterns in what your customers value, you'll be able to focus on improving your offering for most of your potential customers most of the time.",
+  "concrete_examples": [],
+  "diagnostic_questions": [
+    "What are some of the potential tradeoffs your customers are facing when they evaluate your offer?",
+    "Where do these tradeoffs come from?"
+  ],
+  "system_dependencies": [
+    "Alternatives",
+    "Economic Values",
+    "Audience Aggregation"
+  ]
+}

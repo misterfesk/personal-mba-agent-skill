@@ -1,0 +1,23 @@
+{
+  "concept_title": "Buffer",
+  "core_definition": "A Buffer is a third party empowered to negotiate on your behalf. Agents, attorneys, etc. are all examples of Buffers.",
+  "underlying_mechanism": "Depending on the agreement, your Buffer's priorities may be very different from your own. Be mindful of Incentive-Caused Bias. If possible, work with a Buffer who is willing to accept a flat fee. Their interests will be more aligned with yours when they are paid no matter what happens. Don't let your buffer replace your own judgment. Don't give total control of your decisions or resources to your Buffer. Buffers can also be useful in order to add some time or space to a high-intensity negotiation. Being able to say 'I need to discuss this with my agent/accountant/attorney' before giving final approval on a deal is a valuable check-step that prevents hasty or unwise decisions.",
+  "concrete_examples": [
+    "Professional athletes typically enlist the help of both an agent and an attorney when negotiating a contract.",
+    "Real estate agents act as a buffer between the seller of a property and potential purchasers. Agents are typically compensated on a commission basis, so their first priority is to complete a deal — any deal — regardless of whether or not it's actually a good deal for the buyer.",
+    "Many unwary investors have found their savings depleted by giving carte blanche control to 'investment professionals' who are compensated every time a security is bought or sold. By 'churning' the account, the broker is legally able to rack up thousands of dollars in unnecessary fees."
+  ],
+  "diagnostic_questions": [
+    "Does this negotiation situation call for a buffer?",
+    "If so, are your buffer's incentives closely aligned with your own?"
+  ],
+  "system_dependencies": [
+    "Three Dimensions of Negotiation",
+    "Persuasion Resistance",
+    "Value-Based Selling",
+    "Incentive-Caused Bias",
+    "Common Ground",
+    "Transaction",
+    "Agency"
+  ]
+}

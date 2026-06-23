@@ -1,0 +1,21 @@
+{
+  "concept_title": "Value Capture",
+  "core_definition": "Value Capture is the process of retaining some percentage of the value provided in every Transaction. The more value you capture, the less attractive your offer becomes.",
+  "underlying_mechanism": "Every business must capture some percentage of the value it creates in the form of revenue as Profit. There are two dominant philosophies: Maximization (business should attempt to capture as much value as possible, taught in most business schools) and Minimization (businesses should capture as little value as possible, as long as the business remains Sufficient). People buy because they believe they're getting more value in the Transaction than they're spending. Capture too much, and prospects won't bother purchasing. When a business tries to maximize revenue by 'nickel-and-diming' their customers, customers flee.",
+  "concrete_examples": [
+    "If you offer another business something that allows them to bring in $1 million of additional revenue and you charge $100,000, you're capturing 10% of the value created by the transaction.",
+    "Spending $999,999 in order to make a million — it may be rational (you'd be $1 ahead), but most people won't bother.",
+    "Movies are great, but would you pay $5,000 for two hours of entertainment?"
+  ],
+  "diagnostic_questions": [
+    "How much value are you currently capturing from each transaction?",
+    "Are you trying to capture too little, or too much?"
+  ],
+  "system_dependencies": [
+    "Transaction — the exchange where value is captured",
+    "Revenue — the money collected as captured value",
+    "Profit — the retained earnings after expenses",
+    "Sufficiency — the minimum needed to sustain operations",
+    "Customer Perception — how customers perceive the value exchange"
+  ]
+}

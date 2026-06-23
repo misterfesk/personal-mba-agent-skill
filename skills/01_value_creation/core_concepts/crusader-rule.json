@@ -1,0 +1,19 @@
+{
+  "concept_title": "The Crusader Rule",
+  "core_definition": "There's a huge difference between an interesting idea and a solid business. Evaluate new business ideas objectively before committing. Side projects are valuable as long as you don't count on them for reliable income \u2014 but you have to be able to pay the bills.",
+  "underlying_mechanism": "When you find an idea so fascinating it's hard to think objectively \u2014 the 'calling' feeling \u2014 it's easy to forget that an interesting idea \u2260 a solid business. Some ideas don't have enough of a market to support a business, and that's okay. Side projects help expand knowledge, improve skills, and experiment. Pursue side projects freely once financial bases are covered. Before launching a business: do a thorough evaluation using the 10 Ways to Evaluate a Market. If finding objectivity difficult, find a trusted colleague or adviser. Test as quickly and inexpensively as possible before fully committing. A few hours in evaluation can prevent months or years of frustration.",
+  "concrete_examples": [
+    "An idea that feels like a 'calling' \u2014 heavenly trumpets, stars aligning \u2014 but lacks a viable market",
+    "Side projects that don't reliably produce income but expand knowledge and skills",
+    "Getting a trusted adviser to evaluate objectively when you can't"
+  ],
+  "diagnostic_questions": [
+    "Is your idea really a viable business, or would it make a better side project?",
+    "Are you prone to getting excited about a new idea without evaluating how attractive it really is?"
+  ],
+  "system_dependencies": [
+    "The Mercenary Rule",
+    "12 Standard Forms of Value",
+    "Economic Values"
+  ]
+}

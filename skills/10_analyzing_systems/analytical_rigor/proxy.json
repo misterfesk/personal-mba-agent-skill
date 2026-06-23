@@ -1,0 +1,24 @@
+{
+  "concept_title": "Proxy (Measurement)",
+  "core_definition": "A Proxy measures one quantity by measuring something else. The closer the Proxy to the related subject, the more accurate. Proxies can help measure the immeasurable, but you have to make sure the Proxy is highly Correlated with the subject of interest.",
+  "underlying_mechanism": "When direct measurement is impossible, a proxy provides an indirect measurement that is highly correlated with the target quantity. The better the correlation, the better the proxy. Proxies can be misleading if they seem to measure one thing but actually measure something else.",
+  "concrete_examples": [
+    "Votes are used as a proxy to measure the 'will of the people'\u2014direct brain scans of every citizen are impossible.",
+    "Scientists measure the sun's temperature via proxies like the wavelength of electromagnetic rays.",
+    "Tracking mouse cursor position as a proxy for attention\u201484% correlation with eye gaze, per Carnegie Mellon research.",
+    "Lines of code as a proxy for programmer productivity is often misleading\u2014more code can be a sign of inefficiency."
+  ],
+  "diagnostic_questions": [
+    "If you're having trouble measuring something, could you measure something else that's related to it?",
+    "What proxies could you potentially use to triangulate into a better understanding of your subject?"
+  ],
+  "system_dependencies": [
+    "Norms",
+    "Segmentation",
+    "Tolerance",
+    "Correlation and Causation",
+    "Next Best Alternative",
+    "Attention",
+    "Key Performance Indicator"
+  ]
+}

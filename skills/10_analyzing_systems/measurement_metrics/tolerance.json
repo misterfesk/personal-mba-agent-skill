@@ -1,0 +1,22 @@
+{
+  "concept_title": "Tolerance (Systems)",
+  "core_definition": "A Tolerance is an acceptable level of 'normal' error in a system. Within a given range of measurements, the system is performing as intended. As long as errors don't exceed a certain threshold, urgent intervention is not required.",
+  "underlying_mechanism": "Perfection is impossible\u2014100% reliability is a pipe dream. Tolerances can be 'tight' (little room for error, common for critical components) or 'loose' (significant room for error, common when small mistakes produce no major repercussions). The more reliability needed, the more the system costs. Service Level Agreements (SLAs) formalize tolerances with compensation clauses for errors exceeding thresholds.",
+  "concrete_examples": [
+    "A business website that goes down occasionally\u2014'make sure our website never goes down' is not realistic. Normal Accidents are a fact of life.",
+    "'Five nines' reliability (99.999%) means the system produces intended results almost all the time, but is extremely expensive to achieve.",
+    "An SLA that promises to compensate customers if errors exceed a certain threshold."
+  ],
+  "diagnostic_questions": [
+    "How tight are your current Tolerances?",
+    "Which parts of your system would benefit from tight Tolerances?",
+    "What can you do to work toward tighter Tolerances for the critical parts of the system over time?"
+  ],
+  "system_dependencies": [
+    "Normal Accidents",
+    "Garbage In Garbage Out",
+    "Analytical Honesty",
+    "Key Performance Indicator",
+    "Measurement"
+  ]
+}

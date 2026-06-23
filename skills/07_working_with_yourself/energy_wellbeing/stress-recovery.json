@@ -1,0 +1,18 @@
+{
+  "concept_title": "Stress and Recovery",
+  "core_definition": "It's helpful to learn your breaking point: know how much you're capable of doing before burning out. Paying attention to Stress and Recovery is the how you make sure that you don't have more on your plate than you can handle.",
+  "underlying_mechanism": "'Stress and Recovery'\n\nDuring my last quarter of college-around the time I created the Personal MBA-I pushed myself to the breaking point.\n\nBy the last two weeks of the quarter, I was an absolute wreck: sleep-deprived, exhausted, and stressed beyond belief - my Gas Tank was completely empty.",
+  "concrete_examples": [
+    "During my last quarter of college-around the time I created the Personal MBA-I pushed myself to the breaking point.",
+    "By the last two weeks of the quarter, I was an absolute wreck: sleep-deprived, exhausted, and stressed beyond belief - my Gas Tank was completely empty."
+  ],
+  "diagnostic_questions": [
+    "Have you ever reached your breaking point? What did you learn?",
+    "Are you setting aside enough time for rest and recovery?"
+  ],
+  "system_dependencies": [
+    "Energy Cycles",
+    "Testing",
+    "Mystique"
+  ]
+}

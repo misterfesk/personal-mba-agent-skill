@@ -1,0 +1,18 @@
+{
+  "concept_title": "Mystique",
+  "core_definition": "Mystique is powerful: it makes things with a little mystery appear more attractive than what they really are. It's easy to like the idea of doing something. It's different to like actually doing it.",
+  "underlying_mechanism": "'Mystique'\n\nThere's a big difference between liking the idea of being/doing something and liking the actual being/doing.\n\nIt's easy to like the idea of being the CEO of a Fortune 50. It's harder to like the hours, the responsibility, and the pressure.",
+  "concrete_examples": [
+    "There's a big difference between liking the idea of being/doing something and liking the actual being/doing.",
+    "It's easy to like the idea of being the CEO of a Fortune 50. It's harder to like the hours, the responsibility, and the pressure."
+  ],
+  "diagnostic_questions": [
+    "How well do you understand the reality and the tradeoffs behind what you want?",
+    "Are you willing to pay the price for what you want?"
+  ],
+  "system_dependencies": [
+    "Testing",
+    "Hedonic Treadmill",
+    "Locus Of Control"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "concept_title": "Qualification (Marketing)",
+  "core_definition": "Qualification is the process of determining whether or not a prospect is a good customer before they purchase from you. Qualification helps to avoid wasting time and energy on customers that aren't a good fit. Not every customer is a good customer.",
+  "underlying_mechanism": "It's often wise to turn away paying customers — customers that require more time, energy, attention, or risk than they're worth aren't worth attracting. By evaluating a prospect before they buy, you minimize the chance of wasting time on a bad fit. Progressive Insurance is a prime example: they ask 6 questions (car type, own/lease, ZIP, married, college, accidents) and use database lookups to determine if you're the type they want to insure and at what price. If not, they actively encourage you to buy from competitors. The more clearly you define your ideal customer, the better you can screen out bad prospects.",
+  "concrete_examples": [
+    "Progressive Insurance: When you request a quote online, they ask 6 qualifying questions and cross-reference databases. If you're a 'good risk' (likely to drive safely, few accidents), they quote you. If you're a 'bad risk,' they actively tell you to purchase from a competitor — funneling bad risks to competitors maximizes their profitability by collecting premiums from safe drivers while avoiding claims from risky ones."
+  ],
+  "diagnostic_questions": [
+    "What can you do to disqualify the prospects you don't want as quickly as possible?",
+    "What characteristics are you looking for in your ideal customer, and how might you look for them in advance?"
+  ],
+  "system_dependencies": [
+    "End Result",
+    "Point Of Market Entry",
+    "Framing"
+  ]
+}

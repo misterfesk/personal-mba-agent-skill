@@ -1,0 +1,21 @@
+{
+  "concept_title": "Core Human Drives",
+  "core_definition": "Five Core Human Drives influence human behavior: Drive to Acquire (collect material/immaterial things), Drive to Bond (feel loved and valued in relationships), Drive to Learn (satisfy curiosity), Drive to Defend (protect self, loved ones, property), and Drive to Feel (desire for emotional/sensory experiences). Whenever a group has an unmet drive, a market forms to satisfy it.",
+  "underlying_mechanism": "Based on Lawrence and Nohria's framework (with Kaufman adding the 5th drive): (1) Drive to Acquire \u2014 desire for physical objects, status, power, influence \u2192 businesses: retail, investment, political consulting; (2) Drive to Bond \u2014 desire for valued relationships \u2192 businesses: restaurants, conferences, dating services; (3) Drive to Learn \u2014 desire to satisfy curiosity \u2192 businesses: education, publishing, training; (4) Drive to Defend \u2014 desire to protect \u2192 businesses: security systems, insurance, legal services; (5) Drive to Feel \u2014 desire for sensory/emotional experiences \u2192 businesses: restaurants, movies, games, concerts. Underlying basis: ERG theory (Alderfer's refinement of Maslow's Hierarchy) \u2014 people seek Existence \u2192 Relatedness \u2192 Growth in that order. The more drives your offer connects with, the more attractive it becomes. All successful businesses sell some combination of money, status, power, love, knowledge, protection, pleasure, and excitement.",
+  "concrete_examples": [
+    "Drive to Acquire: retailers, investment brokerages, political consulting \u2014 companies promising wealth, fame, influence, power",
+    "Drive to Bond: restaurants, conferences, dating services \u2014 companies promising attractiveness, popularity, high regard",
+    "Drive to Learn: academic programs, book publishers, training workshops \u2014 companies promising knowledge, competence",
+    "Drive to Defend: home alarm systems, insurance, martial arts, legal services \u2014 companies promising safety, problem elimination",
+    "Drive to Feel: movies, games, concerts, sporting events \u2014 companies promising pleasure, thrills, anticipation"
+  ],
+  "diagnostic_questions": [
+    "What core human drives does your offer connect with?",
+    "How can you potentially connect it with other drives?"
+  ],
+  "system_dependencies": [
+    "The Iron Law of the Market",
+    "Status Seeking",
+    "Incremental Augmentation"
+  ]
+}

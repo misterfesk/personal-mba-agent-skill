@@ -1,0 +1,20 @@
+{
+  "concept_title": "Time Value of Money",
+  "core_definition": "A dollar today is worth more than a dollar tomorrow. Calculating the Time Value of Money is a way of making choices when dealing with Opportunity Costs. The more profitable options you have to invest that dollar, the more valuable it is.",
+  "underlying_mechanism": "Having the money now means you can spend it now, or invest it now. A million dollars invested at a Compounding interest rate of 5% will be $1,276,281.56 five years from now. Time Value of Money was first explained in the early 16th century by Spanish theologian Martin de Azpilcueta.",
+  "concrete_examples": [
+    "Would you rather have a million dollars today, or a million dollars five years from now? The answer is obvious: having the money now means you can spend it now, or invest it now.",
+    "A million dollars invested at a Compounding interest rate of 5% will be $1,276,281.56 five years from now.",
+    "It can help you figure out the maximum you should be willing to pay for a business that earns $200,000 in profit each year. Assuming 5% interest, no growth, and 10 years, the present value is $1,544,347."
+  ],
+  "diagnostic_questions": [
+    "Would you rather have a certain amount of money today or the same amount in the future?",
+    "What is the present value of future earnings given a reasonable interest rate assumption?"
+  ],
+  "system_dependencies": [
+    "Opportunity Cost — what you give up by waiting for money",
+    "Compounding — the accumulation of gains over time",
+    "Present Value — the current value of future money",
+    "Discount Rate — the interest rate used to calculate present value"
+  ]
+}

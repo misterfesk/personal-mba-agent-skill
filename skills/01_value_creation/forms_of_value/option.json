@@ -1,0 +1,19 @@
+{
+  "concept_title": "Option",
+  "core_definition": "An Option is the ability to take a predefined action for a fixed period of time in exchange for a fee. Options allow the purchaser the ability to take an action without requiring them to do so. Flexibility is one of the 3 Universal Currencies.",
+  "underlying_mechanism": "To provide value via Options: (1) Identify some action people might want to take in the future; (2) Offer potential buyers the right to take that action before a specified deadline; (3) Convince potential buyers that the option is worth the asking price; (4) Enforce the specified deadline on taking action. Options are often used to keep specific courses of action open for a period before another transaction takes place. Often an overlooked form of value \u2014 find a way to give people more flexibility and you may discover a viable business model.",
+  "concrete_examples": [
+    "Movie/concert tickets: purchase the right to occupy a seat at a specific time \u2014 you have the ability but not the obligation to attend",
+    "Coupons, retainers, licensing rights",
+    "Apartment deposit: Kelsey and Josh put a deposit on an apartment they hadn't seen in person before moving from New York to Colorado. The deposit ensured the landlord wouldn't rent to someone else before they moved. If they decided not to move forward, the landlord would keep the deposit. Once the rental agreement was signed, the deposit became a standard security deposit. The option was beneficial for both parties."
+  ],
+  "diagnostic_questions": [
+    "Does delivering value via offering options make sense for your business idea?",
+    "If so, what do you need to plan for to make it successful?"
+  ],
+  "system_dependencies": [
+    "Insurance",
+    "Capital",
+    "12 Standard Forms of Value"
+  ]
+}

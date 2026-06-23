@@ -1,0 +1,25 @@
+{
+  "concept_title": "Predictability",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/predictability/",
+  "core_definition": "Predictability means providing exactly what the customer expects. Unexpected surprises are only good as long as you provide what the customer is looking for. Predictability increases the perceived quality of your offering.",
+  "underlying_mechanism": "Three factors influence predictability: Uniformity (delivering the same characteristics every time), Consistency (delivering the same value over time), and Reliability (being able to count on delivery without error or delay). Improving any of these factors increases the perceived quality of the offer and strengthens reputation.",
+  "concrete_examples": [
+    "Shira Sons Painting: Two brothers broke into competitive contracting by being absolutely predictable — they do great work every time, deliver on schedule, and are always pleasant. Result: booked solid in a soft market.",
+    "Coca-Cola: Product uniformity ensures every can tastes the same worldwide; even 1% defect rate on flat soda would destroy trust.",
+    "New Coke (1985): Failed because it violated consistency — customers expected Coke to taste a certain way.",
+    "Microsoft Windows: System crashes are the #1 user complaint — unreliability destroys user satisfaction."
+  ],
+  "diagnostic_questions": [
+    "How consistent is the value you're offering to your customers?",
+    "How reliable is your offering?",
+    "How can you ensure every paying customer receives the value they paid for at the same high standard?"
+  ],
+  "system_dependencies": [
+    "Expectation Effect",
+    "Throughput",
+    "Distribution Channel",
+    "Reputation",
+    "Quality"
+  ]
+}

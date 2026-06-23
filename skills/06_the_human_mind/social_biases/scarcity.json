@@ -1,0 +1,18 @@
+{
+  "concept_title": "Scarcity",
+  "core_definition": "_Scarcity_ encourages people to act quickly. If people think they may lose the chance to acquire what you offer, they may take the risk. Loss Aversion ensures that the possibility of losing feels bad enough to prompt action now.",
+  "underlying_mechanism": "Due to Conservation of Energy, people tend to \"do things later\" unless there's a compelling reason to act immediately. Scarcity encourages quick decisions.",
+  "concrete_examples": [
+    "Due to Conservation of Energy, people tend to \"do things later\" unless there's a compelling reason to act immediately. Scarcity encourages quick decisions.",
+    "Scarcity naturally overcomes our tendency to conserve - if you want something scarce, you can't afford to wait. Ways to create scarcity: limited quantities, price increases, price decreases ending, deadlines. Artificial scarcity can backfire."
+  ],
+  "diagnostic_questions": [
+    "Does your offer have an element of scarcity?",
+    "If not, what limited time or quantity option could you add to make it more appealing?"
+  ],
+  "system_dependencies": [
+    "contrast",
+    "novelty",
+    "interpretation--reinterpretation"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "concept_title": "Habits",
+  "core_definition": "Habits are regular actions that support us. Due to the power of Accumulation, habits can add up to huge results over time.",
+  "underlying_mechanism": "'Habits'\n\nWhat about things we want to do on a daily basis, like exercising? Is that a goal, or a state of being? Neither, actually.\n\nHabits are regular actions that support us.",
+  "concrete_examples": [
+    "Habits typically require Willpower to create.",
+    "Instead of relying on your mind to remember to take your vitamins in the middle of the day, you can use brushing your teeth in the morning or evening as a reminder."
+  ],
+  "diagnostic_questions": [
+    "What productive habits have you already installed?",
+    "What habits, if you installed them, would produce positive results in your life?",
+    "Are there any triggers or structural changes you could use to make installing the habit easier?"
+  ],
+  "system_dependencies": [
+    "States Of Being",
+    "Goals",
+    "Priming"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "concept_title": "Economic Values",
+  "core_definition": "There are nine common Economic Values that people consider when evaluating a potential purchase: efficiency, speed, reliability, ease of use, flexibility, status, aesthetic appeal, emotion, and cost.",
+  "underlying_mechanism": "Every time your customers purchase from you, they're deciding that they value what you have to offer more than they value anything else their money could buy at that moment. Assuming the promised benefits of the offering are appealing, there are nine common Economic Values that people typically consider: (1) Efficacy — how well does it work? (2) Speed — how quickly does it work? (3) Reliability — can I depend on it to do what I want? (4) Ease of Use — how much effort does it require? (5) Flexibility — how many things does it do? (6) Status — how does this affect the way others perceive me? (7) Aesthetic Appeal — how attractive or otherwise aesthetically pleasing is it? (8) Emotion — how does it make me feel? (9) Cost — how much do I have to give up to get this? In the book Trade-Off: Why Some Things Catch On, and Others Don't, Kevin Maney discusses these values in terms of two primary characteristics: convenience and fidelity. Things that are quick, reliable, easy, and flexible are convenient. Things that offer quality, status, aesthetic appeal, or emotional impact are high fidelity. Almost every improvement you make to an offer can be thought of in terms of improving either convenience or fidelity. It's incredibly difficult to optimize for both simultaneously, so the most successful offerings try to provide the most convenience or fidelity among all competing offerings.",
+  "concrete_examples": [
+    "Pizzeria Uno in Chicago is high fidelity; Domino's home delivery is convenient. Pizzeria Uno benefits more from making the dining experience remarkable, while Domino's benefits more from delivering decent pizza as fast as possible.",
+    "Old Navy, Banana Republic, and Gap are owned by the same company, Gap Inc. Old Navy emphasizes functionality (efficacy) and low cost. Gap emphasizes style and fashion at a moderate cost. Banana Republic emphasizes aesthetics and status at a premium cost. Each line has its own identity and appeals to a different type of potential customer."
+  ],
+  "diagnostic_questions": [
+    "What values could you emphasize for your offering?",
+    "Is your offering optimized for fidelity or convenience, or are you trying to be all things to all people?"
+  ],
+  "system_dependencies": [
+    "Trade-offs",
+    "Relative Importance Testing",
+    "Hassle Premium"
+  ]
+}

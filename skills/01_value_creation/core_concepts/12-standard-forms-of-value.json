@@ -1,0 +1,15 @@
+{
+  "concept_title": "12 Standard Forms of Value",
+  "core_definition": "To provide value another person is willing to pay for, it must take one of 12 standard forms: Product, Service, Shared Resource, Subscription, Resale, Lease, Agency, Audience Aggregation, Loan, Option, Insurance, Capital.",
+  "concrete_examples": [],
+  "diagnostic_questions": [
+    "Which forms of value make the most sense for your market?",
+    "Are there any forms of value you haven't yet considered for your market? What might those offers look like?"
+  ],
+  "system_dependencies": [
+    "Product",
+    "Service",
+    "Shared Resource"
+  ],
+  "underlying_mechanism": "The 12 forms: (1) Product \u2014 create a single tangible item/entity, sell and deliver for more than cost; (2) Service \u2014 provide help/assistance, charge fee for benefits rendered; (3) Shared Resource \u2014 create durable asset usable by many, charge for access; (4) Subscription \u2014 offer ongoing benefit, charge recurring fee; (5) Resale \u2014 acquire from wholesaler, sell to retail buyer at higher price; (6) Lease \u2014 acquire asset, allow another to use for defined time for fee; (7) Agency \u2014 market/sell asset you don't own on behalf of third party, collect percentage; (8) Audience Aggregation \u2014 get attention of group with certain characteristics, sell access via advertising; (9) Loan \u2014 lend money, collect payments over time equal to principal + interest; (10) Option \u2014 offer ability to take pre-defined action for fixed period for fee; (11) Insurance \u2014 take on risk of specific bad event for policy holder in exchange for payments, pay claims only when bad thing happens; (12) Capital \u2014 purchase ownership stake in business, collect corresponding portion of profit as payout or dividend."
+}

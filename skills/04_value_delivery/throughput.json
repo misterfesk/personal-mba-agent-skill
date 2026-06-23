@@ -1,0 +1,23 @@
+{
+  "concept_title": "Throughput",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/throughput/",
+  "core_definition": "Throughput is the rate at which a system achieves its desired goal, measured in the form [units / time]. It is the measure of effectiveness of your Value Stream.",
+  "underlying_mechanism": "Three types of throughput measure different aspects of system effectiveness: Dollar Throughput (profit per unit time), Unit Throughput (time to create one additional unit), and Satisfaction Throughput (time to create a happy customer). Measuring throughput is the first step to improving it — identifying bottlenecks reveals where the system is slowing down.",
+  "concrete_examples": [
+    "Dollar Throughput: How many dollars of profit does your business produce per hour/day/week/month?",
+    "Unit Throughput: How long does it take from raw materials to a finished unit on the production line?",
+    "Satisfaction Throughput: Chipotle Mexican Grill takes approximately 3 minutes from customer entry to receiving their order — the faster this time, the more happy customers can be served per hour."
+  ],
+  "diagnostic_questions": [
+    "Based on what you're offering, what is your current dollar / unit / satisfaction throughput?",
+    "What appears to be slowing down your value delivery system?"
+  ],
+  "system_dependencies": [
+    "Predictability",
+    "Duplication",
+    "Accumulation",
+    "Value Stream",
+    "Constraint"
+  ]
+}

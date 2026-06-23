@@ -1,0 +1,21 @@
+{
+  "concept_title": "Analytical Honesty",
+  "core_definition": "Analytical Honesty means measuring and analyzing your data dispassionately. The best way to maintain Analytical Honesty is to have your measurements evaluated by someone who isn't invested in your system.",
+  "underlying_mechanism": "Since humans are social creatures, we tend to care deeply about how others perceive us, which gives us an incentive to make things look better than they actually are. If your purpose is to make things better, this tendency can get in the way of collecting accurate data and conducting useful analysis. Having a dispassionate third-party audit your measurement and analysis practices is a workaround for Incentive-Caused Bias and Confirmation Bias.",
+  "concrete_examples": [
+    "At P&G, a tracking system was counting search engine spiders as human visitors. Teams declined to upgrade to an accurate system because it would make their unique visitor KPI go down and make them look bad.",
+    "Using an external auditor to review measurement practices and identify potential issues without personal investment in the outcomes."
+  ],
+  "diagnostic_questions": [
+    "Are your measurement practices truly accurate?",
+    "How can you prevent incentive-caused bias and confirmation bias from compromising your ability to analyze your system dispassionately?"
+  ],
+  "system_dependencies": [
+    "Garbage In Garbage Out",
+    "Key Performance Indicator",
+    "Incentive-Caused Bias",
+    "Confirmation Bias",
+    "Proxy",
+    "Context"
+  ]
+}

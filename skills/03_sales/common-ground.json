@@ -1,0 +1,21 @@
+{
+  "concept_title": "Common Ground",
+  "core_definition": "Common Ground is a state of overlapping interests between two or more parties.",
+  "underlying_mechanism": "It's far easier to reach Common Ground if you understand the needs of your Probable Purchaser. Aligning interests is critical to reach Common Ground, and consequently, a Transaction. Sales isn't about convincing someone to buy what they don't want or need. Negotiation is the process of exploring different paths to reach Common Ground. The more paths you explore, the more likely you'll find interests that overlap. Think of your available options as a circle that surrounds you. Your prospects have a circle of available options as well. Your job is to find exactly where those circles overlap.",
+  "concrete_examples": [
+    "You accepted a job because you were willing to take on certain responsibilities, and your employer was interested in having you do the work. You were interested in being paid a certain amount, and your employer was willing to pay you at least that much. Your interests overlapped, which resulted in a job offer.",
+    "Every time you purchase something from a retailer, they have a product you want to own and you have a certain amount of money they are willing to accept for the product."
+  ],
+  "diagnostic_questions": [
+    "How much common ground do you have with the party you're negotiating with?",
+    "What do they want, and how can you help them?",
+    "What potential options could you explore?"
+  ],
+  "system_dependencies": [
+    "Trust",
+    "Pricing Uncertainty Principle",
+    "Reactivation",
+    "Probable Purchaser",
+    "Transaction"
+  ]
+}

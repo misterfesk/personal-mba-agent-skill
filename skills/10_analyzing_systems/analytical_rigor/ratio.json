@@ -1,0 +1,21 @@
+{
+  "concept_title": "Ratio (Measurement)",
+  "core_definition": "Calculating a Ratio is a method of comparing two measurements against each other. Divide your results by your input and you can get many useful relationships in your system.",
+  "underlying_mechanism": "By dividing results by inputs, ratios normalize measurements to reveal relationships and trends. Percentages are simply ratios with a base of 100. Tracking ratios over time provides a directional indication of how a system is changing.",
+  "concrete_examples": [
+    "Closing Ratio: if 10 out of 30 customers make a purchase, the ratio is 10/30 = 1/3 (33%). After training, 15 out of 30 purchase, making the ratio 1/2 (50%).",
+    "Return on Investment: $4M earned / $2M spent = 2.00 - 1.00 = 100% ROI.",
+    "Useful ratios to track: Return on Assets, Return on Capital, Return on Promotion, Profit per Employee, Returns/Complaints Ratio."
+  ],
+  "diagnostic_questions": [
+    "What ratios could you construct that would make it easy to see relationships between critical parts of your business?",
+    "Which measurements are particularly important to compare? Are they important enough to be KPIs?"
+  ],
+  "system_dependencies": [
+    "Margin of Error",
+    "Typicality",
+    "Tolerance",
+    "Return on Investment",
+    "Key Performance Indicator"
+  ]
+}

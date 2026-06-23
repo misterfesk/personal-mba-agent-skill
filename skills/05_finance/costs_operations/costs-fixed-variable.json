@@ -1,0 +1,22 @@
+{
+  "concept_title": "Costs: Fixed and Variable",
+  "core_definition": "Fixed Costs exist no matter how much value you create. Variable Costs are directly related to how much value you create. Understanding your costs and how they fluctuate is critical in successfully managing your business operations.",
+  "underlying_mechanism": "Fixed Costs are incurred no matter how much value you create — Overhead is a fixed cost (salaried employees, office lease, etc.). Variable Costs are directly related to how much value you create — raw materials, usage-based utilities, and hourly workers are all variable costs. Reductions in fixed costs Accumulate over time; reductions in variable costs are Amplified by volume. Saving $50/month on a phone bill accumulates to $600/year. Saving $0.50 on each T-shirt saves $500 per 1,000 shirts produced.",
+  "concrete_examples": [
+    "Fixed Costs: salaried employees, office lease, phone bill — these exist regardless of production volume.",
+    "Variable Costs: cotton fabric for T-shirts, usage-based utilities, hourly workers — these scale with production.",
+    "$50/month saved on phone bill = $600/year accumulated savings (fixed cost reduction).",
+    "$0.50 saved per T-shirt = $500 saved per 1,000 shirts (variable cost reduction amplified by volume)."
+  ],
+  "diagnostic_questions": [
+    "Which costs of operating your business are fixed? Which are variable?",
+    "Is there any way you can reduce your costs without reducing the amount of value you provide?"
+  ],
+  "system_dependencies": [
+    "Overhead — the primary fixed cost",
+    "Volume — variable costs scale with production volume",
+    "Accumulation — fixed cost savings accumulate over time",
+    "Amplification — variable cost savings are amplified by volume",
+    "Profit Margin — cost control directly affects margins"
+  ]
+}

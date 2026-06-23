@@ -1,0 +1,14 @@
+{
+  "concept_title": "Hook",
+  "core_definition": "A Hook is a single phrase or sentence that describes an offer's primary benefit.",
+  "underlying_mechanism": "Complicated messages are ignored or forgotten. If you want people to remember who you are and what you're offering, you have to grab their attention and hold it - all in a matter of seconds. A Hook is a single phrase or sentence that describes an offer's primary benefit. Sometimes the hook is a title, and sometimes it's a short tagline. Regardless, it conveys the reason someone would want what you're selling. When creating a Hook, focus on the primary benefit or value your offer provides. Emphasize what's uniquely valuable about your offer, and why the prospect should care. Crafting a Hook is a creative exercise.",
+  "concrete_examples": [
+    "Tim Ferriss's book title 'The Four-Hour Workweek' conveys: 1) Four hours is a lot less than most people work; 2) You can potentially earn as much in four hours a week as 40+ hours a week; 3) If you're not working so much, you could do other cool things.",
+    "Apple's hook for the launch of the iPod: '1,000 songs in your pocket.' In a little under a year, 236,000 first-generation iPods were sold."
+  ],
+  "diagnostic_questions": [
+    "Can you communicate what makes your offer uniquely valuable in a single, simple sentence?",
+    "Does your hook imply a benefit while describing what your offer does?"
+  ],
+  "system_dependencies": ["Permission", "Call To Action", "Visualization"]
+}

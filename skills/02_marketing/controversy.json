@@ -1,0 +1,13 @@
+{
+  "concept_title": "Controversy",
+  "core_definition": "Controversy means publicly taking a position that not everyone will agree with, approve of, or support. Used constructively, it's very effective to attract Attention.",
+  "underlying_mechanism": "Controversy is taking a position that not everyone will agree with. Used constructively, controversy can be an effective way to attract Attention: people start talking, engaging, and paying attention to your position. It's okay to support a position that not everyone else supports, because controversy provokes a discussion. Discussion is attention. Controversy with a purpose is valuable; controversy for the sake of controversy, or controversy that belittles and demeans, is not. Controversy won't help you if you lose sight of the purpose behind your actions.",
+  "concrete_examples": [
+    "The Personal MBA itself is a good example of positive controversy. Kaufman believes anyone can learn business independently without a traditional MBA program. Graduates from Ivy League business schools often denounce the approach, but this consistent level of mild controversy has allowed the Personal MBA to grow year-after-year without any form of paid advertising."
+  ],
+  "diagnostic_questions": [
+    "Are you attempting to avoid controversy, or are you embracing it as a valuable tool to attract attention?",
+    "How can you benefit from controversy without turning yourself into a soap opera?"
+  ],
+  "system_dependencies": ["Narrative", "Reputation", "Probable Purchaser"]
+}

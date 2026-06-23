@@ -1,0 +1,13 @@
+{
+  "concept_title": "Comparative Advantage",
+  "core_definition": "_Comparative Advantage_ means it's better to capitalize on your strengths than to shore up your weaknesses. Businesses work better if the individuals focus on what they're best, and work with other specialists. Comparative Advantage is the reason why diverse teams outperform homogeneous teams.",
+  "underlying_mechanism": "'Comparative Advantage'\n\nEssential to the idea of working with other people is the question: why work with other people in the first place? If you can't control them and get them to do exactly what you want them to do all the time, why bother?\n\nThe answer is _Comparative Advantage_, a concept which originated in the \"dismal science\" of economics. Attributed to David Ricardo's 1817 text _On the Principles of Political Economy and Taxation_, Comparative Advantage provided an answer to a question of international politics: Is it better for the economies of countries to be self-sufficient and produce everything themselves, or specialize in producing certain goods, then trade with each other?",
+  "concrete_examples": [
+    "Essential to the idea of working with other people is the question: why work with other people in the first place? If you can't control them and get them to do exactly what you want them to do all the time, why bother?"
+  ],
+  "diagnostic_questions": [
+    "*   What can you do better than 90% of the human population?",
+    "*   How can you spend more of your time doing those things, and less time doing things that others can do better than you?"
+  ],
+  "system_dependencies": []
+}

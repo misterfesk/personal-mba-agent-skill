@@ -1,0 +1,15 @@
+{
+  "concept_title": "Stock",
+  "core_definition": "A _Stock_, in the systems sense, is a pool of resources. By following the Flow, you'll find where resources pool together. To increase the stock, increase the Inflows and decrease the Outflows. If you want to decrease the stock, do the opposite. Find the Stock, and you'll find resources waiting to be used.",
+  "underlying_mechanism": "Follow a system's Flows, and you'll inevitably find places where resources tend to pool together.",
+  "concrete_examples": [
+    "A bank account is a good example of a Stock: it's a pool of money waiting to be used. Inventories, queues of customers, and waiting lists are also examples of Stocks.",
+    "To increase a stock, increase inflows and/or decrease outflows. If you want to increase the size of your bank account, put more money in and take less money out.",
+    "To decrease a stock, decrease inflows and/or increase outflows. If you have too much inventory, stop producing units or increase sales."
+  ],
+  "diagnostic_questions": [
+    "Where are the stocks in the system?",
+    "Where do flows tend to accumulate, and why?"
+  ],
+  "system_dependencies": []
+}

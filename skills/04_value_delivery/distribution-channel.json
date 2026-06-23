@@ -1,0 +1,24 @@
+{
+  "concept_title": "Distribution Channel",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/distribution-channel/",
+  "core_definition": "A Distribution Channel describes how your offer will be delivered to the end user. There are two primary types: direct-to-user and intermediary distribution.",
+  "underlying_mechanism": "Direct-to-user distribution gives full control but limits capacity to personal time and energy. Intermediary distribution (via resellers) can increase reach and sales volume but introduces Counterparty Risk — the risk that the partner will damage your reputation through poor delivery.",
+  "concrete_examples": [
+    "Haircut service: Value provided directly from business to customer — simple but limited by the stylist's time and energy.",
+    "Cookie business selling through a local supermarket: The supermarket acts as reseller, increasing reach but introducing risks like damaged goods in transit hurting the brand's reputation.",
+    "Securing distribution channel: The process of selling products to as many stores as possible to increase sales opportunities."
+  ],
+  "diagnostic_questions": [
+    "What distribution channels may be available for your offering?",
+    "How can you maximize your distribution options without risking your reputation?"
+  ],
+  "system_dependencies": [
+    "Value Stream",
+    "Expectation Effect",
+    "Accumulation",
+    "Reputation",
+    "Counterparty Risk",
+    "Resale"
+  ]
+}

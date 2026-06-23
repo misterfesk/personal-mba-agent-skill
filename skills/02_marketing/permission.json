@@ -1,0 +1,15 @@
+{
+  "concept_title": "Permission",
+  "core_definition": "Permission is a real asset: when your prospective customers ask you to follow-up with more information, you're in prime position to make a sale.",
+  "underlying_mechanism": "Asking for Permission to follow-up after providing Free value is more effective than interruption. Offering genuine value earns your prospect's attention, and asking for permission gives you the opportunity to focus on communicating with people you know are interested in what you have to offer. Permission is a real asset. Reaching new people tends to be difficult and expensive. It's far easier to follow up with someone you already know. The best way to get permission is to ask for it. Use Permission once you have it, but don't abuse the privilege.",
+  "concrete_examples": [
+    "Spam emails like 'Hot Russian babes want to chat with YOU!' - unsolicited messages that the recipient didn't ask for, making them likely to be ignored.",
+    "In the early days of television, a single 30-second prime time advertising slot on each of the three major networks could reach 90% of the television-watching population in a single day. Now people have the ability to filter out anything they don't want to pay attention to.",
+    "Josh Kaufman's own practice: offering free value on his website, then asking for permission to continue providing more useful free information via e-mail."
+  ],
+  "diagnostic_questions": [
+    "Are you currently asking for permission to follow-up with your prospects?",
+    "How are you using that permission to encourage your prospects to become paying customers?"
+  ],
+  "system_dependencies": ["Free", "Hook", "Visualization"]
+}

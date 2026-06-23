@@ -1,0 +1,23 @@
+{
+  "concept_title": "Pricing Power",
+  "core_definition": "Pricing Power is your ability to raise your prices over time. The less value you capture, the greater your pricing power. It's related to the economic concept of 'price elasticity': how sensitive are your customers to price variations.",
+  "underlying_mechanism": "Pricing Power is your ability to raise the prices you charge over time. If customers are very sensitive to price, you'll lose many customers with even a slight increase (elastic demand). If customers aren't price sensitive, you could quadruple the price with little change in sales (inelastic demand). Established semi-commodity markets like toothpaste have elastic demand. Luxury goods have inelastic demand — customers purchase them because they're expensive social signals. Unless you're an established player in a large market, changing your prices rarely has permanent effects, so you can Experiment to find what works. Pricing Power is important because raising prices allows you to overcome inflation and increased costs.",
+  "concrete_examples": [
+    "Doubling current prices: if you'd lose less than half your customers, it's probably a good move.",
+    "Toothpaste market: dramatically increasing prices is a good way to ensure customers buy from competitors.",
+    "Luxury goods (designer handbags, clothing, watches): increasing the price makes items more desirable, not less.",
+    "Amazon.com's high Price-to-Earnings ratio shows how perceived value affects pricing power."
+  ],
+  "diagnostic_questions": [
+    "How sensitive are your customers to price increases?",
+    "Would raising your prices make it easier for your business to stay sufficient?",
+    "How much room do you have to raise prices without losing too many customers?"
+  ],
+  "system_dependencies": [
+    "Price Elasticity — economic measure of customer price sensitivity",
+    "Value Capture — the less value you capture, the more pricing power you have",
+    "Sufficiency — pricing power helps maintain sufficiency despite inflation",
+    "Inflation — currency debasement that requires price increases over time",
+    "Social Signals — luxury goods pricing is driven by status signaling"
+  ]
+}

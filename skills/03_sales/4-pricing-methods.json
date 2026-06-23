@@ -1,0 +1,21 @@
+{
+  "concept_title": "4 Pricing Methods",
+  "core_definition": "There are 4 Pricing Methods that can help you put a price on what you sell: replacement cost, market comparison, discounted cash flow/net present value, and value comparison.",
+  "underlying_mechanism": "There are four ways to support a price on something of value:\n\n1. Replacement cost — supports a price by answering 'How much would it cost to replace?' Applied to most offers, replacement cost is typically a 'Cost-Plus' calculation: figure out how much it cost to create, add your desired markup, and set your price appropriately.\n\n2. Market comparison — supports a price by answering 'How much are other things like it selling for?' Find a similar offer and set your price relatively close to what they're asking.\n\n3. Discounted cash flow (DCF) / Net present value (NPV) — supports a price by answering 'How much is it worth if it can bring in money over time?' DCF/NPV is only used for pricing things that can produce an ongoing cash flow, which makes it a very common way to price entire businesses to sell.\n\n4. Value comparison — supports a price by answering 'Who is this particularly valuable to?' Value Comparison is typically the optimal way to price your offer, since the value of an offer to a specific group can be quite high, resulting in a much better price. Use the other methods as a baseline, but focus on discovering how much your offer is worth to the party you hope to sell it to.",
+  "concrete_examples": [
+    "Example — Replacement Cost: Assume a meteorite scored a direct hit on the house, and there's nothing left — you have to rebuild the house from scratch. What would it take to purchase similar land, pay for an architect to draw up plans, acquire identical materials, and hire construction workers to create exactly the same house? Total up these costs, add a bit of margin to compensate for your time and effort, and you'll have a supportable estimate of how much your house is worth.",
+    "Example — Market Comparison: If you look at the surrounding area, there are probably a few other houses similar to the one you own that have been sold within the past year. After you adjust for the differences, you can use the sale price of those 'comparable' houses to create a supportable estimate of how much your house is worth.",
+    "Example — DCF/NPV: Assuming you could rent the house for $2,000 a month for a period of 10 years with 95% occupancy and you could earn 7% interest on your money by choosing the Next Best Alternative, you'll have a supportable estimate of what your house is worth.",
+    "Example — Value Comparison: Let's assume the house is in an attractive, safe neighborhood with a top-tier public school nearby. These characteristics would make the house more valuable to families who have school-aged kids. Another example: assume Elvis Presley previously owned the house. To certain types of people—wealthy people who love Elvis—this house would be extremely valuable. Elvis's previous involvement with the property could easily triple or quadruple the price."
+  ],
+  "diagnostic_questions": [
+    "What price are you currently asking for your offer?",
+    "How are you supporting that price?",
+    "Is it feasible to raise the price by supporting that price differently?"
+  ],
+  "system_dependencies": [
+    "Pricing Uncertainty Principle",
+    "Price Transition Shock",
+    "Damaging Admission"
+  ]
+}

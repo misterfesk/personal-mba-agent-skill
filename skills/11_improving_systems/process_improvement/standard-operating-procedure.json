@@ -1,0 +1,21 @@
+{
+  "concept_title": "Standard Operating Procedure (SOP)",
+  "core_definition": "A Standard Operating Procedure (SOP) is a predefined process used to complete a task or resolve an issue. SOPs reduce Friction and minimize Willpower Depletion: less time and energy spent solving a problem that has already been solved before.",
+  "underlying_mechanism": "Business systems often include repetitive tasks, and having a standard process in place helps spend less time re-inventing the wheel. Well-defined SOPs reduce friction and willpower depletion. They are also effective for bringing new employees up to speed quickly. SOPs should be reviewed periodically to avoid lapsing into bureaucracy.",
+  "concrete_examples": [
+    "What to do when a customer asks for a refund\u2014a predefined process ensures consistency and efficiency.",
+    "What happens when the manager is out and there's an emergency\u2014an SOP ensures the right person takes the helm.",
+    "Storing SOPs in an electronic database for easy reference by all employees."
+  ],
+  "diagnostic_questions": [
+    "Do you have clearly defined Standard Operating Procedures for common situations, errors, or problems?",
+    "If not, can you create them in a way that all employees will be able to access them quickly and easily?"
+  ],
+  "system_dependencies": [
+    "Irony of Automation",
+    "Checklist",
+    "Fail-safe",
+    "Friction",
+    "Willpower Depletion"
+  ]
+}

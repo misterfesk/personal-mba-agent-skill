@@ -1,0 +1,17 @@
+{
+  "concept_title": "Critical Assumptions",
+  "core_definition": "Critical Assumptions are facts or characteristics that must be true in the real world for your offering to be successful. Every business has Critical Assumptions that will define if it can survive or not.",
+  "underlying_mechanism": "Critical Assumptions (CAs) are facts or characteristics that must prove true in the real world for your business or offering to be successful. Every new business or offering has a set of CAs, and if any CA turns out to be false, the idea can be vastly less promising than it seems. The more accurately you can identify these assumptions in advance and actually test whether or not they're true, the less risk you'll be taking and the more confidence you'll have in the wisdom of your decisions.",
+  "concrete_examples": [
+    "Yoga studio in Los Angeles example with three primary CAs: (1) Individuals in the neighborhood will be willing to commit to pay $100 or more per month for a yoga membership close to their home. (2) The business will be able to attract 220 members paying full price within 3 months. (3) Total monthly revenues will exceed $22,000 for the next twelve months. If CA #1 fails (people balk at $100, studio lowers to $75 requiring 300 members), if CA #2 fails (yoga enthusiasts already locked into contracts elsewhere), or if CA #3 fails (competing studio opens nearby, only half the members needed)."
+  ],
+  "diagnostic_questions": [
+    "What are the assumptions behind your idea that, if you found out they weren't true, would sink your idea?",
+    "What has to be true in order for you to succeed?"
+  ],
+  "system_dependencies": [
+    "Relative Importance Testing",
+    "Shadow Testing",
+    "Minimum Viable Offer"
+  ]
+}

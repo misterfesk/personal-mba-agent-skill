@@ -1,0 +1,15 @@
+{
+  "concept_title": "Framing",
+  "core_definition": "Framing is the act of emphasizing the critical details of your offering and deemphasizing the others.",
+  "underlying_mechanism": "Framing is a natural part of communication: some form of compression in any message is inevitable. We Frame because we have to - otherwise, it would take a huge amount of time to communicate even the simplest information to other people. By being mindful of what you're emphasizing and what you're minimizing, you can communicate the benefits of your offer to your prospects in a clear and concise way, which maximizes your persuasive power. Framing is not the same as lying or being deceitful. Honesty is always the best policy - misrepresenting your offer dramatically increases the probability that your customer's expectations will be violated, decreasing their satisfaction and permanently harming your Reputation.",
+  "concrete_examples": [
+    "In the Tversky and Kahneman experiment, Treatment A (save 200 lives) was preferred 72% to 28% over Treatment B (33% chance of saving all 600), though they are mathematically identical. Treatment C (400 deaths) was rejected 78% to 22% in favor of Treatment D (33% chance no one dies), though A and C are also statistically identical.",
+    "Ordering a pizza: it would take two hours if you had to communicate not just the size and toppings, but how you got their phone number and why you're in the mood for pizza instead of General Tso's Chicken."
+  ],
+  "diagnostic_questions": [
+    "What particular parts of your offer are you emphasizing, and why?",
+    "How can you use framing to present your offer in the best light?",
+    "In the interest of honesty, are you minimizing any important details that your prospects should know?"
+  ],
+  "system_dependencies": ["Visualization", "Free", "Narrative"]
+}

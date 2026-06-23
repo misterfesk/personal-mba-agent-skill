@@ -1,0 +1,22 @@
+{
+  "concept_title": "Valuation",
+  "core_definition": "Valuation is an informed estimate of the total worth of a company.",
+  "underlying_mechanism": "The higher a business' revenues, the stronger the company's Profit Margins, the higher its bank balance, and the more promising its future, the higher its Valuation. Many companies base their financial decisions on what will increase the business' Valuation. Higher estimates of value are beneficial: a high Valuation makes it easier to borrow money (private), leads to a high share price (public), or leads to a big payday in acquisition. Perceived Value applies just as much to businesses as it does to individual offers — when people believe a company has bright future prospects, the Valuation increases; if they believe it's in trouble, the Valuation decreases.",
+  "concrete_examples": [
+    "Amazon.com has share prices equal to over 100 times the company's most recent earnings per share report.",
+    "Troubled companies sometimes sell for less than the liquidation value of their current assets.",
+    "A high Valuation means more money per share sold to investors when raising capital."
+  ],
+  "diagnostic_questions": [
+    "Can you estimate your business' current valuation?",
+    "Is current valuation important for your business, or is it a secondary concern?"
+  ],
+  "system_dependencies": [
+    "Revenue — higher revenues increase valuation",
+    "Profit Margin — stronger margins increase valuation",
+    "Perceived Value — investor perception affects valuation",
+    "Capital — amount of funding raised depends on valuation",
+    "Future Prospects — expectations of future performance affect valuation",
+    "Investors — those who buy shares based on valuation"
+  ]
+}

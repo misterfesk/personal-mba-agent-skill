@@ -1,0 +1,21 @@
+{
+  "concept_title": "Balance Sheet",
+  "core_definition": "A Balance Sheet is a snapshot of what a business owns and what it owes at a particular moment in time. You can think of it as an estimate of the company's net worth at the time the Balance Sheet was created.",
+  "underlying_mechanism": "Balance Sheets always cite a specific day and use the calculation: Assets - Liabilities = Owner's Equity. Assets are things the company owns that have value (cash, accounts receivable, inventory, equipment, property). Liabilities are obligations not yet discharged (long and short-term debt, accounts payable). Owner's Equity includes the value of the company's stock, capital from investors, and retained earnings. The secondary form (Assets = Liabilities + Owner's Equity) shows that borrowing money increases both assets and liabilities equally, so net worth doesn't change. The Balance Sheet always balances.",
+  "concrete_examples": [
+    "Before borrowing $10,000: 0 = 0 + 0 (no assets, no liabilities, no equity). After borrowing $10,000: $10,000 = $10,000 + 0 (assets increase, liabilities increase, equity unchanged).",
+    "Common assets include cash, accounts receivable, inventory, equipment, and property.",
+    "Common liabilities include long and short-term debt, accounts payable, and other obligations."
+  ],
+  "diagnostic_questions": [
+    "Do you have a current Balance Sheet?",
+    "If not, can you create one?"
+  ],
+  "system_dependencies": [
+    "Assets — what the company owns (cash, AR, inventory, equipment, property)",
+    "Liabilities — what the company owes (debt, AP, obligations)",
+    "Owner's Equity — stock, investor capital, retained earnings",
+    "Cash Flow Statement — shows how cash movements affect the balance sheet",
+    "Income Statement — profitability affects retained earnings on the balance sheet"
+  ]
+}

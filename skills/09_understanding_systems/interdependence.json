@@ -1,0 +1,16 @@
+{
+  "concept_title": "Interdependence",
+  "core_definition": "_Interdependence_ means that complex systems depend on other systems to be able to operate. Highly interdependent systems are called \"tightly coupled\" systems. The more tightly coupled these systems are, the more they will be affected by failures on the systems they depend on. \"Loosely coupled\" systems have low interdependence between each other. By removing dependencies you can make a system less interdependent, and therefore decrease the chances of a mistake in one system to cascade to the other systems.",
+  "underlying_mechanism": "Nothing in the world exists in isolation. Very often, systems rely on other systems in order to operate.",
+  "concrete_examples": [
+    "_Interdependence_ means complex systems depend on other systems.",
+    "Highly Interdependent systems are \"tightly coupled.\" They are time-dependent, rigidly ordered, and have very little Slack. A failure in any part can \"cascade\" to the rest.",
+    "\"Loosely coupled\" systems have low degrees of interdependence. They are typically not time-dependent, have plenty of slack, and can accomplish goals using many different strategies."
+  ],
+  "diagnostic_questions": [
+    "Where do interdependencies exist in your system?",
+    "How tightly-coupled is the system?",
+    "Can you do anything to reduce unnecessary dependencies?"
+  ],
+  "system_dependencies": []
+}

@@ -1,0 +1,21 @@
+{
+  "concept_title": "Humanization",
+  "core_definition": "Humanization is the process of using data to tell a story (Narrative) about a real person's experience or behavior. Numbers only tell part of the story\u2014you need to reframe the measures into actual behavior to really understand what happens.",
+  "underlying_mechanism": "Quantifiable measures are helpful in aggregate, but it's often necessary to de-abstract the measure into actual behavior to understand what's actually happening. Developing fictional profiles (personas) from data helps translate statistics into human terms, making analysis more useful and actionable.",
+  "concrete_examples": [
+    "Reducing hold times from 10 minutes to 8 minutes is a 20% improvement\u2014but the customer still waits 8 minutes, getting angrier by the minute, which affects reputation.",
+    "At P&G, market research identified two segments (deep cleaners vs. convenience seekers). Researchers created fictional personas like 'Wendy' to humanize the data and guide product decisions."
+  ],
+  "diagnostic_questions": [
+    "Can you translate your Key Performance Indicators into tangible human behavior? If not, what additional information do you need?",
+    "What insight would humanization give you about what your customers are experiencing?"
+  ],
+  "system_dependencies": [
+    "Segmentation",
+    "Deconstruction",
+    "Measurement",
+    "Narrative",
+    "Key Performance Indicator",
+    "Reputation"
+  ]
+}

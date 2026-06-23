@@ -1,0 +1,24 @@
+{
+  "concept_title": "Amplification",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/amplification/",
+  "core_definition": "When you make a small change to a scalable system, the results are huge. That's Amplification. The larger the system, the larger the result of the small change.",
+  "underlying_mechanism": "The effect of any improvement or system optimization is amplified by the size of the system. Small changes applied across many units of duplication or multiplication produce massively magnified results. The best way to identify amplification opportunities is to look for things that are constantly Duplicated or Multiplied.",
+  "concrete_examples": [
+    "Beverage can 'necking': Tapering cans slightly reduced metal wall thickness from ~2mm to ~90 micrometers. With 131 billion cans manufactured annually in the US, this small change saved the beverage industry hundreds of billions of dollars over decades.",
+    "McDonald's new sandwich: Created once, then sold in all stores worldwide — the system amplifies the impact of one innovation.",
+    "Starbucks espresso optimization: If Starbucks found a way to use fewer coffee beans per shot, the savings would be enormous across thousands of stores."
+  ],
+  "diagnostic_questions": [
+    "Does your business have amplification effects?",
+    "If so, what small changes could you make to improve the workings of the system?"
+  ],
+  "system_dependencies": [
+    "Accumulation",
+    "Barrier to Competition",
+    "Scale",
+    "Duplication",
+    "Multiplication",
+    "Force Multiplier"
+  ]
+}

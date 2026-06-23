@@ -1,0 +1,19 @@
+{
+  "concept_title": "Shared Resource",
+  "core_definition": "A Shared Resource is a durable asset created once, then charged for use by many customers. The key challenge is finding the sweet spot between too few members (can't cover costs) and too many (overcrowding degrades the experience).",
+  "underlying_mechanism": "To create a successful shared resource: (1) Create an asset people want access to; (2) Serve as many users as possible without affecting quality of each user's experience; (3) Charge enough to maintain and improve the resource over time. If too few users: can't spread out cost of the asset enough to cover up-front costs and ongoing maintenance. If too many users: overcrowding diminishes the experience so much that users become frustrated, stop using the resource, and advise others not to patronize (diminishing Reputation). Finding the sweet spot is the key.",
+  "concrete_examples": [
+    "Gyms/fitness clubs: purchase 40 treadmills, 30 bikes, 6 sets of free weights, kettlebells \u2014 members access equipment without purchasing it themselves, paying an access fee instead (often combined with Services and Subscriptions \u2014 Bundling)",
+    "Museums: studying a Monet would be too expensive individually",
+    "Amusement parks: riding a roller coaster would be too expensive individually"
+  ],
+  "diagnostic_questions": [
+    "Does delivering value as a shared resource make sense for your business idea?",
+    "If so, what do you need to plan for to make it successful?"
+  ],
+  "system_dependencies": [
+    "Subscription",
+    "Resale",
+    "12 Standard Forms of Value"
+  ]
+}

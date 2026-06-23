@@ -1,0 +1,18 @@
+{
+  "concept_title": "Point of Market Entry",
+  "core_definition": "A Point of Market Entry is the point where a potential customer becomes receptive to your offering. It's best to find out when people are interested in hearing from you before you reach out. If you can get a prospective customer's attention as soon as they become interested, you become the standard by which competition will be evaluated.",
+  "underlying_mechanism": "Certain markets have clearly defined entry and exit points. For example, learning a newborn is on the way creates a Point of Market Entry for baby products — suddenly you're receptive to diapers, strollers, cribs. Attempting to attract people who don't care is a waste. Attracting attention immediately after the Point of Market Entry is hugely valuable — companies like P&G, Kimberly Clark, J&J, and Fisher Price provide complimentary 'care packages' to new parents at hospitals. This positions them as the standard. Discovering where purchasers look for information post-entry is critical — today it's typically the Web, making search engine marketing valuable.",
+  "concrete_examples": [
+    "Baby products: Before expecting a child, you filter out all information about diapers, strollers, and cribs. After learning you're expecting, you suddenly care deeply and actively search for this information. Companies like P&G, Kimberly Clark, J&J give complimentary 'care packages' to new parents at the hospital with sample diapers, formula, and ointments.",
+    "Parents historically turned to books and family; today they hit the Web first — making organic and paid search marketing extremely valuable at the Point of Market Entry."
+  ],
+  "diagnostic_questions": [
+    "Is there a clear point of market entry for probable purchasers in your market?",
+    "If so, how can you get the attention of these prospects as soon as they enter the market?"
+  ],
+  "system_dependencies": [
+    "Qualification",
+    "Addressability",
+    "Preoccupation"
+  ]
+}

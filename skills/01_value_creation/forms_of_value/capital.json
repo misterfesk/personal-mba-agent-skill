@@ -1,0 +1,18 @@
+{
+  "concept_title": "Capital",
+  "core_definition": "Capital is the purchase of an ownership stake in a business. Investors provide resources to business owners to help them expand, in exchange for a percentage of ownership that allows them to benefit from the business's activities without active involvement.",
+  "underlying_mechanism": "To provide value via Capital: (1) Have a pool of resources available to invest; (2) Find a promising business worth investing in; (3) Estimate current worth, future worth, and probability of failure resulting in loss of capital; (4) Negotiate the amount of ownership received in exchange for the capital invested. Businesses benefit by gathering resources necessary to expand or enter new industries \u2014 some industries (manufacturing, financial services) require huge amounts of funding. Investors benefit by acquiring ownership percentage, allowing them to benefit from business activities without active involvement \u2014 potentially higher return than leaving money in a bank. Returns come via regular dividends if the business brings in cash, or lump sum/shares sale if the company is acquired or goes public.",
+  "concrete_examples": [
+    "Angel investing, venture capital, purchasing stock in publicly traded companies \u2014 all part of the Hierarchy of Funding",
+    "Manufacturing and financial services: industries requiring huge amounts of funding to start or expand"
+  ],
+  "diagnostic_questions": [
+    "Does delivering value via providing capital make sense for your business idea?",
+    "If so, what do you need to plan for to make it successful?"
+  ],
+  "system_dependencies": [
+    "Insurance",
+    "Option",
+    "12 Standard Forms of Value"
+  ]
+}

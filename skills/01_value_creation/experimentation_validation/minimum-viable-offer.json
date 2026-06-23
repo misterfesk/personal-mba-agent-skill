@@ -1,0 +1,19 @@
+{
+  "concept_title": "Minimum Viable Offer",
+  "core_definition": "A Minimum Viable Offer is an offer that provides the smallest number of benefits necessary to make a sale. In other words, it's a Prototype that people are willing to purchase.",
+  "underlying_mechanism": "In order to conduct a Shadow Test, you need something to sell. A Minimum Viable Offer is an offer that promises and provides the smallest number of benefits necessary to produce an actual sale — essentially a Prototype that's been developed to the point that someone will actually pull out their wallet and commit to making a purchase. It doesn't have to be complicated. All you need to do is convey enough information to convince a real potential customer to buy. Creating a Minimum Viable Offer is useful because it's impossible to predict 100% accurately what will work in advance. Since Feedback from prospective customers and paid-in-full orders are very different things, creating a Minimum Viable Offer allows you to start collecting data from real customers as quickly as possible, testing the idea's CAs and helping you learn as quickly as possible, reducing the risk of making a business-ending investment decision. The purpose is minimizing risk — by keeping the investments small, incremental, and learning-oriented, you'll quickly discover what works and what doesn't.",
+  "concrete_examples": [
+    "FitBit's Minimum Viable Offer was a prototype, a description, and a few computer renderings.",
+    "Hypothetical yoga studio: Create a simple Web site describing the studio in detail including location, tentative schedule, teaching staff, sketches of the space, and membership fees. Include a sign-up form for visitors to pre-order memberships by submitting their credit card information. Direct prospective customers to the Web site via flyers, door-to-door inquiry, direct mail, and local search engine advertising. Track how many individuals sign up for pre-opening memberships at the full rate."
+  ],
+  "diagnostic_questions": [
+    "What could your Minimum Viable Offer look like?",
+    "What's the shortest path between right now and taking orders on your potential offering?",
+    "How can you start testing your CIAs as quickly as possible?"
+  ],
+  "system_dependencies": [
+    "Shadow Testing",
+    "Incremental Augmentation",
+    "Economic Values"
+  ]
+}

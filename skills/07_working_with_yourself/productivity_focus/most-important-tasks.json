@@ -1,0 +1,17 @@
+{
+  "concept_title": "Most Important Tasks (MITs)",
+  "core_definition": "A Most Important Task (MIT) is a critical task that will create the most significant results. Every day, create a list of two or three MITs, and focus on getting them done as soon as possible.",
+  "underlying_mechanism": "'Most Important Tasks'\n\nNot all tasks are created equal—some are more important than others.\n\nYou only have so much time and energy to get things done each day. Of all of the things that are on your to-do list right now, some of them are really important, and some of them really aren't important. If you want to make the most of your limited time and energy, it pays to focus on completing the tasks that will make the biggest difference first, before spending your time and energy on anything else.",
+  "concrete_examples": [
+    "Not all tasks are created equal—some are more important than others."
+  ],
+  "diagnostic_questions": [
+    "What are your most important tasks of the day?",
+    "How can you structure your day to ensure your MITs get done first, before anything else?"
+  ],
+  "system_dependencies": [
+    "4 Methods Of Completion",
+    "Goals",
+    "Akrasia"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "concept_title": "Paradox of Automation",
+  "core_definition": "The Paradox of Automation says that the more efficient the automated system, the more crucial the human contribution of the operators. Humans are less involved, but their involvement becomes more critical.",
+  "underlying_mechanism": "When an error happens in an automated system, operators need to get involved quickly and flawlessly\u2014otherwise the automated system will amplify the effects of the error until it is fixed. Efficient automation makes humans more important, not less.",
+  "concrete_examples": [
+    "A fully automated processor production line making 2,400 chips/minute. If a drill becomes misaligned, the company loses $528,000 per minute in direct and opportunity costs.",
+    "Toyota's 2009 accelerator pedal recall cost over $5 billion\u2014the error was multiplied across every vehicle made.",
+    "Dr. Lisanne Bainbridge first identified the Paradox: automated systems reduce human effort but make human involvement even more critical."
+  ],
+  "diagnostic_questions": [
+    "For any automated systems you use, do you have qualified human operators ready to jump in and fix issues quickly?",
+    "How can you identify systematic errors before they become too big to handle?"
+  ],
+  "system_dependencies": [
+    "Automation",
+    "Irony of Automation",
+    "The Critical Few",
+    "Multiplication",
+    "Reputation"
+  ]
+}

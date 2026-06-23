@@ -1,0 +1,22 @@
+{
+  "concept_title": "Profit Margin",
+  "core_definition": "Profit Margin (often abbreviated to 'margin') is a measure of how much you keep of the revenue you collect from a sale. Businesses often use Profit Margin as a way of comparing offers.",
+  "underlying_mechanism": "Profit Margin is the difference between how much revenue you capture and how much you spend to capture it, expressed in percentage terms. Formula: ((Revenue - Cost) / Revenue) * 100 = % Profit Margin. Profit Margin is not the same as markup (which is ((Price - Cost) / Cost) * 100). Margins can never exceed 100 percent, but markups can be 200 percent, 500 percent, or 10,000 percent. Higher price and lower cost yield higher margins. Market pressures like aggressive pricing by competitors, new offers that decrease demand for older offers, and rising input costs can lead to a decline in margins over time.",
+  "concrete_examples": [
+    "If you spend $1 to get $2, that's a 50 percent Profit Margin.",
+    "If you create a Product for $100 and sell it for $150, that's a Profit of $50 and a Profit Margin of 33 percent.",
+    "If you sell the same product for $300, that's a margin of 66 percent.",
+    "If the cost of an offer is $1 and you sell it for $2, your markup is 100%, but your Profit Margin is only 50%."
+  ],
+  "diagnostic_questions": [
+    "What is your offer's profit margin?",
+    "What is your offer's markup?"
+  ],
+  "system_dependencies": [
+    "Revenue — money collected from sales",
+    "Cost — money spent to produce/capture the sale",
+    "Price — the selling price of the offer",
+    "Competitors — market pressures that can decrease margins",
+    "Demand — shifts in demand can affect margins"
+  ]
+}

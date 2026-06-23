@@ -1,0 +1,15 @@
+{
+  "concept_title": "Normal Accidents",
+  "core_definition": "The theory of _Normal Accidents_ is best expressed as a universal proverb: \"shit happens.\" The more complex a system is, the higher the probability of something eventually going wrong. Overreacting to Normal Accidents is counterproductive: if you want the system to fail less, making it more complex doesn't help. The best way to avoid Normal Accidents is to analyze breakdowns when they happen to learn about them and create contingency plans. Normal Accidents are the reason you should keep your systems as loose as possible. Accidents will happen, it's just a matter of time.",
+  "underlying_mechanism": "The Space Shuttle is clearly an extremely complex system. In 1986, Challenger suffered a catastrophe when a seal in one of the rockets failed.",
+  "concrete_examples": [
+    "The theory of _Normal Accidents_ is a more formal way of saying: shit happens.",
+    "In a tightly coupled system, small risks accumulate to the point where errors and accidents are inevitable. The larger and more complex the system, the higher the likelihood that something will eventually go very wrong.",
+    "Over-reacting to Normal Accidents is counterproductive. Locking things down and adding more systems only makes the system more tightly coupled, increasing the risk of future accidents."
+  ],
+  "diagnostic_questions": [
+    "Do you have plans in place for when your system fails?",
+    "What can you do to avoid overreacting when problems inevitably occur?"
+  ],
+  "system_dependencies": []
+}

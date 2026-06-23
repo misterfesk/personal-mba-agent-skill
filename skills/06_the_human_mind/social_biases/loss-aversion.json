@@ -1,0 +1,17 @@
+{
+  "concept_title": "Loss Aversion",
+  "core_definition": "_Loss Aversion_ is the tendency for people to respond twice as strongly to potential loss as they do to the opportunity of an equivalent gain. Loss Aversion explains why uncertainty appears risky, and why threats usually take priority over opportunities.",
+  "underlying_mechanism": "People hate to lose more than they like to gain. People respond twice as strongly to potential loss as to equivalent gain. If your portfolio goes up 100%, you feel good. If it goes down 100%, you feel horrible.",
+  "concrete_examples": [
+    "People hate to lose more than they like to gain. People respond twice as strongly to potential loss as to equivalent gain. If your portfolio goes up 100%, you feel good. If it goes down 100%, you feel horrible."
+  ],
+  "diagnostic_questions": [
+    "Is Loss Aversion holding you back from making a decision that appears to include potential loss?",
+    "Would that loss be devastating, or could you handle it?"
+  ],
+  "system_dependencies": [
+    "willpower-depletion",
+    "threat-lockdown",
+    "interpretation"
+  ]
+}

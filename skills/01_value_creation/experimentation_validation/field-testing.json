@@ -1,0 +1,21 @@
+{
+  "concept_title": "Field Testing",
+  "core_definition": "Field Testing means creating, using and iterating your offering before offering it to customers. Field Testing is a critical step in the Iteration Cycle, helping you find flaws in your offering.",
+  "underlying_mechanism": "Patrick Smith personally creates, uses, and Iterates every single product Kifaru makes for years before offering it to customers. By the time the finished product is available, even the most demanding customers have a difficult time finding flaws. As Smith says: 'The backcountry is definitely both my inspiration and my laboratory. I've figured out how to create designs out there in the field. I trust this technique. I get instant feedback about designs because I'm in the backcountry doing the things the design is for, and testing it right then, in the real world arena it's intended for.' Using what you make every day is the best way to improve the quality of what you're offering. Nothing will help you find ways to make your offer better than being its most avid and demanding customer.",
+  "concrete_examples": [
+    "Kifaru International: Founder Patrick Smith personally creates, uses, and iterates every product for years before offering it to customers. He lives in the Colorado wilderness 150 days a year, using the backcountry as both inspiration and laboratory.",
+    "W.H. Murphy of the Protective Garment Corporation of New York had an associate shoot him in the chest from ten feet away in front of a public audience in 1923 to prove his bulletproof vest worked.",
+    "Miguel Caballero, a Colombian suit manufacturer who has created bulletproof suits for heads of state like Barack Obama and Hugo Chavez, posted videos of people wearing his suits being shot point-blank in the stomach on YouTube.",
+    "Major automotive manufacturers put new car designs through on- and off-road obstacle courses to test performance and handling in real-world conditions.",
+    "Software companies like Microsoft and Google extensively Field Test their new products internally with employees before releasing them to customers."
+  ],
+  "diagnostic_questions": [
+    "Do you use what you make every day?",
+    "How can you expose your offer to the rigors of field testing before and after it's made available to your customers?"
+  ],
+  "system_dependencies": [
+    "Field Testing",
+    "Prototype",
+    "Critical Assumptions"
+  ]
+}

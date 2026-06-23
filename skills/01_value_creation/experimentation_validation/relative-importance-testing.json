@@ -1,0 +1,17 @@
+{
+  "concept_title": "Relative Importance Testing",
+  "core_definition": "Relative Importance Testing is a method that helps you determine what people actually want by asking them questions designed to simulate real life tradeoffs.",
+  "underlying_mechanism": "The tricky thing about trying to figure out what people want is that people want everything. If you ask participants in a focus group to rate the importance of each of the nine Economic Values on a scale of 0 to 10, everyone wants products that provide exceptional results instantly, every time, with absolutely no effort — and they also want it to be free. The reality outside the focus group is always quite different. As a rule, people never accept Tradeoffs unless they're forced to make a Choice. The best way to discover what people actually value is to ask them to make explicit tradeoffs. Relative Importance Testing — a set of analysis techniques pioneered by statistician Jordan Louviere in the 1980s — gives you a way to determine what people actually want by asking a series of simple questions designed to simulate real-life tradeoffs. Random question sets containing 4-5 criteria are provided until there are no more possible combinations or the participant's attention wanders (typically around the 5-10 minute mark). By asking the participant to make an actual choice, you're collecting more accurate information about how the participant would respond when faced with a similar choice in the real world. When results are aggregated and statistically analyzed, the relative importance of each benefit becomes very clear.",
+  "concrete_examples": [
+    "For a diner, a Relative Importance Test set would show: A. Orders delivered to table in 5 minutes or less. B. Most entree prices under $20. C. Appealing restaurant decor. D. Large variety of menu options. The participant is asked which is most important and which is least important."
+  ],
+  "diagnostic_questions": [
+    "What values or qualities could you test as you develop your offering?",
+    "How could you use Relative Importance Testing to gain additional information about what your potential customers want?"
+  ],
+  "system_dependencies": [
+    "Economic Values",
+    "Critical Assumptions",
+    "12 Standard Forms of Value"
+  ]
+}

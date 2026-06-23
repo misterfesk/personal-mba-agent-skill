@@ -1,0 +1,17 @@
+{
+  "concept_title": "Onion Brain",
+  "core_definition": "To understand human behavior, it's important to understand the brain. The _Onion Brain_ is an easy way to remember how the brain is constructed: it has layers, like an onion. One of the best things you can do to get more done is to dissociate yourself from the voice in your head. The voice isn't always right, it just likes to highlight things around you. Meditation can help.",
+  "underlying_mechanism": "Think of the Brain as an Onion - it has several layers. At the core is the hindbrain (lizard brain), responsible for keeping you alive: heart rate, sleeping, reflexes, biological urges.",
+  "concrete_examples": [
+    "Think of the Brain as an Onion - it has several layers. At the core is the hindbrain (lizard brain), responsible for keeping you alive: heart rate, sleeping, reflexes, biological urges."
+  ],
+  "diagnostic_questions": [
+    "What is the radio announcer in your head saying?",
+    "What happens when you take time to quiet your mind and simply watch what happens?"
+  ],
+  "system_dependencies": [
+    "performance-requirements",
+    "perceptual-control",
+    "scarcity"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "concept_title": "Mental Simulation",
+  "core_definition": "_Mental Simulation_ is our mind's ability to imagine taking a specific action and simulating the probable result before acting. Anticipating the results of our actions improves our ability to solve new problems.",
+  "underlying_mechanism": "Imagine jumping into an active volcano. Is it a good idea? Answering took you fractions of a second, even though you've never jumped into a volcano. Mental Simulation is our mind's ability to imagine an action and simulate the result.",
+  "concrete_examples": [
+    "Imagine jumping into an active volcano. Is it a good idea? Answering took you fractions of a second, even though you've never jumped into a volcano. Mental Simulation is our mind's ability to imagine an action and simulate the result."
+  ],
+  "diagnostic_questions": [
+    "How often do you use your imagination to imagine the results or consequences of specific actions?",
+    "How could you set aside more time for deliberate mental simulation?"
+  ],
+  "system_dependencies": [
+    "pattern-matching",
+    "interpretation",
+    "scarcity"
+  ]
+}

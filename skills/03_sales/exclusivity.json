@@ -1,0 +1,21 @@
+{
+  "concept_title": "Exclusivity",
+  "core_definition": "In most sales situations, it's in your best interest to maintain Exclusivity: creating a unique offer or quality that other firms can't match.",
+  "underlying_mechanism": "If you're the only person or company that offers what your prospect wants, you're in a very strong position to negotiate on favorable terms. Exclusive offers make it much easier to maintain high Perceived Value, since there's no direct competition. Substitutes or alternatives may exist, but if a prospect is set on your specific offer, they'll have to obtain it through you, making it far easier to set high prices and maintain healthy Profit Margin. Exclusive offers are easier to create when you're creating something new, which means an exclusivity strategy makes the most sense for Products and Services.",
+  "concrete_examples": [
+    "Apple and the iPhone: If you want to purchase an iPhone, you'll have to buy it through Apple — they're the sole source.",
+    "Costco's 'Kirkland Signature' brand is a way of creating exclusivity.",
+    "Trader Joe's strategy of negotiating with manufacturers to create unique products."
+  ],
+  "diagnostic_questions": [
+    "Do you have any exclusive offers?",
+    "What would you need to do to create an exclusive offer with high profit margins?"
+  ],
+  "system_dependencies": [
+    "Next Best Alternative",
+    "Three Universal Currencies",
+    "Four Pricing Methods",
+    "Perceived Value",
+    "Profit Margin"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "concept_title": "Resale",
+  "core_definition": "Resale is the acquisition of an asset from a wholesale seller, followed by sale to a retail buyer at a higher price. Resellers are valuable because they help wholesalers sell products without having to find individual purchasers.",
+  "underlying_mechanism": "To provide value as a reseller: (1) Purchase product as inexpensively as possible, usually in bulk; (2) Keep product in good condition until sale \u2014 damaged goods can't be sold; (3) Find potential purchasers as quickly as possible to keep inventory costs low; (4) Sell for as high a markup as possible, preferably a multiple of purchase price. Sourcing good products at low prices and managing inventory levels are the keys. Successful resellers establish close relationships with suppliers to ensure reliable supply at low prices.",
+  "concrete_examples": [
+    "Farmer \u2192 grocery chain: selling apples to millions of individuals would be inefficient; selling all to a grocery chain lets the farmer focus on growing. The grocery then sells to individual consumers at a higher price.",
+    "Major retailers: Wal-Mart, Tesco, Barnes & Noble, Land's End \u2014 purchase low from manufacturers, sell high quickly"
+  ],
+  "diagnostic_questions": [
+    "Does delivering value as a reseller make sense for your business idea?",
+    "If so, what do you need to plan for to make it successful?"
+  ],
+  "system_dependencies": [
+    "Lease",
+    "Agency",
+    "12 Standard Forms of Value"
+  ]
+}

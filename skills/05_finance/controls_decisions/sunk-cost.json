@@ -1,0 +1,20 @@
+{
+  "concept_title": "Sunk Cost",
+  "core_definition": "Sunk Costs are investments of time, energy and resources that can't be recovered once they're made. Continuing to invest in a project to recoup lost resources doesn't make sense — throwing 'good money after bad' is not a winning strategy.",
+  "underlying_mechanism": "Sunk Costs are easy to understand but hard to practice. When you sink years into a career you don't want, or millions into a project that needs millions more, it's difficult to walk away. But there's nothing you can do about past investments — all you can do is act based on information you have now. The emotional attachment to past investments can override rational decision-making, leading people to continue investing in losing propositions.",
+  "concrete_examples": [
+    "The story of Grandpa's construction: The 'Baranel' apartment building was expected to cost $300,000. Hidden blue clay deposits made the foundation unstable, requiring far more excavation. Instead of walking away, Grandpa continued — he'd already spent so much. The project ended up costing over $1 million (three times the estimate), and he spent the rest of his career handling angry investors and lawyers.",
+    "When you sink years into a career you don't want, or millions into a project that needs millions more, it's difficult to walk away."
+  ],
+  "diagnostic_questions": [
+    "If you had not already invested in this project, would you start investing in it today based on the information you have now?",
+    "Are you continuing to invest only because of past investments you can't recover, or because the future outlook genuinely justifies it?",
+    "Are you throwing 'good money after bad'?"
+  ],
+  "system_dependencies": [
+    "Opportunity Cost — what you give up by continuing to invest in a losing proposition",
+    "Decision — the act of choosing whether to continue or abandon a course of action",
+    "Cognitive Bias — the psychological tendency to irrationally consider sunk costs",
+    "Loss Aversion — the tendency to prefer avoiding losses over acquiring equivalent gains"
+  ]
+}

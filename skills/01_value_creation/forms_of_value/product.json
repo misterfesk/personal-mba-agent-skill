@@ -1,0 +1,20 @@
+{
+  "concept_title": "Product",
+  "core_definition": "Products are tangible forms of value \u2014 self-contained units of economic value that can be duplicated, multiplied, and scaled. To make money using Products: create something people want, produce it as inexpensively as possible at acceptable quality, sell as many units as possible at the highest market price, and keep inventory to fulfill future orders.",
+  "underlying_mechanism": "Required to run a product business: (1) Create a tangible item people want; (2) Produce inexpensively while maintaining acceptable quality; (3) Sell maximum units at highest market-bearing price; (4) Keep enough inventory to fulfill orders as they arrive. Products can be durable (cars, computers, vacuum cleaners) or consumable (apples, donuts, medications) or intangible (software, e-books, MP3s). Products scale better than other forms of value because they can be duplicated \u2014 the product is created once but copies can be delivered millions of times.",
+  "concrete_examples": [
+    "The Personal MBA book: must be written, typeset, printed, bound, and shipped to bookstores. Must sell for more than it cost to create, print, and distribute.",
+    "Durable products: cars, computers, vacuum cleaners",
+    "Consumable products: apples, donuts, prescription medications",
+    "Intangible products: software, e-books, MP3s"
+  ],
+  "diagnostic_questions": [
+    "Does delivering value as a product make sense for your business idea?",
+    "If so, what do you need to plan for to make it successful?"
+  ],
+  "system_dependencies": [
+    "Service",
+    "Shared Resource",
+    "12 Standard Forms of Value"
+  ]
+}

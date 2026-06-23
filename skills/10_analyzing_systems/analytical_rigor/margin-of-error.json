@@ -1,0 +1,19 @@
+{
+  "concept_title": "Margin of Error",
+  "core_definition": "Margin of Error is an estimate of how much you can trust your conclusions from a given set of observed Samples. Small sample sizes can lead to misleading measurements.",
+  "underlying_mechanism": "The more samples you take, the higher the confidence interval of your measurement. Each sample adds information, reducing uncertainty. The larger your sample, the more confidence you can have in the accuracy of your measurements. Wide margins of error from small samples can significantly distort conclusions.",
+  "concrete_examples": [
+    "Flipping a trick coin five times and getting two heads and three tails is not enough to determine if it's biased. Flipping it 1,000 times provides much higher confidence.",
+    "A political poll of 50 people has a much wider margin of error than a poll of 5,000 people, making the former nearly useless for predicting election outcomes."
+  ],
+  "diagnostic_questions": [
+    "How confident are you in the quality of your measurements and analysis?",
+    "Is it possible to increase your sample size to add confidence to your assessment?"
+  ],
+  "system_dependencies": [
+    "Sampling",
+    "Ratio",
+    "Key Performance Indicator",
+    "Typicality"
+  ]
+}

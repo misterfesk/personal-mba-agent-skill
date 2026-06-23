@@ -1,0 +1,15 @@
+{
+  "concept_title": "Flow",
+  "core_definition": "Every system has _Flows_: movements of resources in and out of the system. _Inflows_ are resources moving into the system, like water into a sink. _Outflows_ are resources moving out of the system, like money out of a bank account. Understand the Flows to understand the system.",
+  "underlying_mechanism": "No matter what a system actually does, it will have _Flows_-movements of resources into and out of the system.",
+  "concrete_examples": [
+    "_Inflows_ are resources moving into a system: water into a sink, money into a bank account, raw materials into an assembly line, new hires into a company.",
+    "_Outflows_ are resources flowing out of a system: water draining from a sink, money flowing out of a bank account, finished goods exiting an assembly line, employees leaving the company.",
+    "Follow the flows, and you're on your way to understanding how the system works."
+  ],
+  "diagnostic_questions": [
+    "What are the inflows and outflows of the system you're investigating?",
+    "How fast are they flowing in, and how quickly are they flowing out?"
+  ],
+  "system_dependencies": []
+}

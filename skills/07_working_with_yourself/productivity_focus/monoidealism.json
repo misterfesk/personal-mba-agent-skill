@@ -1,0 +1,17 @@
+{
+  "concept_title": "Monoidealism",
+  "core_definition": "Monoidealism is the state of focusing your energy and attention only on one thing. It's often called a \"flow\" state: clear, focused attention on one subject for a long period of time.",
+  "underlying_mechanism": "'Monoidealism'\n\nMuch has been written in the past few years about the subject of productivity-how to get more done.\n\nBooks like Getting Things Done, The Power of Less, and Master Your Workday Now! all propose different methods of achieving workflow nirvana.",
+  "concrete_examples": [
+    "You job is to focus on a single task for the entire duration-if you get stuck, keep focusing until the timer goes off."
+  ],
+  "diagnostic_questions": [
+    "How often do you find yourself working in a monoideal state?",
+    "Using the techniques above, can you restructure your work to make it easier to 'just do it'?"
+  ],
+  "system_dependencies": [
+    "Akrasia",
+    "Cognitive Switching Penalty",
+    "Doomsday Scenario"
+  ]
+}

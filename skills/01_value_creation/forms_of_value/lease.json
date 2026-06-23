@@ -1,0 +1,18 @@
+{
+  "concept_title": "Lease",
+  "core_definition": "A Lease involves acquiring an asset, then allowing another person to use it for a predefined time in exchange for a fee. It benefits the customer by allowing use of an asset for less than the outright purchase price.",
+  "underlying_mechanism": "To provide value via a lease: (1) Acquire an asset people want to use; (2) Lease the asset to a paying customer on favorable terms; (3) Protect yourself from unexpected or adverse events including loss or damage of the leased asset. The asset can be almost anything \u2014 cars, boats, houses, DVDs \u2014 as long as it's durable enough to survive rental and return ready for reuse. Must ensure lease revenue covers the purchase price of the asset before it wears out or is lost. Plan for repair and replacement costs to ensure you're charging enough to cover loss or damage.",
+  "concrete_examples": [
+    "Luxury car or speedboat: can't afford tens of thousands to buy, but can lease/rent for a few hundred per month",
+    "Housing: leasing makes it possible to live in an expensive building for much less than purchasing or building it yourself. After lease is up, the asset can be leased to someone else."
+  ],
+  "diagnostic_questions": [
+    "Does delivering value via a lease make sense for your business idea?",
+    "If so, what do you need to plan for to make it successful?"
+  ],
+  "system_dependencies": [
+    "Agency",
+    "Audience Aggregation",
+    "12 Standard Forms of Value"
+  ]
+}

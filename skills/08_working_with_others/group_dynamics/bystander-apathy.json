@@ -1,0 +1,13 @@
+{
+  "concept_title": "Bystander Apathy",
+  "core_definition": "_Bystander Apathy_ is an inverse relationship between the number of people who could take action and the number of people who actually choose to act.",
+  "underlying_mechanism": "'Bystander Apathy'\n\nGrowing up, I was very active in the Boy Scouts.\n\nThe standard Scout program covers First Aid, CPR, and emergency management-basic training that prepares you to handle the most common emergencies you're likely to face.",
+  "concrete_examples": [
+    "The standard Scout program covers First Aid, CPR, and emergency management-basic training that prepares you to handle the most common emergencies you're likely to face."
+  ],
+  "diagnostic_questions": [
+    "*   Does each task have an individual owner?",
+    "*   Is it absolutely clear who's responsible for what, and when it needs to be done?"
+  ],
+  "system_dependencies": []
+}

@@ -1,0 +1,21 @@
+{
+  "concept_title": "Cash Flow Statement",
+  "core_definition": "The Cash Flow Statement is straightforward: it's an examination of a company's bank account over a certain period of time. Think of it like a checking account ledger: deposits of cash flow in, and withdrawals of cash flow out.",
+  "underlying_mechanism": "Every Cash Flow Statement covers a specific period of time: a day, a week, a month, a year. Shorter periods are most useful for making sure the company doesn't run out of cash. Longer periods are more useful for tracking performance over time. Cash tends to come from three primary sources: operations (selling offers and buying inputs), investing (collecting dividends and paying for capital expenses), and financing (borrowing money and paying it back). Barring outright fraud, cash is either in the bank account or it's not. Many investors use free cash flow — the amount of cash a business collects from operations minus cash spent for capital equipment and assets.",
+  "concrete_examples": [
+    "A retailer that buys products from a manufacturer on credit: they receive inventory but don't have to pay for 90 days; sales roll in and cash position grows, but when the invoice comes due the truth emerges.",
+    "A business using cash accounting where payments are received immediately for products and services, with no inventory to manage — simple accounting suffices.",
+    "Free cash flow calculation: cash from operations minus capital expenditures, indicating whether a business can sustain itself without constant capital investment."
+  ],
+  "diagnostic_questions": [
+    "Do you have a current Cash Flow Statement?",
+    "If not, can you create one?"
+  ],
+  "system_dependencies": [
+    "Operations — selling offers and buying inputs",
+    "Investing — collecting dividends and paying for capital expenses",
+    "Financing — borrowing money and paying it back",
+    "Free Cash Flow — metric derived from the Cash Flow Statement",
+    "Resilience — more cash provides more options and resilience"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "concept_title": "Bundling and Unbundling",
+  "core_definition": "Bundling means repurposing value that you already created to create even more value by combining multiple small offers into one large offer. The more offers contained in a bundle, the higher the Perceived Value of the bundle will be. Unbundling is the opposite of bundling, it means splitting an offer into multiple smaller offers. Bundling and unbundling help create value for different customers without having to create something new.",
+  "underlying_mechanism": "The benefit of making your offers small and modular is that it allows you to take advantage of a strategy called bundling. Bundling allows you to repurpose value that you have already created to create even more value. Bundling occurs when you combine multiple smaller offers into a single large offer. Typically, the more offers contained in the bundle, the higher the Perceived Value of the offer, and the more the business can charge. Unbundling is the opposite of bundling: it's taking one offer and splitting it up into multiple offers. Bundling and unbundling can help you create value for different types of customers without requiring the creation of something new. By combining offers and forms in various configurations, you can offer your customers exactly what they want.",
+  "concrete_examples": [
+    "In the mobile phone industry, a mobile phone (a physical product) is bundled with a monthly service plan (a subscription) for a single price.",
+    "Buy-one-get-one-free offers at the grocery store are a form of bundling.",
+    "Mobile phone providers add things like more minutes, unlimited text messaging, and Internet service onto the basic service plan. The more benefits provided, the more a customer is typically willing to pay on a monthly basis for the entire package.",
+    "A good example of unbundling is selling MP3 downloads of a single album instead of the CD. Customers may not be willing to pay $10 for an entire album, but they may be willing to pay a dollar or two for the songs they particularly like. Unbundling the album into individual units opens the way to sales that wouldn't otherwise happen."
+  ],
+  "diagnostic_questions": [
+    "Can you bundle or unbundle your offer? How?",
+    "What could you offer if you did?"
+  ],
+  "system_dependencies": [
+    "Modularity",
+    "Prototype",
+    "The Mercenary Rule"
+  ]
+}

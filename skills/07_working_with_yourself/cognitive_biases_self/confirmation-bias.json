@@ -1,0 +1,19 @@
+{
+  "concept_title": "Confirmation Bias",
+  "core_definition": "Confirmation Bias is the tendency for people to look for information that supports their conclusions, and ignore information that might prove them wrong. The stronger the opinion, the more we ignore sources that challenge it.",
+  "underlying_mechanism": "'Confirmation Bias'\n\nParadoxically, one of the best ways to figure out whether or not you're right is to actively look for information that proves you're wrong.\n\nConfirmation Bias is the general tendency for people to pay attention to information that supports their conclusions, and ignore information that doesn't. No one particularly likes to learn they've made a bad decision, so we tend to filter the information we pay attention to.",
+  "concrete_examples": [
+    "Paradoxically, one of the best ways to figure out whether or not you're right is to actively look for information that proves you're wrong.",
+    "Confirmation Bias is the general tendency for people to pay attention to information that supports their conclusions, and ignore information that doesn't. No one particularly likes to learn they've made a bad decision, so we tend to filter the inform"
+  ],
+  "diagnostic_questions": [
+    "How much time are you spending seeking evidence that you're right vs. evidence that you're wrong?",
+    "When you come across disconfirming evidence, how seriously do you consider it?",
+    "How can you consider more disconfirming evidence?"
+  ],
+  "system_dependencies": [
+    "Excessive Self-Regard Tendency",
+    "Hindsight Bias",
+    "Hedonic Treadmill"
+  ]
+}

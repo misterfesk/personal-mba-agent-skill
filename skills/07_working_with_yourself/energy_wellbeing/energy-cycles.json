@@ -1,0 +1,19 @@
+{
+  "concept_title": "Energy Cycles",
+  "core_definition": "Your body has Energy Cycles: natural rhythms of energy during the day. Hacking your Energy Cycles can sound tempting but it's ultimately unproductive.",
+  "underlying_mechanism": "'Energy Cycles'\n\nHere's the problem with \"time management\": time is not what needs to be managed.\n\nNo matter what you Choose to do, time will inevitably pass.",
+  "concrete_examples": [
+    "Here's the problem with \"time management\": time is not what needs to be managed.",
+    "No matter what you Choose to do, time will inevitably pass."
+  ],
+  "diagnostic_questions": [
+    "When do you feel most energetic?",
+    "What times of the day work best to do certain kinds of work?",
+    "What do you do to manage your energy during the day?"
+  ],
+  "system_dependencies": [
+    "Performance Load",
+    "Stress & Recovery",
+    "Doomsday Scenario"
+  ]
+}

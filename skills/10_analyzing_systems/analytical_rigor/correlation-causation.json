@@ -1,0 +1,21 @@
+{
+  "concept_title": "Correlation and Causation",
+  "core_definition": "Causation is a complete chain of cause and effect. Correlation means that the given measurements tend to be associated with each other. Correlation is not Causation\u2014just because one measurement is associated with another doesn't mean it was caused by it.",
+  "underlying_mechanism": "In complex systems with many variables and Interdependencies, it's often extremely difficult to find true causality. The more changes that happen in a system, the higher the likelihood that more than one change had an impact on the result. Adjusting for known variables can help isolate potential causes. The more you can isolate the change from other factors, the more confidence you can have in causation.",
+  "concrete_examples": [
+    "Billiards: knowing the exact position of every ball and the force applied allows complete causal calculation of the path and result.",
+    "People who suffer heart attacks eat 57 bacon double cheeseburgers per year\u2014but they also take 365 showers and blink 5.6 million times. Correlation \u2260 causation.",
+    "A 30-second TV ad runs and sales increase 30%\u2014but maybe a convention came to town, or school let out, or a promotion ran simultaneously."
+  ],
+  "diagnostic_questions": [
+    "Are you finding causation, or correlation?",
+    "How can you adjust for different variables to isolate the effects of the changes you make?"
+  ],
+  "system_dependencies": [
+    "Typicality",
+    "Norms",
+    "Margin of Error",
+    "Interdependence",
+    "Mental Simulation"
+  ]
+}

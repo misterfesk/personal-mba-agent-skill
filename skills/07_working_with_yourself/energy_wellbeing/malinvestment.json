@@ -1,0 +1,13 @@
+{
+  "concept_title": "Malinvestment",
+  "core_definition": "Malinvestment is a sub-optimal investment of resources, time, attention, or energy.",
+  "underlying_mechanism": "'Malinvestment'\n\nOften, we make Decisions that don't turn out the way we expect: unnecessary purchases, bad hires, poor investments, and wasted energy.\n\nThis type of error is called Malinvestment: a \"bad\" or \"poor\" investment.",
+  "concrete_examples": [
+    "Often, we make Decisions that don't turn out the way we expect: unnecessary purchases, bad hires, poor investments, and wasted energy.",
+    "This type of error is called Malinvestment: a \"bad\" or \"poor\" investment."
+  ],
+  "diagnostic_questions": [],
+  "system_dependencies": [
+    "(none listed on page)"
+  ]
+}

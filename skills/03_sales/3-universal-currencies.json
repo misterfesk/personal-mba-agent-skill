@@ -1,0 +1,19 @@
+{
+  "concept_title": "3 Universal Currencies",
+  "core_definition": "In every negotiation, there are 3 Universal Currencies on the table: Resources (tangible items like money, oil, etc.), Time (the universal limit of capacity), and Flexibility (the cost of not doing something else, which is a very real Opportunity Cost).",
+  "underlying_mechanism": "In every negotiation, there are 3 Universal Currencies: resources, time, and flexibility. Any one of these currencies can be traded for more or less of the others.\n\nResources are tangible items like money, gold, oil, etc. Resources are physical: you can hold them in your hand.\n\nTime is the second major currency. If you go to work as an hourly employee, you are trading a certain amount of time and effort for a certain amount of resources. You can also trade resources for time: you can offer to pay other people in exchange for their work, which is the essence of employment, contracting, and freelancing.\n\nFlexibility is the third universal currency—one that is usually quite underrated. Becoming a salaried employee isn't a straightforward exchange of resources for effort—you're also giving up a certain amount of flexibility. There's an implicit agreement that you won't work on other things when you're supposed to be working for the company, which is a very real Opportunity Cost.\n\nIt's entirely possible to negotiate for a greater or lesser degree of flexibility by trading off effort or resources. For example, you can decrease your effort and increase your flexibility by working part-time, in exchange for less resources. Purchasing a house requires less time if you agree to a thirty-year mortgage vs. saving up to buy it outright, at the cost of additional resources (interest) and dramatically decreased flexibility.\n\nIt's possible to gain more of any of these desired currencies by finding appropriate Trade-offs between one or more of the others. If you'd like additional compensation in the form of a raise or larger contract, you can give up time or flexibility as a trade-off. If you'd like a bit more flexibility or time off in your working arrangements, you can negotiate a decrease in salary to compensate.",
+  "concrete_examples": [
+    "Example — Resources: If you want to buy some furniture, you can offer money in exchange. If you're selling your car, the purchaser could give you a bar of gold or a mint first-edition issue of Action Comics #1, which features the first appearance of Superman in print. You're simply trading one resource for another.",
+    "Example — Flexibility: Purchasing a house requires less time if you agree to a thirty-year mortgage vs. saving up to buy it outright, at the cost of additional resources (interest) and dramatically decreased flexibility."
+  ],
+  "diagnostic_questions": [
+    "Do a quick audit: how much resources, effort, and flexibility do you have at your disposal?",
+    "Which of these currencies would you most like to increase?",
+    "How can you trade for more of what you value?"
+  ],
+  "system_dependencies": [
+    "Exclusivity",
+    "3 Dimensions Of Negotiation",
+    "Common Ground"
+  ]
+}

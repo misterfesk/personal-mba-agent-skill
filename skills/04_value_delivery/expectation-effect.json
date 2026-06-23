@@ -1,0 +1,24 @@
+{
+  "concept_title": "The Expectation Effect",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/expectation-effect/",
+  "core_definition": "A customer's perception of quality relies on expectations and performance. The relationship can be expressed as: Quality = Performance - Expectations. After a purchase is made, the performance must surpass expectations for the customer to be satisfied.",
+  "underlying_mechanism": "Customer expectations must be high enough to motivate purchase, but value-delivery performance must exceed those expectations for satisfaction. If performance exceeds expectations, perceived quality is high. If performance falls short, perceived quality is low regardless of absolute quality. The best way to consistently surpass expectations is to provide an unexpected bonus in addition to the expected value.",
+  "concrete_examples": [
+    "Zappos: Offers free shipping and free returns (standard Risk Reversal), but secretly upgrades most orders to overnight delivery as a surprise — the unexpected speed delights customers far more than if it were advertised.",
+    "Apple iPhone (1st gen): Massively successful because customers expected something good and received benefits beyond expectations.",
+    "Apple iPhone 3G: Objectively better (faster, more features, lower price) but perceived as disappointing because pre-launch expectations were impossibly high, and roll-out glitches reinforced the letdown."
+  ],
+  "diagnostic_questions": [
+    "What do your customers expect going into a transaction?",
+    "How can you deliver on that consistently, then give them something unexpected and valuable?"
+  ],
+  "system_dependencies": [
+    "Distribution Channel",
+    "Predictability",
+    "Throughput",
+    "Risk Reversal",
+    "Reputation",
+    "Quality"
+  ]
+}

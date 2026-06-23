@@ -1,0 +1,18 @@
+{
+  "concept_title": "Service",
+  "core_definition": "A Service involves helping or assisting someone in exchange for a fee. Services can be very lucrative but are hard to duplicate because your time and energy are finite resources. The trade-off is that services don't scale as well as products.",
+  "underlying_mechanism": "To create a successful service: (1) Have employees capable of a skill or ability other people require but can't/won't/don't want to do themselves; (2) Ensure consistently high quality; (3) Attract and retain paying customers. Services depend on the provider's investment of time and energy \u2014 both finite. A heart surgeon can only complete so many four-hour operations per day. If developing a service, charge enough to compensate for the time invested daily; otherwise you'll work too hard for too little reward.",
+  "concrete_examples": [
+    "Barbershop: a haircut is not a product you can purchase from a shelf \u2014 the service is the series of actions the stylist uses to transform your hairstyle",
+    "Service providers: doctors, freelance designers, massage therapists, lawn care providers, consultants"
+  ],
+  "diagnostic_questions": [
+    "Does delivering value as a service make sense for your business idea?",
+    "If so, what do you need to plan for to make it successful?"
+  ],
+  "system_dependencies": [
+    "Shared Resource",
+    "Subscription",
+    "12 Standard Forms of Value"
+  ]
+}

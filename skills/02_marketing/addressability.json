@@ -1,0 +1,16 @@
+{
+  "concept_title": "Addressability",
+  "core_definition": "Addressability is a measure of how easy it is to get in touch with people who might want what you're offering.",
+  "underlying_mechanism": "Addressability measures how easy it is to get in touch with people who might want what you're offering. A highly addressable audience can be reached quickly and easily. A non-addressable audience can only be reached with extreme hardship, or isn't Receptive and doesn't want to be reached at all. The Internet has dramatically improved the addressability of many markets by making it possible to reach people via advertising, blogs, discussion boards, and databases. If you choose to serve an addressable market before committing to an offer, it'll be significantly easier to market your offer without breaking the bank.",
+  "concrete_examples": [
+    "Yoga is a good example of a highly addressable market. It's relatively easy to find places where people are already paying attention to yoga-related information: studios, popular magazines like Yoga Journal, conferences, Web sites, etc. Yoga is an $8-billion industry worldwide.",
+    "Sensitive or embarrassing topics tend to have low addressability. Chronic medical conditions like psoriasis or ulcerative colitis are difficult to find and reach because sufferers typically don't gather in the same place or read the same things.",
+    "Doctors are more addressable: they have publicly listed addresses and phone numbers, and are willing and able to meet with drug company representatives about new offerings.",
+    "The Internet has dramatically improved the addressability of many markets. People who have a sensitive medical condition are highly likely to search for information anonymously on the Internet, which is addressable via advertising."
+  ],
+  "diagnostic_questions": [
+    "What do your probable purchasers pay active attention to?",
+    "Do they congregate in groups you have (or can obtain) access to in a quick and cost-effective way?"
+  ],
+  "system_dependencies": ["Point Of Market Entry", "Desire", "Narrative"]
+}

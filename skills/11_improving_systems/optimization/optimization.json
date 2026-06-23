@@ -1,0 +1,25 @@
+{
+  "concept_title": "Optimization",
+  "core_definition": "Optimization is the process of maximizing the output or minimizing the input of a system. Maximization focuses on Throughput; Minimization focuses on inputs like costs.",
+  "underlying_mechanism": "You cannot optimize multiple variables of a system at once\u2014if you're trying to maximize or minimize more than one thing, you're making Tradeoffs, not optimizing. Focus on one variable at a time to understand how changes affect the system and find causation, not just correlation.",
+  "concrete_examples": [
+    "Maximization: making changes to increase throughput (more units sold, more customers served).",
+    "Minimization: reducing costs to increase Profit Margin.",
+    "You can't reliably optimize across multiple variables\u2014pick the most important KPI and focus."
+  ],
+  "diagnostic_questions": [
+    "What single output are you trying to maximize?",
+    "How can you increase the output without overly compromising the system's flexibility and resilience?"
+  ],
+  "system_dependencies": [
+    "Intervention Bias",
+    "Refactoring",
+    "Automation",
+    "Tradeoffs",
+    "Throughput",
+    "Profit Margin",
+    "Key Performance Indicator",
+    "Correlation and Causation",
+    "Interdependence"
+  ]
+}

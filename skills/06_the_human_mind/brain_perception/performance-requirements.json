@@ -1,0 +1,17 @@
+{
+  "concept_title": "Performance Requirements",
+  "core_definition": "Your body has _Performance Requirements_. If you don't give your body what it needs to run, you'll stop functioning before you reach your goals. You need nutrition, rest and exercise to be productive. Eat high-quality food. Exercise regularly. Get at least seven to eight hours of sleep each night. Get enough sun, but not too much. Feed your brain the raw materials it needs to run.",
+  "underlying_mechanism": "Pounding Red Bull and pulling all-nighters can only take you so far. If you want to do good work, taking care of yourself isn't optional. Your mind is first and foremost a physical system. The human body has Performance Requirements. Just as a car can't run with an empty gas tank, your body can't operate for long without necessary inputs. Nutrition, exercise, and rest are the inputs your body converts into productive energy.",
+  "concrete_examples": [
+    "Pounding Red Bull and pulling all-nighters can only take you so far. If you want to do good work, taking care of yourself isn't optional. Your mind is first and foremost a physical system. The human body has Performance Requirements. Just as a car can't run with an empty gas tank, your body can't operate for long without necessary inputs. Nutrition, exercise, and rest are the inputs your body converts into productive energy."
+  ],
+  "diagnostic_questions": [
+    "How are you treating your body? Are all of your physical needs being met?",
+    "What can you do to make taking care of yourself a bigger priority?"
+  ],
+  "system_dependencies": [
+    "caveman-syndrome",
+    "the-onion-brain",
+    "scarcity"
+  ]
+}

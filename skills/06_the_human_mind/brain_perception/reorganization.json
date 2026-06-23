@@ -1,0 +1,18 @@
+{
+  "concept_title": "Reorganization",
+  "core_definition": "_Reorganization_ is a random action that occurs when a Reference Level is violated, but you don't know how to bring it back under control. This is what happens when people feel \"unhappy with their jobs\" or have a \"quarter-life crisis.\"",
+  "underlying_mechanism": "Whenever a perception violates the system's Reference Level, action will occur. Sometimes you don't know exactly what is wrong or how to fix it. Think of \"job satisfaction\" - if your perception is lower than you think it should be, your brain kicks into action.",
+  "concrete_examples": [
+    "Whenever a perception violates the system's Reference Level, action will occur. Sometimes you don't know exactly what is wrong or how to fix it. Think of \"job satisfaction\" - if your perception is lower than you think it should be, your brain kicks into action.",
+    "Reorganization is random action that occurs when a reference level is violated but you don't know what to do. The \"quarter-life\" or \"mid-life\" crisis is a perfect example. Reorganization is the neurological basis of learning. Our minds are learning machines that associate causes with effects via Pattern Matching."
+  ],
+  "diagnostic_questions": [
+    "Do you feel like something is wrong, but you don't know why, or how to fix it?",
+    "How can you embrace reorganization as a quest to learn instead of repressing the impulse?"
+  ],
+  "system_dependencies": [
+    "guiding-structure",
+    "conflict",
+    "inhibition"
+  ]
+}

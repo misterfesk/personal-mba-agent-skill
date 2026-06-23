@@ -1,0 +1,12 @@
+{
+  "concept_title": "Entropy",
+  "core_definition": "Systems fall into disorder over time as the environment they operate within changes. Entropy makes maintenance an important and valuable activity.",
+  "underlying_mechanism": "Left to their own devices, complex systems fall into disorder.",
+  "concrete_examples": [
+    "Entropy is the natural tendency for complex systems to degrade over time. Systems that remain operating over long periods of time require active maintenance and improvement.",
+    "This phenomenon has a simple explanation: the Environment the system operates within changes over time. Those Changes affect both the operation of system itself and the Selection Tests the system must pass.",
+    "Entropy is everywhere. Without adequate nutrition, your health will suffer. Roads need to be resurfaced or they'll develop potholes. Software needs to be updated."
+  ],
+  "diagnostic_questions": [],
+  "system_dependencies": []
+}

@@ -1,0 +1,22 @@
+{
+  "concept_title": "Income Statement",
+  "core_definition": "An Income Statement is a financial report that calculates a business' profitability. If the business manages an inventory or extends credit to customers, a simple cash flow analysis can be misleading.",
+  "underlying_mechanism": "In accrual accounting, revenue is recognized immediately when a sale is made, and the expenses associated with that sale are incurred in the same time period. Accountants call this the matching principle. The general format: Revenue - Cost of Goods Sold - Expenses - Taxes = Net Profit. Income Statements include many estimates and assumptions — large expenses like equipment purchases involve a huge cash outlay, but the Income Statement attributes a small piece of the expense to each sales period (Amortization). By changing when revenue is recognized and how expenses are matched, accountants can significantly alter the reported profit.",
+  "concrete_examples": [
+    "A retailer buys products on credit (90-day terms), sells them, and looks profitable by cash accounting — but when the invoice comes due, the company discovers it actually lost money.",
+    "Cash accounting is ideal for simple businesses with immediate payment and no inventory; accrual accounting is needed when inventory or credit is involved.",
+    "The matching principle: a $120,000 equipment purchase with a 10-year life is attributed as $12,000 per year on the Income Statement, not $120,000 all at once."
+  ],
+  "diagnostic_questions": [
+    "Do you have a current Income Statement?",
+    "If not, can you create one?"
+  ],
+  "system_dependencies": [
+    "Revenue — the top line of the Income Statement",
+    "Cost of Goods Sold — direct costs of producing the product/service",
+    "Expenses — operating costs",
+    "Taxes — government obligations",
+    "Net Profit — the bottom line",
+    "Amortization — spreading large expenses over time"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "concept_title": "Financial Ratios",
+  "core_definition": "Financial Ratios are beneficial because they allow you to make comparisons very quickly. Financial Ratios are useful for sanity-checking profit, debt, cash, and efficiency without spending too much time.",
+  "underlying_mechanism": "Once you've compiled your business' basic financial reports, you can calculate Financial Ratios: comparisons of two important elements of your business. Looking at how these ratios change over time helps you see how the business is changing. Comparing the ratios to industry averages makes it easy to see if the company is performing like a typical company or if something is odd. There are four main categories: Profitability ratios (e.g., Profit Margin, Return on Assets), Leverage ratios (e.g., Debt-to-Equity, Interest Coverage), Liquidity ratios (e.g., Current Ratio, Quick Ratio), and Efficiency ratios (e.g., inventory turnover, Day Sales Outstanding).",
+  "concrete_examples": [
+    "Return on Assets = net profit divided by total assets — tells you what percentage of every dollar invested was returned as profit.",
+    "Debt-to-Equity = total liabilities divided by shareholder's equity — tells you how many dollars borrowed for every $1 in owner's equity.",
+    "Current Ratio = current assets divided by current liabilities — indicates ability to pay bills.",
+    "Quick Ratio = (current assets minus inventory) divided by current liabilities — a stricter liquidity measure."
+  ],
+  "diagnostic_questions": [
+    "Which financial ratios are most important for your business?",
+    "Which ratios are important in your industry?"
+  ],
+  "system_dependencies": [
+    "Profit Margin — basic profitability ratio",
+    "Balance Sheet — source of asset, liability, and equity data",
+    "Income Statement — source of profit and revenue data",
+    "Cash Flow Statement — source of cash position data",
+    "Industry Norms — for comparison benchmarks"
+  ]
+}

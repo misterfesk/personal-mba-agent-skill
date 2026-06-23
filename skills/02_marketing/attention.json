@@ -1,0 +1,19 @@
+{
+  "concept_title": "Attention",
+  "core_definition": "The most important rule of Marketing: Attention is limited. People are expert at filtering, because they can't pay attention to everything. To be noticed you need to find a way to be more interesting or useful than your competition.",
+  "underlying_mechanism": "Modern life is overloaded with demands on your Attention. Everyone has too many things to do, and too little time to do them all. Rule #1 of marketing is that your potential customer's attention is limited. To compensate, you filter: you ration your attention, allocating more to things you care about and less to things you don't. To get someone's attention, you have to find a way around their filters. High-quality attention must be earned — you're competing against everything else in their world. You want the attention of prospects who will purchase from you, not just any attention. Business is about making profitable sales, not winning a popularity contest.",
+  "concrete_examples": [
+    "Walking down the street in a pink bunny suit while yelling will get you attention, but it won't get you sales — some kinds of attention aren't worth having.",
+    "Being featured on national television or on a huge website often fails to deliver actual sales — broad publicity doesn't always convert."
+  ],
+  "diagnostic_questions": [
+    "Whose attention are you trying to get?",
+    "How? Why?",
+    "What's in it for them? Why should they care?"
+  ],
+  "system_dependencies": [
+    "Reputation",
+    "Receptivity",
+    "Controversy"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "concept_title": "Loan",
+  "core_definition": "A Loan is an agreement to let a borrower use a certain amount of resources for a period of time, in exchange for a series of payments equal to the original loan plus a predefined interest rate. Loans allow immediate access to products/services that would otherwise be too expensive to purchase outright.",
+  "underlying_mechanism": "To provide value via Loans: (1) Have money to lend; (2) Find people who want to borrow; (3) Set an interest rate that compensates adequately; (4) Estimate and protect against the possibility the loan won't be repaid. Compound interest on top of principal means the lender collects much more than the original loan \u2014 for long-term loans like mortgages, often 2-3x more. After the loan is made, little additional work is required aside from collecting payments \u2014 unless the borrower stops paying. Underwriting (identifying loan risk) is critically important; lenders often require collateral. If the loan is not repaid, ownership of collateral transfers to the lender, then sold to recoup lost funds.",
+  "concrete_examples": [
+    "Mortgages: allow people to live in houses without hundreds of thousands in the bank",
+    "Auto loans: allow driving new vehicles with monthly payment instead of 100% down payment",
+    "Credit cards: allow purchasing goods/services immediately, then paying over several months"
+  ],
+  "diagnostic_questions": [
+    "Does delivering value via lending assets to others make sense for your business idea?",
+    "If so, what do you need to plan for to make it successful?"
+  ],
+  "system_dependencies": [
+    "Option",
+    "Insurance",
+    "12 Standard Forms of Value"
+  ]
+}

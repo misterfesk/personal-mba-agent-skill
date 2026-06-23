@@ -1,0 +1,21 @@
+{
+  "concept_title": "Variance",
+  "core_definition": "Variance is the degree of fluctuation in a measure or set of data. It's possible to quantify the size of the fluctuations present in a data set. Measures of Variance are helpful in identifying patterns when you can't examine all of the variables.",
+  "underlying_mechanism": "Using statistical process control, starting with a mean or median, you can quantify the size of fluctuations in data. This gives you a typical value, an upper normal boundary, and a lower normal boundary\u2014a range of expected normal values. Data points that break the upper or lower bound are statistically significant, as are consecutive data points near the boundary.",
+  "concrete_examples": [
+    "Daily unit sales: if you sell 3,017 units on Monday, 2,967 on Tuesday, and 3,142 on Wednesday, variance analysis helps determine 'normal' daily sales.",
+    "If your normal upper bound is 3,500 units per day, a 4,000-unit day is worth investigating to see what caused the increase.",
+    "Tracking variance of customer-support requests, return requests, and warranty requests to take immediate action if an increase exceeds normal variation."
+  ],
+  "diagnostic_questions": [
+    "What is the typical value, upper bound, and lower bound for your key measurements?",
+    "Are you tracking variance to identify statistically significant changes in your system?"
+  ],
+  "system_dependencies": [
+    "Typicality",
+    "Decision",
+    "Sampling",
+    "Scale",
+    "Measurement"
+  ]
+}

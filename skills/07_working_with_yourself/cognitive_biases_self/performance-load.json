@@ -1,0 +1,18 @@
+{
+  "concept_title": "Performance Load",
+  "core_definition": "Performance Load is what happens when you have too many things to do. Above a certain point, your performance in all tasks decreases. You must set limits to be productive.",
+  "underlying_mechanism": "'Performance Load'\n\nBeing busy is better than being bored, but it's possible to be too busy for your own good.\n\nPerformance Load is a concept that explains what happens when you have too many things to do. Above a certain point, the more tasks a person has to do, the more their performance on all of those tasks decreases.",
+  "concrete_examples": [
+    "Being busy is better than being bored, but it's possible to be too busy for your own good.",
+    "Performance Load is a concept that explains what happens when you have too many things to do. Above a certain point, the more tasks a person has to do, the more their performance on all of those tasks decreases."
+  ],
+  "diagnostic_questions": [
+    "Are you overburdening yourself, or working in an environment that treats overwork as an expectation of the job?",
+    "What can you do to make your workload more sustainable?"
+  ],
+  "system_dependencies": [
+    "Hindsight Bias",
+    "Energy Cycles",
+    "Excessive Self-Regard Tendency"
+  ]
+}

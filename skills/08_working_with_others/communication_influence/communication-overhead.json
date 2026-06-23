@@ -1,0 +1,15 @@
+{
+  "concept_title": "Communication Overhead",
+  "core_definition": "_Communication Overhead_ is the proportion of time you spend communicating with your team instead of getting productive work done.",
+  "underlying_mechanism": "'Communication Overhead'\n\nThere's a reason high-performing surgical teams, military units, and sports teams tend to be small and focused: too much time spent in communication and coordination can kill a team's effectiveness.\n\n_Communication Overhead_ is the proportion of time you spend communicating with members of your team instead of getting productive work done.",
+  "concrete_examples": [
+    "There's a reason high-performing surgical teams, military units, and sports teams tend to be small and focused: too much time spent in communication and coordination can kill a team's effectiveness.",
+    "_Communication Overhead_ is the proportion of time you spend communicating with members of your team instead of getting productive work done."
+  ],
+  "diagnostic_questions": [
+    "*   How much of your team's time is spent communicating with each other vs. actually making progress toward the goal?",
+    "*   How can you reduce communication time while keeping everyone on the same page?",
+    "*   Could you feasibly reduce the size of the active team to decrease communication overhead?"
+  ],
+  "system_dependencies": []
+}

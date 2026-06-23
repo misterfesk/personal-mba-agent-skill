@@ -1,0 +1,13 @@
+{
+  "concept_title": "Selection Test",
+  "core_definition": "A _Selection Test_ is an environmental constraint that determines which systems self-perpetuate and which ones don't. It's like breathing air for a system: if a business doesn't bring enough revenue, it 'dies'. If the Environment changes, the Selection Tests change as well. If you can identify Selection Tests in a market, you'll be able to compete there more effectively.",
+  "underlying_mechanism": "Self-perpetuating systems can only self-perpetuate as long as they meet the Environmental conditions necessary to exist.",
+  "concrete_examples": [
+    "Many people think of selection tests as \"survival of the fittest\" but \"death of the unfit\" is more accurate. If a self-perpetuating system fails to satisfy a Selection Test, it will cease to exist."
+  ],
+  "diagnostic_questions": [
+    "What selection tests relate to the system in question?",
+    "Is the system able to change rapidly enough to changes in the environment?"
+  ],
+  "system_dependencies": []
+}

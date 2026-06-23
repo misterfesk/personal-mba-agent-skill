@@ -1,0 +1,29 @@
+{
+  "concept_title": "Barriers to Purchase",
+  "core_definition": "Selling anything is largely the process of identifying and eliminating Barriers to Purchase: anything that prevents your prospect from buying what you offer.",
+  "underlying_mechanism": "There are five standard objections in every sales process: (1) Loss Aversion: It costs too much; (2) It won't work; (3) It won't work for me; (4) I can wait; (5) It's too difficult. Objection #1 is best addressed via Framing and Value-Based Selling. Objections #2 and #3 are best addressed via Social Proof. Objections #4 and #5 are best addressed via Education-Based Selling. Once you have their Attention and Permission, there are two possible tactics if they still have objections: (1) Convince them that the objection isn't true, or (2) Convince them that the objection is irrelevant. Always try to negotiate with the decision-maker.",
+  "concrete_examples": [
+    "If you're selling a piece of software to a business that can save them $10 million dollars a year, and you're asking $1 million a year for a license, your software isn't expensive — it's effectively Free.",
+    "If the business doesn't realize it's losing $10 million in the first place, it's difficult to convince them that you can help. The best way is to make customers smarter by teaching them what you know about their business."
+  ],
+  "diagnostic_questions": [
+    "What objections might your prospects have to your offer?",
+    "What barriers are preventing them from saying 'yes'?",
+    "How can you alleviate their objections and remove as many barriers as possible?"
+  ],
+  "system_dependencies": [
+    "Damaging Admission",
+    "Risk Reversal",
+    "Reactivation",
+    "Framing",
+    "Value-Based Selling",
+    "Education-Based Selling",
+    "Social Proof",
+    "Visualization",
+    "Loss Aversion",
+    "Absence Blindness",
+    "Attention",
+    "Permission",
+    "Referrals"
+  ]
+}

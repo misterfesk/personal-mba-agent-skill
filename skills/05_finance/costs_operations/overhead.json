@@ -1,0 +1,21 @@
+{
+  "concept_title": "Overhead",
+  "core_definition": "Overhead is the minimum ongoing resources required for your business to continue operations.",
+  "underlying_mechanism": "Overhead represents the minimum ongoing resources required for a business to continue operation. This includes all things you need to run your business every month, regardless of whether you sell anything: salaries, rent, utilities, equipment repairs, and so on. The lower your Overhead, the less revenue the business requires to continue operation, and the more quickly you'll reach Sufficiency. For startups on fixed capital, investors watch your 'burn rate' closely — the slower the burn, the more chance you have to create a successful business. The lower your Overhead, the more flexibility you have.",
+  "concrete_examples": [
+    "A business spending heavily on office space, salaried employees, and equipment has high overhead and needs more monthly revenue just to stay open.",
+    "A lean startup with minimal fixed costs can survive much longer on the same amount of seed capital.",
+    "Venture capitalists watch 'burn rate' closely — if a startup burns through all capital without raising more, game over."
+  ],
+  "diagnostic_questions": [
+    "How much are you spending each month, even if you don't sell anything?",
+    "How can you minimize your business' expenses without decreasing critical capabilities?"
+  ],
+  "system_dependencies": [
+    "Fixed Costs — overhead is the primary fixed cost category",
+    "Sufficiency — lower overhead means faster path to sufficiency",
+    "Burn Rate — speed at which startup capital is spent",
+    "Seed Capital — fixed amount of startup funding",
+    "Flexibility — lower overhead means more options"
+  ]
+}

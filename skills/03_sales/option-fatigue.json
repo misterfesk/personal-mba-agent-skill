@@ -1,0 +1,13 @@
+{
+  "concept_title": "Option Fatigue",
+  "core_definition": "Too many options can overwhelm prospects or customers. It's best to let the purchaser select from 2-3 predefined starting points for certain types of customers, then customize that option further if necessary.",
+  "underlying_mechanism": "Option Fatigue is often a major barrier to buying decisions: if a prospect is overwhelmed by Decisions, they often choose to resolve their discomfort by abandoning the purchase instead of completing it. Every choice the prospect must make decreases the probability of closing the deal. In general, the best approach is to guide the purchaser to select from two or three predefined options that represent good starting points for certain types of customers, then customize that option further if necessary.",
+  "concrete_examples": [
+    "Computer purchasing: If there are five separate variables (processor, storage, memory, display, portability) and three options for each variable, there are 243 possible combinations to consider.",
+    "Apple and Dell present a few preconfigured computers designed to appeal to certain types of customers, then allow you to upgrade or downgrade individual components later in the purchasing process."
+  ],
+  "diagnostic_questions": [],
+  "system_dependencies": [
+    "Decision"
+  ]
+}

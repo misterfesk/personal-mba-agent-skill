@@ -1,0 +1,17 @@
+{
+  "concept_title": "Hassle Premium",
+  "core_definition": "People are almost always willing to pay for things that they believe are too much of a pain to take care of themselves. Where there's a hassle, there's a business opportunity: the Hassle Premium. The more hassle a project or task involves, the more people are generally willing to pay for an easy solution, or pay someone to complete the job on their behalf.",
+  "underlying_mechanism": "Hassles come in many forms. The project or task in question may: take too much time to complete; require too much effort to ensure a good result; distract from other, more important priorities; involve too much confusion, uncertainty, or complexity; require costly or intimidating prior experience; require specialized resources or equipment that's difficult to obtain. The more hassle a project or task involves, the more people are generally willing to pay for an easy solution, or pay someone to complete the job on their behalf. There is a limit: charging too much won't work because the vast majority don't care that much. To benefit from the Hassle Premium, you need to understand how much of a hassle the task is to the prospect. The more hassle, the higher the potential Hassle Premium.",
+  "concrete_examples": [
+    "A homeowner may be willing to pay a one-time fee of $50 for a pool cleaning kit, but they may be willing to pay a cleaning service $100 per month to have someone clean their pool for them. The end result is a clean pool either way, but the cleaning service removes the hassle: the pool owner doesn't have to spend any time or effort to get the same desired result. As a result, the pool cleaning service benefits from the Hassle Premium: they're able to collect $1,200 per year — $1,150 more than the DIY option — by eliminating the hassle for the pool owner."
+  ],
+  "diagnostic_questions": [
+    "Where is the hassle for your prospect or customer?",
+    "What can you do to eliminate that hassle?"
+  ],
+  "system_dependencies": [
+    "Perceived Value",
+    "Product",
+    "Service"
+  ]
+}

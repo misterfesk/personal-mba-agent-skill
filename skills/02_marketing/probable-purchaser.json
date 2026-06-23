@@ -1,0 +1,18 @@
+{
+  "concept_title": "Probable Purchaser",
+  "core_definition": "Your Probable Purchaser is the type of person who is perfectly suited to what you are offering. Don't try to get everyone's Attention — focus on getting the attention of the right people at the right time.",
+  "underlying_mechanism": "Assuming everyone cares about your offer is a huge marketing mistake. Most people don't and will never care. Skilled marketers focus on attracting the right people at the right time. By spending limited resources on people already interested in the types of things you offer, you maximize the effectiveness of your attention-grabbing activities. Harley-Davidson focuses on 'weekend warriors' (early-to-middle aged men with disposable income), while Oprah targets middle-aged women seeking self-improvement. Neither tries to appeal to the other's audience.",
+  "concrete_examples": [
+    "Harley-Davidson: their most profitable customer is the 'weekend warrior' — early-to-middle aged men with disposable income who want to feel powerful and dangerous. Harley doesn't try to land appearances on Oprah.",
+    "Oprah: her probable purchaser is middle-aged women who want to improve themselves and enjoy intimate confessions and emotional stories. She wouldn't run a marketing booth at a motorcycle trade show."
+  ],
+  "diagnostic_questions": [
+    "Who is your probable purchaser?",
+    "How would you describe your probable purchaser? Can you write or draw a profile of them?"
+  ],
+  "system_dependencies": [
+    "Remarkability",
+    "Preoccupation",
+    "Visualization"
+  ]
+}

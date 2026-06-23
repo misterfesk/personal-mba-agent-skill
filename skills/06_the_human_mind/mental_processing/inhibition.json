@@ -1,0 +1,18 @@
+{
+  "concept_title": "Inhibition",
+  "core_definition": "_Inhibition_ is the ability to temporarily override our natural inclinations. Willpower is the fuel of Inhibition. Whenever we inhibit our natural responses, willpower is at work.",
+  "underlying_mechanism": "Most daily actions require little conscious thought. Our bodies and minds are on autopilot. Every once in a while, it pays to ignore autopilot. If you encounter a bear in the woods, running is what instincts say, but standing your ground is more effective.",
+  "concrete_examples": [
+    "Most daily actions require little conscious thought. Our bodies and minds are on autopilot. Every once in a while, it pays to ignore autopilot. If you encounter a bear in the woods, running is what instincts say, but standing your ground is more effective."
+  ],
+  "diagnostic_questions": [
+    "How often do you rely on your ability to inhibit your natural responses?",
+    "Do you try to inhibit too much, or too often?",
+    "Can you change your Environment to make Inhibition less necessary?"
+  ],
+  "system_dependencies": [
+    "motivation",
+    "willpower-depletion",
+    "performance-requirements"
+  ]
+}

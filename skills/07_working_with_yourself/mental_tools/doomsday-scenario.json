@@ -1,0 +1,17 @@
+{
+  "concept_title": "Doomsday Scenario",
+  "core_definition": "A 'Doomsday Scenario'?",
+  "underlying_mechanism": "'Doomsday Scenarios'\n\nIf you're in Threat Lockdown, it's hard to get anything done-your mind is fixated on the threat, imagining scenes that feel like a bad horror movie.\n\nLet's say you're thinking of starting a business, but you lock up with anxiety whenever you think about striking out on your own. You imagine quitting your job, investing a lot of money building something that doesn't work, going bankrupt, and becoming homeless. You won't be able to get another job, everyone will hate you, and you'll spend the rest of your days living in a van down by the river.",
+  "concrete_examples": [
+    "If you're in Threat Lockdown, it's hard to get anything done-your mind is fixated on the threat, imagining scenes that feel like a bad horror movie."
+  ],
+  "diagnostic_questions": [
+    "Imagine your doomsday scenario - what happens, and what can you do prevent it from happening or mitigate the impact if does happen?",
+    "How can you improve upon your worst case scenario?"
+  ],
+  "system_dependencies": [
+    "Parkinson's Law",
+    "Excessive Self-Regard Tendency",
+    "Comparison Fallacy"
+  ]
+}

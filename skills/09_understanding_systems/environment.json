@@ -1,0 +1,14 @@
+{
+  "concept_title": "Environment",
+  "core_definition": "An _Environment_ is the structure in which a system operates. When the Environment changes, the system must change too to keep operating. Always consider the Environment and adapt your system to it.",
+  "underlying_mechanism": "No system stands alone: every system is inevitably affected by all of the other systems around it.",
+  "concrete_examples": [
+    "Think of how your body responds when it's either too hot or too cold. When the Environment changes, the system must change with it to continue operating.",
+    "If you don't want to go the way of the dinosaur, always consider how conditions in the Environment affect your system."
+  ],
+  "diagnostic_questions": [
+    "What environment is your system operating in?",
+    "What changes in the environment could influence the operation of your system?"
+  ],
+  "system_dependencies": []
+}

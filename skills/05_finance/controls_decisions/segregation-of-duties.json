@@ -1,0 +1,23 @@
+{
+  "concept_title": "Segregation of Duties",
+  "core_definition": "Segregation of Duties is a system designed to prevent theft and fraud. The core principle is multiparty verification: when every part of the system is overseen by more than one individual, theft and fraud are more difficult to commit and easier to notice.",
+  "underlying_mechanism": "No individual in an organization should be able to complete all four processes of a Transaction: authorization (reviewing/approving), custody (receiving/controlling assets), record keeping (creating/storing accounting records), and reconciliation (verifying records match). The system limits a single person's ability to complete these processes. Most fraudulent activity occurs when someone in a position of Power recognizes an opportunity to cheat and believes there's a low probability of detection. Segregation of Duties reduces fraud by cutting it off at the source — it reduces opportunities for misconduct, raises the probability of discovery, and increases the number of people who would have to conspire.",
+  "concrete_examples": [
+    "Corporate banking: any check or bank transfer above a certain threshold requires the signature of two authorized officers of the company. Unless two signatures are present, the payment isn't valid.",
+    "What prevents a CEO from doubling their own salary? Authorization by the payroll manager and records kept by the payroll system.",
+    "What prevents the CEO and payroll manager from conspiring? Bank statements and Transaction records that signal to the CFO that something is off.",
+    "Ordering and inventory fraud is more difficult if another individual expects to receive an order that doesn't arrive."
+  ],
+  "diagnostic_questions": [
+    "Does your business have Segregation of Duties in place?",
+    "Could any single individual in your organization complete all four processes (authorization, custody, record keeping, reconciliation) for a single transaction?"
+  ],
+  "system_dependencies": [
+    "Authorization — the process of approving transactions",
+    "Custody — physical control of assets",
+    "Record Keeping — accounting records",
+    "Reconciliation — verification of records",
+    "Internal Controls — the broader system of checks and balances",
+    "Transaction — the fundamental unit of business exchange"
+  ]
+}

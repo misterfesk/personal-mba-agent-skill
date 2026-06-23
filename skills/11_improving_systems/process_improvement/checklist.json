@@ -1,0 +1,22 @@
+{
+  "concept_title": "Checklist",
+  "core_definition": "Checklists are Externalized, predefined Standard Operating Procedures for completing a specific task. Checklisting can help you define a system for a process that hasn't been formalized yet.",
+  "underlying_mechanism": "Checklists ensure important steps are not forgotten when things get busy. They reduce the likelihood of major errors and oversights, and prevent Willpower Depletion from figuring out the same task repeatedly. Once a checklist is complete, it can serve as the basis for partial or full automation.",
+  "concrete_examples": [
+    "Pilots use extremely detailed checklists for takeoff and landing\u2014skipping a step is easy but can have major consequences.",
+    "Dr. Pronovost's study in a Detroit hospital: a simple 5-step checklist for IV line insertion reduced 10-day infection rates from 11% to 0%, saving $2 million in costs.",
+    "The checklist included: wash hands, clean skin with chlorhexidine, use sterile drapes, wear sterile gear, apply sterile dressing."
+  ],
+  "diagnostic_questions": [
+    "Could any of your Standard Operating Procedures be converted into a simple checklist?",
+    "How can you ensure you rely on the checklist while working vs. 'winging it'?"
+  ],
+  "system_dependencies": [
+    "Standard Operating Procedure",
+    "Cessation",
+    "Optimization",
+    "Systemization",
+    "Willpower Depletion",
+    "5 Parts of Every Business"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "concept_title": "Refactoring (Systems)",
+  "core_definition": "Refactoring means changing a system to improve its efficiency without changing its output. Improving output is not the goal\u2014it's making the system faster and more efficient.",
+  "underlying_mechanism": "Refactoring starts by Deconstructing a system, then looking for Patterns. Once patterns emerge, you rearrange the system by grouping similar processes and inputs together. The primary benefit is not improving the output itself but making the system faster, more efficient, or requiring fewer resources while operating.",
+  "concrete_examples": [
+    "Programmers rewritting a program to do exactly the same thing but run faster and use less memory.",
+    "Rearranging an assembly line so parts are always close at hand, removing the inefficiency of traveling across the factory."
+  ],
+  "diagnostic_questions": [
+    "Could the systems you're improving benefit from refactoring?",
+    "Once you've deconstructed the system, what themes do you see that appear to be particularly important?"
+  ],
+  "system_dependencies": [
+    "Optimization",
+    "The Critical Few",
+    "The Middle Path",
+    "Deconstruction",
+    "Pattern Matching"
+  ]
+}

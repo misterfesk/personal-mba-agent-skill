@@ -1,0 +1,21 @@
+{
+  "concept_title": "Price Transition Shock",
+  "core_definition": "When you change the price of an offer, the effects aren't limited to your current target market. Often, you'll experience a sudden shift in the target market your offer appeals to: a Price Transition Shock.",
+  "underlying_mechanism": "A change in prices can change your typical prospect overnight. As you test different pricing strategies, you'll notice certain thresholds where you stop appealing to certain types of customers and start appealing to customers with very different characteristics. There are two major considerations when setting your prices with Price Transition Shock in mind: (1) potential profitability, and (2) ideal customer characteristics. The best strategy is to set your prices in a way that appeals to the prospects that will ensure you work with your most desirable customers in a way that results in the highest profits.",
+  "concrete_examples": [
+    "Automobiles: The typical customer that purchases a Bentley Continental GT is very different than the type of customer who purchases a Toyota Camry.",
+    "A business that doubled their average order value by eliminating low-priced offers increased profits, but the typical customer changed for the worse — making unreasonable demands more often.",
+    "A service business that quadrupled their typical service price appealed to their ideal customer: people who valued the firm's work and took the project seriously. Profits increased by more than 500%."
+  ],
+  "diagnostic_questions": [
+    "What price points have you tested? What types of prospects did you attract at those prices?",
+    "If you raised or reduced your prices, what types of prospects would you attract?"
+  ],
+  "system_dependencies": [
+    "Four Pricing Methods",
+    "Value-Based Selling",
+    "Pricing Uncertainty Principle",
+    "Sufficiency",
+    "Second-Order Effects"
+  ]
+}

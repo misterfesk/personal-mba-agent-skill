@@ -1,0 +1,20 @@
+{
+  "concept_title": "Profit",
+  "core_definition": "Profit means bringing in more money than you spend. For a business to survive, it must eventually make profit. You can't operate at loss forever.",
+  "underlying_mechanism": "Profit is the difference between total revenue collected and total expenses accumulated. It provides a 'cushion' that allows the business to weather unexpected events. The more profitable the business, the better it will be able to handle Uncertainty and Change, and the more options it has to respond to the unforeseeable. Without generating Profits, a business can't compensate its owners, who may be investing considerable time, money, and energy into the operation.",
+  "concrete_examples": [
+    "A business bringing in $100,000,000 a year in revenue but spending $100,000,001 has a loss, not profit — it doesn't matter what you make, it's about what you keep.",
+    "A business barely generating enough revenue to cover its expenses is in a great deal of trouble if those expenses suddenly rise.",
+    "A business can become a project subsidized by the profits of another business if it cannot sustain itself."
+  ],
+  "diagnostic_questions": [
+    "Is your business bringing in more than it's spending?",
+    "Is the primary purpose of your business maximizing profits, or do you have other priorities?"
+  ],
+  "system_dependencies": [
+    "Revenue — money coming into the business",
+    "Expenses — money going out of the business",
+    "Uncertainty — unexpected events that require a profit cushion to handle",
+    "Change — market and environmental shifts that require profitable operations to navigate"
+  ]
+}

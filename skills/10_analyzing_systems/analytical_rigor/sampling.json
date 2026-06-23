@@ -1,0 +1,21 @@
+{
+  "concept_title": "Sampling (Measurement)",
+  "core_definition": "Sampling is the process of taking a small percentage of the total output and using it as a proxy for the entire system. Sampling can help you identify systemic errors quickly without incurring huge costs.",
+  "underlying_mechanism": "When a system is too large or complex to collect data on every process, sampling provides a practical approach. The key is ensuring the sample is truly random and uniform\u2014biased samples produce misleading results. The larger the random sample, the more reliable the inference.",
+  "concrete_examples": [
+    "Drawing a small amount of blood at the doctor's office as a sample for laboratory analysis of your overall health.",
+    "Testing one in twenty mobile phones coming off the production line to identify errors quickly.",
+    "'Secret shoppers' used by retail stores as random spot checks of customer service quality."
+  ],
+  "diagnostic_questions": [
+    "Can you test the total output of your system, or would a sample be sufficient?",
+    "What is the largest sample you can feasibly collect?"
+  ],
+  "system_dependencies": [
+    "Context",
+    "Margin of Error",
+    "Norms",
+    "Proxy",
+    "Scale"
+  ]
+}

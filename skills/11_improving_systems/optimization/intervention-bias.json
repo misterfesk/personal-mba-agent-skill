@@ -1,0 +1,21 @@
+{
+  "concept_title": "Intervention Bias",
+  "core_definition": "Intervention Bias makes us likely to introduce changes that aren't necessary in order to feel in control of a situation. Before making a change to a system, it's important to understand that human beings are predisposed to do something rather than nothing.",
+  "underlying_mechanism": "Absence Blindness leads us to value things we can see over things we can't, making us prone to action for action's sake. The best correction is examining a null hypothesis: what would happen if you did nothing? Many corporate policies are rooted in Intervention Bias\u2014installing additional layers of reporting and auditing that increase bureaucracy without improving throughput.",
+  "concrete_examples": [
+    "An employee abuses a book-purchase privilege\u2014the wrong response is eliminating the policy for everyone. The correct response is a single discussion with that employee (do nothing systematic).",
+    "After an error, many companies add new approval layers, reporting requirements, and limitations\u2014increasing Communication Overhead without fixing the underlying issue."
+  ],
+  "diagnostic_questions": [
+    "Have you ever made a change in policy or direction that was counterproductive?",
+    "How can you remind yourself to consider the null hypothesis before every system change you make?"
+  ],
+  "system_dependencies": [
+    "Absence Blindness",
+    "Null Hypothesis",
+    "Communication Overhead",
+    "Throughput",
+    "Normal Accident",
+    "Experimental Mindset"
+  ]
+}

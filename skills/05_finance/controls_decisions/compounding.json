@@ -1,0 +1,20 @@
+{
+  "concept_title": "Compounding",
+  "core_definition": "Compounding is the Accumulation of gains over time. Compounding is important because it creates the possibility of huge gains in a short period of time. By reinvesting the revenue your business generates over and over, you can multiply your original investment many times.",
+  "underlying_mechanism": "A simple example: a savings account earning 5% interest. After a year, $1 becomes $1.05. After 14 years, you'll have $2. If you start with $1 million, you'll have $2 million after fourteen years. Compounding is the secret that explains how small companies become large companies in a matter of a few short years.",
+  "concrete_examples": [
+    "Here's a sure-fire way to become a millionaire: save $10 a day for 40 years in a way that earns 8% interest. You'll only contribute $146,110, but compounding will grow it to over a million dollars.",
+    "A savings account earning 5% interest. After a year, $1 becomes $1.05. After 14 years, you'll have $2. If you start with $1 million, you'll have $2 million after fourteen years."
+  ],
+  "diagnostic_questions": [
+    "Are you reinvesting your business's revenue (gains) to multiply your original investment over time?",
+    "What small daily improvements or investments could compound into significant gains over years?"
+  ],
+  "system_dependencies": [
+    "Accumulation — the process of building up over time",
+    "Interest — the cost of borrowing money or return on savings",
+    "Time Value of Money — the value of money changes over time",
+    "Leverage — using borrowed money to magnify gains",
+    "Return on Investment — the value created from an investment"
+  ]
+}

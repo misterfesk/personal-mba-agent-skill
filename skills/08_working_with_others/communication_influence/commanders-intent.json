@@ -1,0 +1,13 @@
+{
+  "concept_title": "Commander's Intent",
+  "core_definition": "_Commander's Intent_ means explaining why something must be done when assigning a task to someone. The more your agent understands the purpose behind what must be done, the better he/she will do it. By being clear about the purpose behind a plan, others can act toward that goal without the need of constant communication.",
+  "underlying_mechanism": "'Commander's Intent'\n\nAlmost universally, people hate to be told exactly what to do. \"Micromanagement\" is the bane of any worker's existence \u2014 if you're a competent professional, nothing is more demeaning than someone else defining and scrutinizing your work to the last detail.\n\nMicromanagement isn't simply annoying \u2014 it's extremely inefficient. Not only does spelling out every single detail make people feel less Important, it actually impairs their effectiveness. No set of instructions, no matter how detailed, is capable of covering every contingency. When something inevitably changes, micromanagement fails.",
+  "concrete_examples": [
+    "Almost universally, people hate to be told exactly what to do. \"Micromanagement\" is the bane of any worker's existence \u2014 if you're a competent professional, nothing is more demeaning than someone else defining and scrutinizing your work to the last d"
+  ],
+  "diagnostic_questions": [
+    "*   Do you communicate the intent behind your actions alongside your plans?",
+    "*   What information can you provide the people you're working with that will help them do their work more effectively?"
+  ],
+  "system_dependencies": []
+}

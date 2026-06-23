@@ -1,0 +1,19 @@
+{
+  "concept_title": "Reference Level",
+  "core_definition": "The key element of every Perceptual Control System is its _Reference Level_: a range of perceptions that indicate the system is \"under control.\" Three kinds: Setpoint (min/max), Range (acceptable spread), and Error (zero as set point).",
+  "underlying_mechanism": "At the heart of every Perceptual Control system is a Reference Level. When a perception is within the system's reference level, nothing happens. When the perception violates the reference level, the system acts to bring it back under control.",
+  "concrete_examples": [
+    "Setpoints: minimum or maximum values. A thermostat's temperature set point, or business financial controls.",
+    "Ranges: a spread of acceptable values with upper and lower bounds. Blood glucose regulation.",
+    "Errors: a set point defined as zero. Pain receptors - any pain is out of control."
+  ],
+  "diagnostic_questions": [
+    "What constitutes the 'normal' operating reference levels for this particular system?",
+    "Is it a range of values, a setpoint, or an error?"
+  ],
+  "system_dependencies": [
+    "perceptual-control",
+    "conservation-of-energy",
+    "caveman-syndrome"
+  ]
+}

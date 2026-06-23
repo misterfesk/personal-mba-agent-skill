@@ -1,0 +1,17 @@
+{
+  "concept_title": "4 Methods of Completion",
+  "core_definition": "There are only four ways to 'do' something: Completion, Deletion, Delegation and Deferment. These are called the 4 Methods of Completion.",
+  "underlying_mechanism": "The '4 Methods of Completion'\n\nThere are really only four ways to \"do\" something: completion, deletion, delegation, and deferment.\n\nCompletion—doing the task—is the option most people think about. If you keep a to-do list, you're probably assuming that those tasks are all your responsibility to get done. That's not quite true—completion is best for important tasks that only you can do particularly well. Everything else can be handled in another manner.",
+  "concrete_examples": [
+    "There are really only four ways to \"do\" something: completion, deletion, delegation, and deferment."
+  ],
+  "diagnostic_questions": [
+    "Make a list of all of the things on your mind - which of these things can be deleted, delegated, or deferred to a later date?",
+    "How many of these tasks can you move off your plate immediately?"
+  ],
+  "system_dependencies": [
+    "Cognitive Switching Penalty",
+    "Most Important Tasks",
+    "Hedonic Treadmill"
+  ]
+}

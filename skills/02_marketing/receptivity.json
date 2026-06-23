@@ -1,0 +1,19 @@
+{
+  "concept_title": "Receptivity (Marketing)",
+  "core_definition": "Receptivity is a measure of how open a person is to your message. People ignore what they don't care about. The two primary components of Receptivity are 'what' and 'when' — people are more receptive to certain things at certain times.",
+  "underlying_mechanism": "One of the primary functions of the human brain is perceptual filtering: determining what to pay attention to, and what to ignore. The fastest way to be ignored by anyone is to start talking about something they don't care about. Receptivity has two primary components: what and when. People tend to be receptive only to certain categories of things at certain times. The form of your message has a big influence on how receptive people are — if the form suggests it was created just for them, you're far more likely to get their attention. For example, almost everyone will ignore postal junk mail (99% discard rate if it looks commercial), but most people will at least open a hand-addressed envelope. Taken to an extreme, almost everyone including busy executives will open a large overnight hand-addressed FedEx envelope.",
+  "concrete_examples": [
+    "Rabid fans of hit novels like Stephanie Meyer's Twilight books are paragons of receptivity — they're interested in almost anything they can find about their obsession as soon as it's available.",
+    "A committed ethical vegan isn't likely to be interested in hearing about the benefits of red meat consumption, regardless of how compelling the presentation — the worldview mismatch is too big.",
+    "Postal junk mail: almost everyone ignores it if it looks blatantly commercial or mass produced (99% discard rate). Change the form to a hand-addressed envelope and most people will at least open it. A large overnight hand-addressed FedEx envelope will be opened by almost everyone, including busy executives."
+  ],
+  "diagnostic_questions": [
+    "How, when, and where are your probable purchasers most receptive to hearing from you?",
+    "How can you be present where and when people are looking for you?"
+  ],
+  "system_dependencies": [
+    "Attention",
+    "Remarkability",
+    "Probable Purchaser"
+  ]
+}

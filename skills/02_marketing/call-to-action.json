@@ -1,0 +1,14 @@
+{
+  "concept_title": "Call-To-Action (CTA)",
+  "core_definition": "If you want a prospect to take the next step you need to give them a Call To Action (CTA): tell them exactly what to do.",
+  "underlying_mechanism": "Your prospects can't read your mind. If you want your prospects to take the next step you're encouraging, you need to tell them exactly what to do. The most effective marketing messages give the recipient or prospect a single, very clear, very short action to take next. The key to presenting an effective Call-To-Action is to be as clear, simple, and obvious as you possibly can. The best calls-to-action ask directly either for the sale or for Permission to follow-up.",
+  "concrete_examples": [
+    "A roadside billboard that says 'Tony's Hamburgers are the best' is a waste because it gives no action. 'Take exit 25 and turn right for the best burgers in town' gives a clear CTA.",
+    "Examples of CTAs: Visit a Web site, Enter an e-mail address, Call a phone number, Mail a self-addressed stamped envelope, Click a button, Purchase a product, Tell a friend."
+  ],
+  "diagnostic_questions": [
+    "Are you clearly directing your prospects to take a single, simple, obvious action?",
+    "If not, what can you tell them to do next?"
+  ],
+  "system_dependencies": ["Hook", "Narrative", "Controversy"]
+}

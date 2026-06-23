@@ -1,0 +1,27 @@
+{
+  "concept_title": "Systemization",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/systemization/",
+  "core_definition": "A system is a process made explicit and repeatable. Systemization is the act of creating a new system. The primary benefit is that you can examine the process and make improvements.",
+  "underlying_mechanism": "By Externalizing a process (writing or diagramming it), you can understand how it works, how it's structured, how it affects other systems, and how to improve it over time. Systems help teams coordinate with less Communication Overhead. Systemization is also a prerequisite for Automation — if you can't define the process explicitly, you can't automate it. Though it feels like extra work, good systems make work easier in the long run.",
+  "concrete_examples": [
+    "Google Search Algorithm: Google engineers make over 550 improvements per year to the search algorithm. The system is so efficient that results return in ~0.2 seconds with zero human intervention.",
+    "Google vs. human librarians: If Google relied on human librarians to generate search results, customers would wait days or months. By systematizing and automating, Google developers focus on improving the system instead of operating it."
+  ],
+  "diagnostic_questions": [
+    "What process are you using to deliver value?",
+    "Have you systematized that process?",
+    "Could that process be automated?"
+  ],
+  "system_dependencies": [
+    "Force Multiplier",
+    "Value Stream",
+    "Distribution Channel",
+    "Automation",
+    "Standard Operating Procedure",
+    "Externalization",
+    "Communication Overhead",
+    "Irony of Automation",
+    "Paradox of Automation"
+  ]
+}

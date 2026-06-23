@@ -1,0 +1,15 @@
+{
+  "concept_title": "Feedback Loop",
+  "core_definition": "A _Feedback Loop_ exists in a system when an output becomes the input in the next cycle. _Balancing Loops_ dampen system's outputs with each cycle. _Reinforcing Loops_ amplify the system's output with each cycle.",
+  "underlying_mechanism": "_Feedback Loops_ exist whenever the output of a system becomes one of the inputs in the next cycle. Feedback is how systems learn.",
+  "concrete_examples": [
+    "_Balancing Loops_ dampen each system cycle's output, leading to system equilibrium and resistance to change. Think of dropping a tennis ball: each bounce is smaller than the last until the ball rests.",
+    "_Reinforcing Loops_ amplify the system's output with each system cycle, leading to runaway growth or decay over time. Think of a price war between two companies.",
+    "Compounding is an example of a positive reinforcing loop. Each cycle of interest payments makes the principle of the next cycle bigger."
+  ],
+  "diagnostic_questions": [
+    "What feedback loops exist in the system you're examining?",
+    "Are they reinforcing loops or balancing loops?"
+  ],
+  "system_dependencies": []
+}

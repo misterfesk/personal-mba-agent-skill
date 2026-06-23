@@ -1,0 +1,19 @@
+{
+  "concept_title": "Typicality",
+  "core_definition": "Typicality is identifying a normal or typical value for some important measurement. There are four common methods: mean (average), median (50th percentile), mode (most frequent value), and midrange (midpoint between highest and lowest).",
+  "underlying_mechanism": "The choice of typicality measure matters. Means are simple but prone to distortion by outliers. Medians reveal the true middle of a distribution. Modes find clusters. Midranges offer quick estimates. Choosing the wrong measure leads to misleading conclusions about what is 'normal.'",
+  "concrete_examples": [
+    "The average WSJ reader's household net worth is $1.7M\u2014but Bill Gates and Warren Buffett skew this average far above what is typical. The median would be far more representative.",
+    "Comparing the median to the mean can tell you if the average is being influenced by a few heavy hitters."
+  ],
+  "diagnostic_questions": [
+    "Would using a mean be appropriate for the analysis you're conducting, or would using a median or mode be a more accurate assessment?",
+    "How can you remember to use a median instead of misusing a mean?"
+  ],
+  "system_dependencies": [
+    "Ratio",
+    "Correlation and Causation",
+    "Margin of Error",
+    "Variance"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "concept_title": "Friction (Systems)",
+  "core_definition": "Friction is any process that removes energy from a system over time. It's necessary to continue to add energy to a system when there's Friction to keep it moving at the same rate.",
+  "underlying_mechanism": "Every business process has some amount of Friction. Removing small amounts of Friction consistently over time accumulates to large improvements in quality and efficiency. Friction can also be introduced intentionally to influence behavior, but too much damages reputation.",
+  "concrete_examples": [
+    "Hockey puck analogy: tall grass (high friction) means many hits; short grass (less friction) means fewer; ice (minimal friction) means effortless glide.",
+    "Amazon's 1-Click ordering reduces friction in purchasing, increasing customer convenience.",
+    "Amazon Prime upgrades all orders to two-day shipping\u2014Prime members increase annual order volume by 150%.",
+    "Requiring a receipt for returns adds intentional friction to reduce frivolous returns without harming reputation too much."
+  ],
+  "diagnostic_questions": [
+    "Where can you identify wasted time, resources, and energy?",
+    "How can you eliminate this unnecessary friction?",
+    "Do you have regularly scheduled time to review your business' current systems and processes in an attempt to identify and eliminate friction?"
+  ],
+  "system_dependencies": [
+    "Diminishing Returns",
+    "Automation",
+    "Stress Testing",
+    "Profit",
+    "Marketing",
+    "Sales",
+    "Value-Delivery",
+    "Reputation"
+  ]
+}

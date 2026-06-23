@@ -1,0 +1,15 @@
+{
+  "concept_title": "Gall's Law",
+  "core_definition": "_Gall's Law_ states that all complex systems that work evolved from simpler systems that worked. If you want to build a complex system that works, build a simpler system first, and then improve it over time.",
+  "underlying_mechanism": "Here's a weekend project for you: build a car from scratch. No pre-manufactured parts or plans allowed. Just a block of metal, a few simple tools, your knowledge, and your imagination. How do you think your project will turn out?",
+  "concrete_examples": [
+    "Here's a weekend project for you: build a car from scratch. No pre-manufactured parts or plans allowed. Just a block of metal, a few simple tools, your knowledge, and your imagination. How do you think your project will turn out?",
+    "Even if the project takes a year, chances are it will be a complete disaster - if your car works at all, it'll be far less efficient and reliable than even the worst car from a commercial manufacturer.",
+    "Here's _Gall's Law_: all complex systems that work evolved from simpler systems that worked. Complex systems are full of variables and Interdependencies that must be arranged just right in order to function. Complex systems designed from scratch will never work in the real world, since they haven't been subject to environmental selection forces while being designed."
+  ],
+  "diagnostic_questions": [
+    "Are you trying to build a complex system from scratch?",
+    "Could you start with a simpler system that already works, then build upon it?"
+  ],
+  "system_dependencies": []
+}

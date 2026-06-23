@@ -1,0 +1,18 @@
+{
+  "concept_title": "Self-Elicitation",
+  "core_definition": "Self-Elicitation is the process of asking yourself questions, and then answering them.",
+  "underlying_mechanism": "'Self-Elicitation'\n\nExternalization is most useful if you use it as a tool to examine your plans, goals, and actions. Jotting down the events of the day in a diary format is useful for later review, but using a journal or confidant as a problem-solving tool is even more useful.\n\nSelf-Elicitation is the practice of asking yourself questions, then answering them.",
+  "concrete_examples": [
+    "Externalization is most useful if you use it as a tool to examine your plans, goals, and actions. Jotting down the events of the day in a diary format is useful for later review, but using a journal or confidant as a problem-solving tool is even more",
+    "Self-Elicitation is the practice of asking yourself questions, then answering them."
+  ],
+  "diagnostic_questions": [
+    "Do you consistently ask yourself good questions?",
+    "What questions can you ask yourself on a regular basis to ensure you're on track?"
+  ],
+  "system_dependencies": [
+    "Externalization",
+    "Thought Experiment",
+    "Hindsight Bias"
+  ]
+}

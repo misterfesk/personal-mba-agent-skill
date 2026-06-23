@@ -1,0 +1,17 @@
+{
+  "concept_title": "Perceptual Control Theory",
+  "core_definition": "_Perceptual Control Theory_ is a theory of human behavior that says we act to keep our perception of the world within acceptable boundaries. We wear a coat not because of the weather, but because we'll feel cold and we don't want to feel cold. Once a certain action brings the perception under control, the system stops acting until the system is once again out of control.",
+  "underlying_mechanism": "Human behavior is much like a thermostat. A thermostat consists of a sensor, a set point, and a switch. When temperature is below the set point, the heater turns on. When temperature is above the set point, the heater turns off. This is Perceptual Control - the thermostat controls the temperature by comparing perceived temperature against the set point.",
+  "concrete_examples": [
+    "Living organisms are essentially perceptual control systems: we act to keep our perceptions within acceptable boundaries. We don't put on a coat because cold weather forces us to - we put on a coat because we feel cold and don't want to feel cold."
+  ],
+  "diagnostic_questions": [
+    "Are you thinking of people as control systems, or stimulus-response machines?",
+    "How can you discover what people are controlling for, then help them get it?"
+  ],
+  "system_dependencies": [
+    "the-onion-brain",
+    "reference-level",
+    "conflict"
+  ]
+}

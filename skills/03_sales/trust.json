@@ -1,0 +1,21 @@
+{
+  "concept_title": "Trust",
+  "core_definition": "Without Trust, no Transaction will take place. Building a trustworthy Reputation over time through honesty and fair dealing is the best way to build Trust.",
+  "underlying_mechanism": "The easier both parties can verify that the other party is trustworthy, the easier it is to make a Transaction. No matter what promises are made or how good the deal sounds, no customer is going to be willing to part with their hard-earned money unless they believe you're capable of delivering what you promise. Organizations like the Better Business Bureau, credit and background check services, and financial arrangements like escrow accounts exist to help overcome the lack of Trust between parties in a transaction.",
+  "concrete_examples": [
+    "If someone proposed you send them $100,000 for a villa on the Amalfi Coast with no refunds and no communication until the villa is ready, you wouldn't accept unless you were extremely trusting.",
+    "Buying property: it is not smart to purchase land and break ground before you know the buyer actually has the money to pay for it.",
+    "Escrow accounts and the Better Business Bureau help signal trustworthiness between parties."
+  ],
+  "diagnostic_questions": [
+    "How much do your potential customers trust you right now?",
+    "What can you do to demonstrate that you're trustworthy?",
+    "How can you verify that your customers can keep their promises to you before you sell to them?"
+  ],
+  "system_dependencies": [
+    "Transaction",
+    "Reputation",
+    "Pricing Uncertainty Principle",
+    "Reactivation"
+  ]
+}

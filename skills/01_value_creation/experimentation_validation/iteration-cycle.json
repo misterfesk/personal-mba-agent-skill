@@ -1,0 +1,20 @@
+{
+  "concept_title": "The Iteration Cycle",
+  "core_definition": "The Iteration Cycle is a process that you can use to improve anything over time. It has six major steps: Watch, Ideate, Guess, Which?, Act, Measure.",
+  "underlying_mechanism": "Nobody — no matter how smart or talented they are — gets it right the first time. Beneath the finished surface of the 'Mona Lisa,' you'll find layer upon layer of draft sketches, false starts, and major alterations. The Iteration Cycle (the WIGWAM method) has six major steps: (1) Watch — what's happening? What's working, and what's not? (2) Ideate — what could you improve? What are your options? (3) Guess — which of your ideas do you think will make the biggest impact? (4) Which? — decide which change to make. (5) Act — make the change. (6) Measure — what actually happened? Was the change positive or negative? Should you keep the change, or go back to how things were before this iteration? Iteration is a cycle — once you measure the results of the change and decide whether or not to keep it, you go back to the beginning to observe what's happening, and the cycle repeats. For best results, clearly define what you're trying to accomplish with each iteration. The more clearly you can define what you're after, the easier it'll be to understand the feedback you're receiving and the more value you'll extract from each iteration cycle.",
+  "concrete_examples": [
+    "Artistic masterpieces like the 'Mona Lisa' contain layer upon layer of draft sketches, false starts, and major alterations beneath the finished surface.",
+    "The ceiling of the Sistine Chapel is covered with hundreds of millions of very small brushstrokes, each bringing the resulting masterpiece one step closer to completion.",
+    "It took Michelangelo millions of hammer strokes to turn a crude block of marble into the 'David.'"
+  ],
+  "diagnostic_questions": [
+    "How are you currently using the iteration cycle?",
+    "Which steps are you doing particularly well?",
+    "Which steps do you typically skip?"
+  ],
+  "system_dependencies": [
+    "Prototype",
+    "Iteration Velocity",
+    "Field Testing"
+  ]
+}

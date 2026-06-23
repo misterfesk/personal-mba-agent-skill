@@ -1,0 +1,10 @@
+{
+  "concept_title": "Forcing Function",
+  "core_definition": "A 'Forcing Function'?",
+  "underlying_mechanism": "'Forcing Functions'\n\nAs a rule, people hate making Trade-offs unless the situation requires it. Options are valuable, and it makes sense to preserve flexibility and control unless there's a good reason.\n\nA Forcing Function is a process or Constraint that requires an action, Decision or Trade-off within a certain timeframe. Deadlines, project milestones, trial periods, and quarterly or annual reports are common examples of Forcing Functions: the purpose is to encourage or mandate progress that would otherwise not happen in the absence of an external limitation.",
+  "concrete_examples": [
+    "As a rule, people hate making Trade-offs unless the situation requires it. Options are valuable, and it makes sense to preserve flexibility and control unless there's a good reason."
+  ],
+  "diagnostic_questions": [],
+  "system_dependencies": []
+}

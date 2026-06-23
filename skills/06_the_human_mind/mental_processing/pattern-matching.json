@@ -1,0 +1,17 @@
+{
+  "concept_title": "Pattern Matching",
+  "core_definition": "Our brains are _Pattern Matching_ machines, constantly trying to find patterns and associating them with previous patterns. This happens unconsciously. Humans learn patterns primarily via Experimentation.",
+  "underlying_mechanism": "Long before you knew what gravity was, you knew a ball would fall to the ground. The brain automatically learns and recognizes patterns. Think of Pavlov's dogs - ring a bell, they salivate.",
+  "concrete_examples": [
+    "Long before you knew what gravity was, you knew a ball would fall to the ground. The brain automatically learns and recognizes patterns. Think of Pavlov's dogs - ring a bell, they salivate."
+  ],
+  "diagnostic_questions": [
+    "How many patterns have you learned about how the world works?",
+    "What could you do to expose yourself to new patterns and information on a daily basis?"
+  ],
+  "system_dependencies": [
+    "conflict",
+    "mental-simulation",
+    "contrast"
+  ]
+}

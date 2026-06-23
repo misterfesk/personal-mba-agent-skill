@@ -1,0 +1,20 @@
+{
+  "concept_title": "Progressive Load",
+  "core_definition": "Progressive Load means increasing the amount of total capacity in a system by gradually increasing demand on the system, prompting the system to Change to adapt to the new demands over time. Start small and build capacity over time.",
+  "underlying_mechanism": "Too much load on a new system can overwhelm or break it. The most effective strategy is to start with a small but manageable challenge, work at that level until it becomes easy, and increase the level of challenge over time as the system adapts. Consistent improvements accumulate into large improvements.",
+  "concrete_examples": [
+    "Don't run a marathon your first time in running shoes\u2014start with short distances and gradually increase.",
+    "Don't attempt 400 lbs your first time at the gym\u2014start with manageable weight and progressively increase.",
+    "Hiring: instead of hiring several new employees at once (which can overwhelm training capacity), add one employee a few times per year."
+  ],
+  "diagnostic_questions": [
+    "Are you trying to add too much capacity too quickly?",
+    "How can you gradually increase demands on your system to allow it to adapt over time?"
+  ],
+  "system_dependencies": [
+    "Accumulation",
+    "Change",
+    "Friction",
+    "Optimization"
+  ]
+}

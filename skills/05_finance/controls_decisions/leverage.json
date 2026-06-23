@@ -1,0 +1,22 @@
+{
+  "concept_title": "Leverage",
+  "core_definition": "Leverage is the practice of using borrowed money to magnify potential gains. If you have an investment that promises to double, you can make 10x if you borrow money and make that investment five times. Leverage is a form of financial Amplification. It magnifies gains and losses.",
+  "underlying_mechanism": "Leverage allows you to control more assets than your own capital would permit by borrowing additional funds. The borrowed money amplifies both gains and losses proportionally, making it a high-risk, high-reward strategy. One contributing factor of the 2008/2009 recession was investment banks using enormous leverage (30-40x). When the market crashed, losses were magnified enough to threaten their existence.",
+  "concrete_examples": [
+    "Example: You have $20,000 to invest in real estate. Without leverage: buy one $100,000 property (20% down). If it doubles, you make $100,000 — a 5x return. With leverage: buy four $100,000 properties ($5,000 down each, borrowing $380,000 total). If they double, you make $400,000 — a 20x return.",
+    "But if values drop 50%: without leverage you lose $50,000; with leverage you lose $200,000.",
+    "One contributing factor of the 2008/2009 recession was investment banks using enormous leverage (30-40x). When the market crashed, losses were magnified enough to threaten their existence."
+  ],
+  "diagnostic_questions": [
+    "What would happen to your investment if the value dropped significantly — would the magnified losses threaten your existence?",
+    "Is the potential return worth the increased risk of using borrowed money?",
+    "How much leverage (borrowing) is your business or investment using, and are you prepared for losses to be magnified as much as gains?"
+  ],
+  "system_dependencies": [
+    "Amplification — the magnification of gains and losses",
+    "Debt — borrowed money that must be repaid",
+    "Risk — the possibility of loss",
+    "Compounding — the accumulation of gains (or losses) over time",
+    "Return on Investment — the value created from an investment"
+  ]
+}

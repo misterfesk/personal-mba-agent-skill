@@ -1,0 +1,14 @@
+{
+  "concept_title": "Slack",
+  "core_definition": "_Slack_ is the amount of resources present in a Stock. For a system to operate efficiently, the Slack should be just right: not too big, not too small. Slack is tricky: too much and you're wasting money, too little and you face the risk of running out of Stock.",
+  "underlying_mechanism": "Since Stocks are pools of resources, it pays to understand how many resources you have to work with.",
+  "concrete_examples": [
+    "Large stocks have the most Slack, but that flexibility comes at a cost. If you have 500 engines waiting around to be installed, you'll have a lot of funds tied up in inventory."
+  ],
+  "diagnostic_questions": [
+    "How much slack is there in your system?",
+    "Is there any danger of a stock running empty when a resource is needed?",
+    "How can you change the system to ensure there's always just enough slack?"
+  ],
+  "system_dependencies": []
+}

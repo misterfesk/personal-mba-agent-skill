@@ -1,0 +1,20 @@
+{
+  "concept_title": "Garbage In, Garbage Out (GIGO)",
+  "core_definition": "Garbage In, Garbage Out (GIGO) is the principle that flawed, biased, or inaccurate input data will produce flawed, biased, or inaccurate output, no matter how sophisticated the analysis.",
+  "underlying_mechanism": "The quality of any analysis or decision is fundamentally limited by the quality of the data it's based on. If the measurement system is collecting bad data\u2014from misconfigured tracking, sampling bias, or outright errors\u2014the conclusions drawn from that data will be unreliable regardless of the analytical methods applied. This makes measurement integrity the foundation of all system analysis.",
+  "concrete_examples": [
+    "At Procter & Gamble, a web analytics system was counting search engine spider visits as human visitors, overstating unique visitors by a significant margin. Teams declined to upgrade because the accurate system would make their KPIs look worse.",
+    "A factory using a miscalibrated sensor to track temperature will produce defective products even with perfect downstream quality control."
+  ],
+  "diagnostic_questions": [
+    "Are your measurement practices truly accurate, or could you be collecting bad data?",
+    "What incentives might be causing you to tolerate inaccurate measurements rather than correcting them?"
+  ],
+  "system_dependencies": [
+    "Measurement",
+    "Analytical Honesty",
+    "Key Performance Indicator",
+    "Incentive-Caused Bias",
+    "Confirmation Bias"
+  ]
+}

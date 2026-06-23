@@ -1,0 +1,17 @@
+{
+  "concept_title": "Motivation",
+  "core_definition": "_Motivation_ is an emotional state that links the parts of our brain that feel with the parts responsible for action. Two basic desires: moving towards something desirable, and moving away from something not desirable.",
+  "underlying_mechanism": "Motivation is the link between the midbrain (which perceives) and the hindbrain (which signals action). Two basic desires: moving toward desirable things, and moving away from undesirable things. \"Moving away\" takes priority.",
+  "concrete_examples": [
+    "Motivation is an emotion, not logical. Just because your forebrain thinks you should be motivated doesn't mean you will be. Eliminate inner conflicts that compel you to move away, and you'll find motivation to move toward what you want."
+  ],
+  "diagnostic_questions": [
+    "What do you feel drawn toward, and what do you feel the need to move away from?",
+    "How can you resolve conflicts to eliminate the need to move away from things?"
+  ],
+  "system_dependencies": [
+    "interpretation",
+    "inhibition",
+    "scarcity"
+  ]
+}

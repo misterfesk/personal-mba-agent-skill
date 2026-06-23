@@ -1,0 +1,14 @@
+{
+  "concept_title": "Absence Blindness",
+  "core_definition": "Here's a curious fact about human beings: we have a really hard time realizing that something isn't there.",
+  "underlying_mechanism": "When I worked at P&G, I tested a product that prevented things from getting dirty. The product saved time, but users couldn't see it working, so they didn't believe anything was happening. The project was cancelled.",
+  "concrete_examples": [
+    "Great management is boring - the best managers anticipate issues and resolve them in advance. No one sees the bad things they stopped from happening. Prevention is under-appreciated. It's uncomfortable to do nothing, even when it's the best course."
+  ],
+  "diagnostic_questions": [],
+  "system_dependencies": [
+    "contrast",
+    "scarcity",
+    "guiding-structure"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "concept_title": "Risk Reversal",
+  "core_definition": "Risk Reversal is a strategy that transfers some (or all) of the risk of a transaction from the buyer to the seller. The seller agrees to make things right in advance if the purchaser doesn't end up satisfied.",
+  "underlying_mechanism": "Risk Reversal is a great way to eliminate some Barriers to Purchase. This strategy may feel uncomfortable to the seller as well, because no one wants to lose. The difference is that a seller can spread that risk among many customers. The customer can't do the same. By eliminating the risk of purchase, you'll close more sales and eventually make more money than what you'll lose if some customers take advantage of your generosity. If you want to maximize your sales, it almost always makes sense to offer a very strong, risk-reversing guarantee, and to extend the risk-free period as much as possible.",
+  "concrete_examples": [
+    "Bedding industry: 12 month, 100% money-back guarantees, no-questions-asked. A customer could sleep on a bed for a year, decide they don't like it, and return it for a full refund. This completely eliminates the purchaser's perception of risk.",
+    "The 'take the puppy home' strategy: The pet store tells you to take the puppy home. 'If it doesn't work out, you can always bring it back.' The puppy almost never comes back."
+  ],
+  "diagnostic_questions": [
+    "How can you convince your prospects that this is a zero-risk transaction?",
+    "What risks can you transfer from the prospect to yourself?"
+  ],
+  "system_dependencies": [
+    "Barriers to Purchase",
+    "Reactivation",
+    "Education-Based Selling"
+  ]
+}

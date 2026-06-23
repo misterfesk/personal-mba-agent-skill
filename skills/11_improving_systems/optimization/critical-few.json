@@ -1,0 +1,22 @@
+{
+  "concept_title": "The Critical Few (Pareto's Law, 80/20 Rule)",
+  "core_definition": "The Critical Few, also known as Pareto's Law or the '80/20' rule, explains that in many areas of life 20% of the input produces 80% of the output, and vice versa.",
+  "underlying_mechanism": "In any complex system, a minority of the inputs produce the majority of the output. This pattern of persistent non-linearity means that identifying and focusing on the critical few inputs can produce disproportionate results. Non-critical inputs are significant Opportunity Costs.",
+  "concrete_examples": [
+    "In many businesses, less than 20% of customers account for more than 80% of annual revenue.",
+    "Less than 20% of employees typically do 80% or more of the highly valuable work.",
+    "Timothy Ferriss identified 5 out of 120 customers accounted for 95% of revenue. Focusing on them and putting others on autopilot doubled revenue and cut work from 80 to 15 hours per week.",
+    "Far less than 1% of movies become blockbusters. Less than 0.1% of books become bestsellers."
+  ],
+  "diagnostic_questions": [
+    "What 20% of inputs are causing 80% of your desired results, and how can you spend more time and energy doing those things?",
+    "What 20% of inputs are causing most of your frustrations and problems, and how can you eliminate them quickly?"
+  ],
+  "system_dependencies": [
+    "Refactoring",
+    "Diminishing Returns",
+    "Paradox of Automation",
+    "Opportunity Cost",
+    "Optimization"
+  ]
+}

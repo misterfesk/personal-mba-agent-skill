@@ -1,0 +1,20 @@
+{
+  "concept_title": "Breakeven",
+  "core_definition": "Breakeven is the point where your business' total revenue exceeds its total expenses. The more revenue you bring in and the less you spend, the more quickly you'll reach Breakeven. After Breakeven, your business is truly profitable and self-sustaining.",
+  "underlying_mechanism": "When you create a new business, it typically takes a while before you're able to bring in more than you spend. Systems need to be created, employees hired and trained, and marketing efforts launched before revenue starts coming in. During this ramp-up period, expenses add up. Breakeven is the point where total revenue exceeds total expenses — the point where your business starts creating wealth instead of consuming it. Your breakeven point will change constantly as revenue naturally fluctuates and expenses change. Keeping a running tally of total spending and revenue from the start of operations is the only way to know if you've actually made money.",
+  "concrete_examples": [
+    "A business brings in $100,000/month with $50,000/month in operating expenses. It took $50,000/month for 12 months ($600,000) to launch. Now it generates $50,000/month surplus. It will take 12 months to recoup the initial investment — only after that is the business truly profitable.",
+    "Revenue naturally fluctuates and expenses change constantly, so the breakeven point shifts over time."
+  ],
+  "diagnostic_questions": [
+    "What is your breakeven point? Have you calculated it?",
+    "Are you moving closer to breakeven, or sinking deeper into debt?"
+  ],
+  "system_dependencies": [
+    "Revenue — incoming funds that contribute to reaching breakeven",
+    "Expenses — costs that must be covered before breakeven",
+    "Initial Investment — upfront capital that must be recouped",
+    "Profit — what comes after reaching breakeven",
+    "Time — the period over which breakeven is calculated"
+  ]
+}

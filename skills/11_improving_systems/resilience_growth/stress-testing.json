@@ -1,0 +1,21 @@
+{
+  "concept_title": "Stress Testing (Systems)",
+  "core_definition": "Stress Testing means identifying the boundaries of a system by simulating certain environmental conditions. What would it take to break it?",
+  "underlying_mechanism": "Instead of staying in systems engineer mode, stress testing inverts your mindset into 'demon mode'\u2014what would it take to break what you've built? By simulating extreme conditions intentionally (before they happen in reality), you can identify weaknesses and fix them. The ability to test is only limited by available time and imagination.",
+  "concrete_examples": [
+    "Personal MBA website: simulated thousands of concurrent visitors to identify the breaking point, then made infrastructure improvements. Now thousands can visit simultaneously without performance issues.",
+    "Manufacturing: simulate a sudden order of thousands of units to test capacity.",
+    "Customer support: simulate a massive influx of complaints to test handling capability."
+  ],
+  "diagnostic_questions": [
+    "How much do you know about the limits of your system's performance?",
+    "What could you intentionally break or stress in order to learn how to improve your capabilities?"
+  ],
+  "system_dependencies": [
+    "Fail-safe",
+    "Scenario Planning",
+    "Optimization",
+    "Resilience",
+    "Testing"
+  ]
+}

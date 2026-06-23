@@ -1,0 +1,17 @@
+{
+  "concept_title": "Interpretation and Reinterpretation",
+  "core_definition": "When there's not enough information to develop an accurate Pattern, the human brain relies on prior information to make _Interpretations_ and fill the gaps. These snap Interpretations can be altered via _Reinterpretation_. You can change your beliefs by recalling and reinterpreting past events.",
+  "underlying_mechanism": "Have you ever received an email that made you angry, only to find you misunderstood the tone? Your mind reached a conclusion that wasn't true. Our minds are always simulating, but sometimes there's not enough information. Your mind automatically fills in missing pieces by interpreting what you sense via stored patterns.",
+  "concrete_examples": [
+    "Have you ever received an email that made you angry, only to find you misunderstood the tone? Your mind reached a conclusion that wasn't true. Our minds are always simulating, but sometimes there's not enough information. Your mind automatically fills in missing pieces by interpreting what you sense via stored patterns."
+  ],
+  "diagnostic_questions": [
+    "Do you have any old beliefs or patterns that make you afraid or hesitant to try new things?",
+    "Are there other ways to interpret past memories that may serve you better?"
+  ],
+  "system_dependencies": [
+    "mental-simulation",
+    "motivation",
+    "absence-blindness"
+  ]
+}

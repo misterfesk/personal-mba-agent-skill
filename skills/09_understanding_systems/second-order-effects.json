@@ -1,0 +1,14 @@
+{
+  "concept_title": "Second-Order Effects",
+  "core_definition": "Every action has a consequence, and each consequence has another consequence. These are called _Second-Order Effects_. Every change you make to a system will have Second-Order Effects, which may affect the system's functionality. Be careful when making changes, they may have the opposite effect of what you aimed for.",
+  "underlying_mechanism": "Every action has a consequence, and those consequences have consequences, which are called _Second-Order Effects_.",
+  "concrete_examples": [
+    "Rent control in New York City after WWII is a sobering example. Originally intended to provide affordable housing, the policy actually destroyed housing supply and made it more expensive - the opposite of the original intent."
+  ],
+  "diagnostic_questions": [
+    "What are the probable consequences of a system change you're considering?",
+    "What are the probable consequences of those consequences?",
+    "What can you do to minimize the probability and cost of unintended consequences?"
+  ],
+  "system_dependencies": []
+}

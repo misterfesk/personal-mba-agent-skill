@@ -1,0 +1,25 @@
+{
+  "concept_title": "Persuasion Resistance (Reactance)",
+  "core_definition": "Persuasion Resistance is a natural defense against pressure. Reactance occurs when a prospect senses that someone is trying to compel them to do something; they automatically resist and attempt to move away from the conversation.",
+  "underlying_mechanism": "Desperation is a negative trust signal. Chasing is a threat signal. It's much better to present yourself with confidence. When a prospect senses that someone is trying to convince or compel them to do something they're not sure about, they automatically resist and attempt to move away from the conversation. The more effective strategy is to present yourself to the prospect as an 'assistant buyer' — your job is not to sell the prospect a bill of goods, it's to help them make an informed decision about what's best for them.",
+  "concrete_examples": [
+    "Every parent has experienced the fallout of telling a child they 'can't' or 'have to' do something. Prospects react in much the same way when a salesperson attempts to pressure a sale.",
+    "Car sales example: If a prospect feels you're desperate to make a sale, it diminishes their interest. Desperation signals that other people don't find your offer desirable.",
+    "Chasing a prospect to make a sale is counterproductive. Instead, frame the situation in a way that encourages the prospect to feel like they're chasing you."
+  ],
+  "diagnostic_questions": [
+    "Have you ever provoked reactance?",
+    "Have you ever signaled desperation or chasing? What happened?",
+    "How can you practice selling with confidence, as an 'assistant buyer'?"
+  ],
+  "system_dependencies": [
+    "Buffer",
+    "Reciprocation",
+    "Risk Reversal",
+    "Framing",
+    "Social Proof",
+    "Desire",
+    "Caveman Syndrome",
+    "Interpretation and Reinterpretation"
+  ]
+}

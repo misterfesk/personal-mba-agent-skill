@@ -1,0 +1,16 @@
+{
+  "concept_title": "Iteration Velocity",
+  "core_definition": "With every new offer, your primary goal should be to work through each Iteration Cycle as quickly as possible. The faster you move through the Iteration Cycle, the higher your Iteration Velocity, and the better your offering will become.",
+  "underlying_mechanism": "When creating a new offering, your primary goal should be to work your way through each iteration cycle as quickly as possible. Iteration is a structured form of learning that helps you make your offering better; the faster you learn, the more quickly you'll be able to improve. The faster you move through the Iteration Cycle, the better your offering will become. If you're really good, you can move through the process several times each day. The key is to keep each iteration small, clear, and quick, basing each iteration on what you learned via previous iterations. The iteration cycle often feels like additional work because it is additional work. The major problem with the direct approach is risk: you're sinking a great deal of time, energy, and resources into creating something that may not ultimately sell. If the idea is a dud, it's far better to figure that out quickly and inexpensively than to bet the farm. Iteration may take a bit of additional effort up-front, but after you've gone through a few cycles, you'll have a deep understanding of the market, direct knowledge of what people actually want badly enough to pay for, and a clear understanding of whether or not you have a viable offer to give them.",
+  "concrete_examples": [],
+  "diagnostic_questions": [
+    "Have you planned for multiple iterations?",
+    "How quickly are you currently iterating?",
+    "What can you do to make it easier to iterate even faster?"
+  ],
+  "system_dependencies": [
+    "Iteration Cycle",
+    "Feedback",
+    "5 Parts Of Every Business"
+  ]
+}

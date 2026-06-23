@@ -1,0 +1,17 @@
+{
+  "concept_title": "Akrasia",
+  "core_definition": "Akrasia is the experience of knowing an action would be in your best interest... but you don't do it. Akrasia is one of the most widespread and persistent barriers to getting things done.",
+  "underlying_mechanism": "'Akrasia'\n\nIn one of his most famous standup comedy routines, Jerry Seinfeld describes his difficulties going to bed:\n\n\"I never get enough sleep. I stay up late at night, cause I'm Night Guy. Night Guy wants to stay up late. 'What about getting up after five hours sleep?' That's Morning Guy's problem. That's not my problem, I'm Night Guy. I stay up as late as I want. So you get up in the morning, you're exhausted, groggy… Night Guy always screws Morning Guy. There's nothing Morning Guy can do. The only thing Morning Guy can do is try and oversleep often enough so that Day Guy loses his job and Night Guy has no money to go out anymore.\"",
+  "concrete_examples": [
+    "In one of his most famous standup comedy routines, Jerry Seinfeld describes his difficulties going to bed:"
+  ],
+  "diagnostic_questions": [
+    "When do you tend to experience Akrasia?",
+    "What do you do when you notice an akratic situation?"
+  ],
+  "system_dependencies": [
+    "Limiting Belief",
+    "Monoidealism",
+    "Performance Load"
+  ]
+}

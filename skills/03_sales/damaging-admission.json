@@ -1,0 +1,21 @@
+{
+  "concept_title": "Damaging Admission",
+  "core_definition": "A Damaging Admission is an acknowledgment of the potential risks or drawbacks an offer may have.",
+  "underlying_mechanism": "Making a Damaging Admission can actually increase your prospects' Trust in your offering, because it shows integrity. Be upfront regarding your drawbacks and Trade-offs. They know you're not perfect, so don't pretend to be. Your prospects know you're not perfect, so don't pretend to be. People actually get suspicious when something appears to be 'too good to be true.' If an offer appears abnormally good, your prospects will start asking themselves, 'what's the catch?' Instead of making them wonder, tell them yourself.",
+  "concrete_examples": [
+    "Josh Kaufman's landlords Ben & Betty notified them of two important facts about their new Colorado home: rock slides were a very real possibility, and black bears and mountain lions roamed nearby. This increased their estimation of the landlords' integrity.",
+    "Masters Auto Collection in Denver photographed every detail of a car — including a small chip in the paint on the left side. Because they were willing to include small flaws, the Kaufmans felt more confident and purchased the vehicle."
+  ],
+  "diagnostic_questions": [
+    "Who is your offer not for?",
+    "What are the drawbacks or tradeoffs?",
+    "Would a damaging admission increase the trust your customers have in you?"
+  ],
+  "system_dependencies": [
+    "Reciprocation",
+    "Barriers to Purchase",
+    "Four Pricing Methods",
+    "Trust",
+    "Trade-offs"
+  ]
+}

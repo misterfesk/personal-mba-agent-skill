@@ -1,0 +1,21 @@
+{
+  "concept_title": "Lifetime Value",
+  "core_definition": "Lifetime Value is the total value of a customer's business over the lifetime of their relationship with your company. The more they purchase from you, and the longer they stay with you, the better the value.",
+  "underlying_mechanism": "Lifetime Value is the total value of a customer's business over the lifetime of their relationship with your company. The more a customer purchases from you and the longer they stay with you, the more valuable that customer is. Subscriptions naturally maximize Lifetime Value by focusing on providing value and collecting revenue for as long as possible. By understanding how much your average customer purchases and how long they tend to buy from you, you can place a tangible value on each new customer, which helps you make good decisions about acquisition spending and customer retention.",
+  "concrete_examples": [
+    "Lemonade stand: each cup costs $1, customers are just passing by — you'll probably never see them again. Low lifetime value.",
+    "Insurance business: average customer pays $200/month ($2,400/year), stays for 10 years — each client is worth $24,000 in premium payments. High lifetime value.",
+    "Subscription businesses: instead of a single small sale, they focus on providing value and collecting revenue for as long as possible."
+  ],
+  "diagnostic_questions": [
+    "What is the average lifetime value of a new customer for your business? Is it high or low?",
+    "What could you do to increase the lifetime value?"
+  ],
+  "system_dependencies": [
+    "Average Transaction Size — affects total lifetime value",
+    "Transaction Frequency — more frequent purchases increase lifetime value",
+    "Customer Retention — longer customer relationships increase lifetime value",
+    "Subscription Model — a business model that naturally maximizes lifetime value",
+    "Allowable Acquisition Cost — derived from lifetime value"
+  ]
+}

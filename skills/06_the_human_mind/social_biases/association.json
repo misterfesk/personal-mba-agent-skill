@@ -1,0 +1,17 @@
+{
+  "concept_title": "Association",
+  "core_definition": "The human mind stores information contextually. Because the brain looks for patterns, your mind effortlessly forms _Associations_, even between things that aren't logically connected. Presenting positive associations can influence what people think about your offer.",
+  "underlying_mechanism": "Who cares what clubs Tiger Woods uses? Your mind cares. The brain stores information contextually. Because the brain is a Pattern Matching machine, it constantly forms Associations - even between things not logically connected.",
+  "concrete_examples": [
+    "Coca-Cola associates Coke with happiness for decades. Beer commercials feature attractive women and confident men. Your rational mind knows drinking beer won't make you more attractive, but your brain makes the Association anyway."
+  ],
+  "diagnostic_questions": [
+    "What do your customers currently associate your offer with?",
+    "Could you cultivate associations you'd like your prospective customers to have?"
+  ],
+  "system_dependencies": [
+    "cognitive-scope-limitation",
+    "absence-blindness",
+    "caveman-syndrome"
+  ]
+}

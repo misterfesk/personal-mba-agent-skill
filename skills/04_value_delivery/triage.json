@@ -1,0 +1,23 @@
+{
+  "concept_title": "Triage",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/triage/",
+  "core_definition": "Triage is the process of identifying and handling the most important matters first, allowing less urgent matters to wait.",
+  "underlying_mechanism": "Not all tasks, customers, or requests have equal impact — some are more important, valuable, or urgent than others. Triage involves collecting relevant information, creating a defined hierarchy of priority for each context, and categorizing cases accordingly. In business, this is formalized as 'lead scoring' — defining metrics like prospect strength, projected Lifetime Value, and urgency to Systematize the support process.",
+  "concrete_examples": [
+    "Hospital emergency room: Triage nurse identifies who needs immediate critical care vs. who can wait. Non-critical patients may wait hours while doctors attend to life-threatening cases.",
+    "Customer support queue: Prioritize resolving issues for large, long-term clients before responding to free trial account holders.",
+    "Business lead scoring: Define metrics like prospect strength, projected Lifetime Value, and urgency to systematically prioritize sales and support efforts."
+  ],
+  "diagnostic_questions": [
+    "Which of your current tasks or customer requests are most urgent and important?",
+    "Do you have a defined hierarchy of priority for your business context?"
+  ],
+  "system_dependencies": [
+    "Systemization",
+    "Most Important Tasks",
+    "Lifetime Value",
+    "Context",
+    "Constraint"
+  ]
+}

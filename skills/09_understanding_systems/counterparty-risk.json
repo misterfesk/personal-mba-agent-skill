@@ -1,0 +1,15 @@
+{
+  "concept_title": "Counterparty Risk",
+  "core_definition": "_Counterparty Risk_ is the possibility that other people won't deliver what they have promised. The more your system depends on other people, the higher the risk of failing. If your system relies on the performance of other people, you need to prepare for the possibility that they won't reach your expectations.",
+  "underlying_mechanism": "If your system relies on other people in order to function, that poses a major risk to the operation of your system.",
+  "concrete_examples": [
+    "If your system relies on other people in order to function, that poses a major risk to the operation of your system.",
+    "If your manufacturing system relies on a third-party vendor, and they're not able to honor their commitments, your manufacturing line stops."
+  ],
+  "diagnostic_questions": [
+    "Are other parties responsible for supplying inflows or processes in your system?",
+    "What is the risk that they won't perform as expected?",
+    "Can you minimize or mitigate that risk?"
+  ],
+  "system_dependencies": []
+}

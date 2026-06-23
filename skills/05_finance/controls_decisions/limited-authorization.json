@@ -1,0 +1,18 @@
+{
+  "concept_title": "Limited Authorization",
+  "core_definition": "Limited Authorization is a straightforward principle: it's best to limit each individual's ability to act in areas that are outside the scope of their responsibilities. If access to an asset or authorization isn't required or necessary, it should be withheld by default.",
+  "underlying_mechanism": "Granting authorization is an exercise in balancing Friction and Cognitive Switching Penalties against risk. By limiting each individual's ability to act outside their responsibilities, you reduce the risk that a disgruntled employee or contractor could shut down the system, access sensitive information, alter critical data, or delete backups.",
+  "concrete_examples": [
+    "Imagine a software company that grants all employees complete, unlimited, and unsupervised access to its systems. Everyone could fix anything — but everyone could also break any part of the system at any time. A disgruntled employee or contractor could shut down the system, access sensitive information, alter critical data, or delete backups."
+  ],
+  "diagnostic_questions": [
+    "Is access to every asset or authorization limited to only those individuals who require it for their responsibilities?",
+    "Would a disgruntled employee or contractor in your organization be able to shut down the system, access sensitive information, alter critical data, or delete backups?"
+  ],
+  "system_dependencies": [
+    "Authorization — the process of approving actions",
+    "Friction — deliberate resistance that prevents unauthorized actions",
+    "Cognitive Switching Penalties — the cost of switching between tasks or permissions",
+    "Internal Controls — the broader system of checks and balances"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "concept_title": "Audience Aggregation",
+  "core_definition": "Audience Aggregation revolves around collecting the attention of a group of people with similar characteristics, then selling access to that audience to a third party. Attention is limited and valuable; gathering a demographic yields value to businesses wanting that group's attention.",
+  "underlying_mechanism": "To provide value via Audience Aggregation: (1) Identify a group with common characteristics or interests; (2) Create and maintain a way of consistently attracting that group's attention; (3) Find third parties interested in buying that audience's attention; (4) Sell access without alienating the audience itself. Benefits the audience by providing something worthy of their attention. Benefits the advertiser because attention leads to sales. Done well: advertising attracts attention \u2192 attention brings prospects \u2192 prospects lead to sales. As long as sales bring in more money than cost of advertising plus Overhead, the advertiser can continue supporting the aggregator.",
+  "concrete_examples": [
+    "Magazines and ad-supported websites: readers benefit from information/entertainment in exchange for exposure to some advertising. If advertising becomes obnoxious they'll leave, but most tolerate some advertising if content is good.",
+    "Conference/trade show: buying a booth in a building full of people interested in what you offer"
+  ],
+  "diagnostic_questions": [
+    "Does delivering value via audience aggregation make sense for your business idea?",
+    "If so, what do you need to plan for to make it successful?"
+  ],
+  "system_dependencies": [
+    "Agency",
+    "Loan",
+    "12 Standard Forms of Value"
+  ]
+}

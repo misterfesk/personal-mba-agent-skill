@@ -1,0 +1,23 @@
+{
+  "concept_title": "Cash Flow Cycle",
+  "core_definition": "The Cash Flow Cycle describes how cash flows in and out of business. Receivables are promises of payment you've received from others. Debt is a promise you make to pay someone at a later date. To bring in more cash it's better to speed up collections and reduce the extension of credits.",
+  "underlying_mechanism": "Money flows through a business in predictable ways. Think of your business's bank account like a bathtub — more water flowing in and less flowing out raises the water level. Receivables don't translate into cash until the promise is fulfilled — IOUs are not cash. Debt allows you to benefit from a purchase now while holding onto cash until later, but debts typically cost additional money in the form of interest. To bring cash in more quickly, speed up collections and reduce credit extension. Ideally, get paid immediately, even before buying raw materials and delivering value. The more Purchasing Power, the more Resilient the business.",
+  "concrete_examples": [
+    "Bathtub analogy: revenue flows in like water from the faucet, expenses flow out like water down the drain. The more water in, the less out, the higher the level.",
+    "Many a business has closed with millions of dollars of 'sales' on the books — because receivables didn't translate into cash.",
+    "Borrowing $1 to make $10 is a good trade; it's even better if you can do that for months before the first marketing bill comes due.",
+    "It's common in many industries to extend credit to customers, but that doesn't mean you have to — you're a business, not a bank."
+  ],
+  "diagnostic_questions": [
+    "Is it possible to strengthen your cash flow by collecting receivables earlier, paying creditors later, or reducing your overhead?",
+    "Can you increase your available purchasing power by opening a line of credit or other expandable option for use if unanticipated events occur?"
+  ],
+  "system_dependencies": [
+    "Receivables — promises of payment that haven't been collected yet",
+    "Debt — promises to pay others at a later date",
+    "Revenue — money flowing into the business",
+    "Expenses — money flowing out of the business",
+    "Purchasing Power — the liquid assets available",
+    "Resilience — more purchasing power provides more resilience"
+  ]
+}

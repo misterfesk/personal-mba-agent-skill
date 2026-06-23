@@ -1,0 +1,20 @@
+{
+  "concept_title": "Transaction",
+  "core_definition": "A Transaction is an exchange of value between two or more parties. Sales are the only point where resources flow into the business, so Transactions are critical.",
+  "underlying_mechanism": "You can only transact with things that are Economically Valuable. The goal is to make the first profitable Transaction as quickly as possible, because that's when you transition from a project to a business. The Transaction is the defining moment of every business. Sales are the only point in the business cycle where resources flow into the business, which makes completing Transactions critically important. Businesses survive by bringing in more money than they spend, and there's no way to do that without completing transactions.",
+  "concrete_examples": [
+    "If I have something you want and you have something I want, we'd both be better off if we agreed to trade.",
+    "Developing and testing a Minimum Viable Offer is the best way to determine whether or not you've created something valuable enough to sell before you invest your life savings."
+  ],
+  "diagnostic_questions": [
+    "How many transactions are you completing each day?",
+    "Are you offering anything that's not economically valuable?"
+  ],
+  "system_dependencies": [
+    "Economically Valuable Skills",
+    "Minimum Viable Offer",
+    "Trust",
+    "Reactivation",
+    "Education-Based Selling"
+  ]
+}

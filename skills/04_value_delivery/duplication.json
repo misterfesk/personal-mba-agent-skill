@@ -1,0 +1,23 @@
+{
+  "concept_title": "Duplication",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/duplication/",
+  "core_definition": "Duplication is the ability to reliably reproduce something of value. It allows you to make copies of your offer quickly and inexpensively, making it more widely available in a cost-effective way.",
+  "underlying_mechanism": "Once a design or template is created, duplication allows it to be replicated many times without reinventing it each time. The less time and effort required to make a copy, the more available the value becomes. If the creator must be personally involved with every customer, there is an upper bound on customers served. Combining duplication with Automation removes this bottleneck.",
+  "concrete_examples": [
+    "Book publishing: Scribes took months to hand-copy a single book; modern printing duplicates millions of copies quickly and inexpensively.",
+    "Internet content: Kevin Kelly called the Internet 'an enormous, inexpensive copy machine' — text, images, music, and video can be duplicated for next to nothing and delivered globally instantly.",
+    "Factory production: One design, many copies (e.g., one car design reproduced in a factory assembly line)."
+  ],
+  "diagnostic_questions": [
+    "Is your offer capable of duplication?",
+    "What do you need to do in order to duplicate the value you're providing?"
+  ],
+  "system_dependencies": [
+    "Throughput",
+    "Multiplication",
+    "Value Stream",
+    "Automation",
+    "Scale"
+  ]
+}

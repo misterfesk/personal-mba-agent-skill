@@ -1,0 +1,17 @@
+{
+  "concept_title": "Caveman Syndrome",
+  "core_definition": "Human biology is optimized for the world that existed 100,000 years ago, not for the world today. _Caveman Syndrome_ is a way of recognizing that your brain and body simply aren't optimized for today's world. Part of the challenge is facing 16 hours work days, instead of the physical survival of the past. Don't be too hard on yourself. Nobody was built for the world as it is today.",
+  "underlying_mechanism": "Imagine for a moment what it would be like to live 100,000 years ago. Your senses are on full alert as you walk along the banks of a river, scanning for food. The sun is nearing its apex, and you've already walked 6 miles today. In a few hours, you'll stop for some water and find shade: rest will help you Conserve Energy. You start to dig at the earth around a plant. Suddenly, a massive cobra draws itself up to strike. There's no time to think - adrenaline surges, your pulse races, and you quick",
+  "concrete_examples": [
+    "Imagine for a moment what it would be like to live 100,000 years ago. Your senses are on full alert as you walk along the banks of a river, scanning for food. The sun is nearing its apex, and you've already walked 6 miles today. In a few hours, you'll stop for some water and find shade: rest will help you Conserve Energy. You start to dig at the earth around a plant. Suddenly, a massive cobra draws itself up to strike. There's no time to think - adrenaline surges, your pulse races, and you quickly jump out of the way and run. You run until the threat is gone."
+  ],
+  "diagnostic_questions": [
+    "Do you often feel bad about not being able to keep up with the demands of modern life?",
+    "How does knowing we're not built for what we're doing change the way you perceive your shortcomings?"
+  ],
+  "system_dependencies": [
+    "novelty",
+    "performance-requirements",
+    "conservation-of-energy"
+  ]
+}

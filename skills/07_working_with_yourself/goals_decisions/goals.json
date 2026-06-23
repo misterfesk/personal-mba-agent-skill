@@ -1,0 +1,18 @@
+{
+  "concept_title": "Goals",
+  "core_definition": "A Goal is a statement that describes precisely what you want to achieve. Goals are more useful if they are Framed in a Positive, Immediate, Concrete and Specific (PICS) format.",
+  "underlying_mechanism": "'Goals'\n\nMuch has been made in business literature about the importance of having Goals.\n\nWell-formed goals accomplish two things: they help you visualize what you want, and make you excited about achieving it.",
+  "concrete_examples": [
+    "Much has been made in business literature about the importance of having Goals.",
+    "Well-formed goals accomplish two things: they help you visualize what you want, and make you excited about achieving it."
+  ],
+  "diagnostic_questions": [
+    "What's your desired end state? Have you defined a destination that your brain can use to plan what to do next?",
+    "If you haven't, can you set an arbitrary end state for now, leaving yourself open to course-correction as you progress?"
+  ],
+  "system_dependencies": [
+    "Most Important Tasks",
+    "States Of Being",
+    "Habits"
+  ]
+}

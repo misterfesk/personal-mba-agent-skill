@@ -1,0 +1,21 @@
+{
+  "concept_title": "Diminishing Returns",
+  "core_definition": "Something suffers Diminishing Returns when, after a certain point, having more of it becomes pointless or detrimental. Optimizing everything to perfection is almost impossible.",
+  "underlying_mechanism": "After picking the 'low hanging fruit,' further optimization can cost more in effort than you'll reap in returns. The '85% Solution' recommends doing a few simple things that produce most results, then stopping. Perfectionism is a trap\u2014optimize up to the point of diminishing returns, then focus on something else.",
+  "concrete_examples": [
+    "Finding $5 is a big deal with $10 in the bank, but a pleasant afterthought with $10,000,000.",
+    "Eating one cookie is great, two is better, one hundred is actually worse.",
+    "At P&G, TV commercials would 'wear out'\u2014at a certain point, every dollar spent airing the commercial stopped producing $1 of revenue."
+  ],
+  "diagnostic_questions": [
+    "How can you identify the point of diminishing returns?",
+    "How much optimization is enough before you decide to focus on improving something else?"
+  ],
+  "system_dependencies": [
+    "The Critical Few",
+    "Friction",
+    "Intervention Bias",
+    "Optimization",
+    "Refactoring"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "concept_title": "Allowable Acquisition Cost",
+  "core_definition": "Allowable Acquisition Cost (AAC) is the marketing component of the Lifetime Value. The higher the Lifetime Value of your customers, the more you can spend to attract new customers.",
+  "underlying_mechanism": "To calculate your AAC: (1) Start with your average customer's Lifetime Value. (2) Subtract your Value Stream costs (Variable Costs). (3) Subtract your Overhead divided by your customer base (Fixed Costs). Multiply the Lifetime Value by your desired Profit Margin, then subtract that result from your net income before marketing expenses. The higher the average customer's Lifetime Value, the more you can spend to attract a new customer. A high lifetime value even allows you to lose money on the first sale (a 'loss leader') to establish a relationship with a high lifetime value customer.",
+  "concrete_examples": [
+    "Lemonade stand: $1 per cup — can't afford much marketing spend per customer.",
+    "Insurance agency: $24,000 lifetime value — can spend much more to attract each new customer.",
+    "Guthy-Renker/Proactiv: Sells $20 first sale via expensive TV infomercials with celebrity endorsers. They 'go negative' on the initial sale because customers sign up for a monthly subscription, making the lifetime value extremely high.",
+    "Banks: Give hundreds of dollars in free waivers, gifts, or cash to encourage qualified prospects to open an account.",
+    "Example calculation: $2,000 LTV - $500 Value Stream costs = $1,500. $500,000 overhead / 500 customers = $1,000 fixed costs per customer. Net = $500. 15% desired margin: $500 - (0.15*$2,000) = $200 maximum AAC."
+  ],
+  "diagnostic_questions": [
+    "How much can you reasonably spend to attract a new customer?",
+    "Could you use a 'loss leader' to establish a new relationship with a high lifetime value customer?"
+  ],
+  "system_dependencies": [
+    "Lifetime Value — the foundation for calculating AAC",
+    "Value Stream Costs — variable costs of creating and delivering value",
+    "Overhead — fixed costs required to stay in business",
+    "Profit Margin — desired minimum margin affects final AAC calculation",
+    "Loss Leader — an enticing offer that loses money on first sale to establish a relationship"
+  ]
+}

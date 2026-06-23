@@ -1,0 +1,21 @@
+{
+  "concept_title": "Norms",
+  "core_definition": "Norms are measures that use historical data to provide Context for current measurements. They are a way of learning from the past to avoid previous mistakes.",
+  "underlying_mechanism": "Historical data establishes a baseline for comparison. When measurement practices change, norms based on previous measurements are no longer valid\u2014you're comparing apples and oranges. Past performance is no guarantee of future performance; re-examine norms periodically to ensure their validity.",
+  "concrete_examples": [
+    "Comparing Q4 Christmas ornament sales to last year's Q4 sales (not Q3) because no one buys ornaments in August.",
+    "At P&G, new advertisements were compared against a Norm of past successful ads using the same testing methodology. If the testing methodology changed, the norms had to be rebuilt from scratch."
+  ],
+  "diagnostic_questions": [
+    "What is the lifespan of this information?",
+    "Does it need to be utilized immediately to be valuable, or can you use it as a historical norm?",
+    "How often do you need to re-test your norms to ensure their validity?"
+  ],
+  "system_dependencies": [
+    "Correlation and Causation",
+    "Proxy",
+    "Deconstruction",
+    "Context",
+    "Change"
+  ]
+}

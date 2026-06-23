@@ -1,0 +1,18 @@
+{
+  "concept_title": "Preoccupation",
+  "core_definition": "In order to earn the Attention of a prospect, you must divert their attention from what they're already doing. It's best to assume your prospects begin in a state of Preoccupation: they're doing something else. The best way to break a potential prospect's Preoccupation is to provoke a feeling of curiosity, surprise, or concern.",
+  "underlying_mechanism": "At the beginning of the marketing process, your prospects are paying attention to something else, not you. What you're doing must be more interesting than your prospect's current subject of attention. The best way to break Preoccupation is to provoke curiosity, surprise, or concern — our ancient brains scan for opportunities and threats. The stronger and more emotionally compelling the stimuli, the easier to attract attention. Depending on the prospect's Environment or emotional state, the threshold may be low — if they're bored or restless, it's easier. Always assume prospects begin in a state of Preoccupation.",
+  "concrete_examples": [
+    "Marketers use evocative imagery, words, and sounds because our brains are wired to stop what we're doing to evaluate new stimuli.",
+    "If the prospect is bored, restless, or looking for entertainment or distraction, it'll be easier to attract their attention — the threshold of interest is lower."
+  ],
+  "diagnostic_questions": [
+    "What are your prospects preoccupied with vs. paying attention to you?",
+    "What attention-grabbing claim or evocative image or story can you create to break that preoccupation?"
+  ],
+  "system_dependencies": [
+    "Probable Purchaser",
+    "End Result",
+    "Call To Action"
+  ]
+}

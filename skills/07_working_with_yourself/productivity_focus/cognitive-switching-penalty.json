@@ -1,0 +1,18 @@
+{
+  "concept_title": "Cognitive Switching Penalty",
+  "core_definition": "The 'Cognitive Switching Penalty'?",
+  "underlying_mechanism": "The 'Cognitive Switching Penalty'\n\nEvery project and every task that you decide to work on takes a certain amount of attention, energy, and focus to get it done.\n\nThe question is: how can you accomplish everything you need to do most effectively?",
+  "concrete_examples": [
+    "Instead of attempting to juggle both responsibilities at the same time, I batch them together.",
+    "Between these major tasks, I might make a short phone call, process and answer incoming email, read a few articles, do the dishes, and clean my office."
+  ],
+  "diagnostic_questions": [
+    "How often do you try to multitask?",
+    "Can you rearrange your schedule to batch similar tasks together?"
+  ],
+  "system_dependencies": [
+    "Monoidealism",
+    "4 Methods Of Completion",
+    "Thought Experiment"
+  ]
+}

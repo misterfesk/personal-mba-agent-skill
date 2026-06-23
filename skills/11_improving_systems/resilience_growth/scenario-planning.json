@@ -1,0 +1,26 @@
+{
+  "concept_title": "Scenario Planning",
+  "core_definition": "Scenario Planning means constructing hypothetical situations, then Mentally Simulating what you would do if they occur. It is the essence of effective strategy.",
+  "underlying_mechanism": "No one can predict the future, but Thought Experiment allows imagining possible futures and preparing responses. Scenario planning is detailed, thorough, and systematic Thought Experiment applied to major decisions. Instead of rigidly focusing on one option, scenario planning makes your business more flexible and resilient.",
+  "concrete_examples": [
+    "Manufacturers use 'hedging' by purchasing oil futures\u2014if oil prices go up, the futures profit offsets higher shipping costs.",
+    "Large businesses use scenario planning to prepare for changes in interest rates, commodity prices, and market conditions.",
+    "A simple 'what would I do if X happened?' exercise applied systematically to major decisions."
+  ],
+  "diagnostic_questions": [
+    "How much time do you spend asking and answering 'what would happen if' questions?",
+    "What are some potential changes that could affect what you're currently working on?",
+    "Assume each of those changes actually occur\u2014what would you do, and how could you prepare?"
+  ],
+  "system_dependencies": [
+    "Stress Testing",
+    "Sustainable Growth Cycle",
+    "Intervention Bias",
+    "Mental Simulation",
+    "Thought Experiment",
+    "Uncertainty",
+    "Locus of Control",
+    "Insurance",
+    "Profit Margin"
+  ]
+}

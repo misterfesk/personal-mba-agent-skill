@@ -1,0 +1,14 @@
+{
+  "concept_title": "Narrative",
+  "core_definition": "Narrative – storytelling – is part of human nature. Creating a compelling story is a great way to improve an offer.",
+  "underlying_mechanism": "Most compelling Narratives around the world follow 'The Hero's Journey' or the 'monomyth.' People all over the world respond very strongly to this story motif. Your customers want to be Heroes - they want to be respected and admired by all, to be powerful, successful, and determined in the face of adversity. Telling a story about people who have already walked the path your prospects are considering is a powerful way to make them interested in proceeding. Testimonials, case studies, and other stories are extremely effective in encouraging your prospects to accept your 'call to adventure.'",
+  "concrete_examples": [
+    "Joseph Campbell's 'The Hero's Journey' prototypical storyline: introducing the Hero, receiving a 'call to adventure,' departing into uncertainty and adventure, undergoing trials, vanquishing the foe, receiving a mighty gift, and returning to share wisdom."
+  ],
+  "diagnostic_questions": [
+    "What story are you currently presenting to your prospects?",
+    "Is it emotionally compelling? Is it memorable?",
+    "How could you improve the story you tell to your prospects?"
+  ],
+  "system_dependencies": ["Call To Action", "Controversy", "Receptivity"]
+}

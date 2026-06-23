@@ -1,0 +1,16 @@
+{
+  "concept_title": "Reputation",
+  "core_definition": "Reputation is what people think about a company or offer.",
+  "underlying_mechanism": "Reputation is what people generally think about a particular offer or company. Reputations naturally arise whenever people talk to each other. Your reputation is not directly under your control - it's the sum total of what others think about everything you do: the products you release, the advertising you promote, the customer service you provide. No matter how hard you try, you can't directly 'manage' your reputation - you can only try to improve it over time by making people glad they chose to do business with you. The marketplace is the final arbiter of your reputation. Building your reputation takes time and effort, but it's the most effective kind of marketing there is.",
+  "concrete_examples": [
+    "Well-known consumer brands like Tide and Crest can continue to charge premium prices in near-commodity categories because of the strength of their reputation.",
+    "'No one ever got fired for buying IBM.'",
+    "When you build a great reputation, your customers will continue to do business with you and will refer you to others because they think highly of you (and because referring friends to good products and services is a way to build their own reputations)."
+  ],
+  "diagnostic_questions": [
+    "What is the current state of your reputation?",
+    "Is it steadily increasing or decreasing?",
+    "What can you do to improve your reputation over time?"
+  ],
+  "system_dependencies": ["Framing", "Free", "Permission"]
+}

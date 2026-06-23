@@ -1,0 +1,17 @@
+{
+  "concept_title": "Conservation of Energy",
+  "core_definition": "_Conservation of Energy_ means that we've evolved to avoid expending energy unless it's necessary. Unless a Reference Level is violated, people will generally Conserve Energy by not acting. Sources of information that change your Reference Levels are valuable in prompting action.",
+  "underlying_mechanism": "People are generally lazy, and being lazy is a feature, not a bug. We evolved to avoid expending energy unless necessary. Unless a Reference Level is violated, people generally will Conserve Energy by not acting.",
+  "concrete_examples": [
+    "Think of two roommates with different standards of household cleanliness. To one, dirty dishes in the sink is a problem. To the other, it's not out of control until the sink is overflowing."
+  ],
+  "diagnostic_questions": [
+    "Are you being lazy, or is it an energy conservation issue?",
+    "Could you intentionally knock a reference level out of control to prompt action?"
+  ],
+  "system_dependencies": [
+    "reference-level",
+    "guiding-structure",
+    "pattern-matching"
+  ]
+}

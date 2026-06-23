@@ -1,0 +1,22 @@
+{
+  "concept_title": "Process Overhead",
+  "core_definition": "Process Overhead is the amount of system capacity spent on internal processes instead of other value-creating activities. Processes are usually helpful, but too many processes can harm your effectiveness or efficiency.",
+  "underlying_mechanism": "Every procedure or checklist has a cost paid in time, energy, and attention. Mandatory status meetings, reports, rules, and paperwork can accumulate to the point where they represent the bulk of organizational capacity. Processes have a point of Diminishing Returns. The people closest to the work are most qualified to create and maintain processes.",
+  "concrete_examples": [
+    "Mandatory status meetings, reports, rules, and paperwork that accumulate to consume most of the organization's capacity and effort.",
+    "A process that was useful when first created but has become outdated and now wastes time."
+  ],
+  "diagnostic_questions": [
+    "What processes are consuming time and energy without providing proportional value?",
+    "Are the people closest to the work empowered to update or remove processes that no longer serve their purpose?"
+  ],
+  "system_dependencies": [
+    "Diminishing Returns",
+    "Cessation",
+    "Accumulation",
+    "Standard Operating Procedure",
+    "Checklist",
+    "Attention",
+    "Goals"
+  ]
+}

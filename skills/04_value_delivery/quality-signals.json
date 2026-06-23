@@ -1,0 +1,22 @@
+{
+  "concept_title": "Quality Signals",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/quality-signals/",
+  "core_definition": "Quality Signals are elements of an offer designed to increase the user's perception of Quality in a direct, tangible way. When performance is difficult to see, hear, feel, or otherwise notice, Quality Signals provide important reassurance that the offer is performing as intended.",
+  "underlying_mechanism": "When the actual performance of an offer is not directly perceptible, users may undervalue it due to Absence Blindness. Quality Signals act as a tangible Demonstration built into the offer — they provide a noticeable indicator of performance, making customers feel the value and increasing satisfaction. They also give prospects a 'reason to believe' the offer works, aiding marketing and sales.",
+  "concrete_examples": [
+    "Car engine noise: BMW, Ford, Porsche, and Volkswagen pipe artificial engine noise through the audio system because engine roar is an important aesthetic signal of quality — even when the engine is well-insulated.",
+    "Dish detergent bubbles: Procter & Gamble adds a 'sudsing agent' to detergent even though bubbles aren't necessary for cleaning — the visible foam signals that the detergent is present and working."
+  ],
+  "diagnostic_questions": [
+    "Are there aspects of your offer's performance that customers cannot easily perceive?",
+    "What tangible signals could you build into your offer to reassure customers it's working?"
+  ],
+  "system_dependencies": [
+    "Quality",
+    "Reputation",
+    "Demonstration",
+    "Absence Blindness",
+    "Expectation Effect"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "concept_title": "Internal Controls",
+  "core_definition": "Internal Controls are a set of specific Standard Operating Procedures a business uses to collect accurate data, keep the business running smoothly, and spot trouble. The better a company's internal controls, the more reliable its financial reports. Internal Controls are most useful in four areas: Budgeting, Supervision, Compliance, and Theft and Fraud Prevention.",
+  "underlying_mechanism": "Budgeting: estimating future costs and ensuring estimates aren't exceeded without good reason. Supervision: establishing controls related to delivery time, quality, cost, and systems failures. Compliance: ensuring data is complete and accurate for regulatory purposes. Theft and Fraud Prevention: making it easier to notice something is amiss. It's useful to have a dispassionate third-party audit your data and control processes. The auditing party should have no interest in the outcome. Financial controls also help benchmark your company against others.",
+  "concrete_examples": [
+    "Budgeting — estimating future costs and ensuring estimates aren't exceeded without good reason.",
+    "Supervision — establishing controls related to delivery time, quality, cost, and systems failures.",
+    "Compliance — ensuring data is complete and accurate for regulatory purposes.",
+    "Theft and Fraud Prevention — making it easier to notice something is amiss.",
+    "Third-party audit — a dispassionate party with no interest in the outcome reviews data and control processes.",
+    "Benchmarking — The Risk Management Association (RMA) compiles data from businesses in all industries for comparison."
+  ],
+  "diagnostic_questions": [
+    "Does your business have adequate Internal Controls in all four areas: Budgeting, Supervision, Compliance, and Theft and Fraud Prevention?",
+    "When was the last time a dispassionate third-party audited your data and control processes?",
+    "Are your financial reports reliable enough to make sound business decisions?"
+  ],
+  "system_dependencies": [
+    "Standard Operating Procedure — a detailed, written process for a specific task",
+    "Budgeting — the process of estimating and controlling costs",
+    "Segregation of Duties — dividing responsibilities to prevent fraud",
+    "Limited Authorization — restricting access and authority to necessary personnel",
+    "Compliance — adherence to regulatory requirements",
+    "Audit — independent review of data and processes"
+  ]
+}

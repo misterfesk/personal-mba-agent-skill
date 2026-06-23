@@ -1,0 +1,18 @@
+{
+  "concept_title": "Locus of Control",
+  "core_definition": "Trying to control everything that happens to you is a recipe for disaster and frustration, and a waste of time and energy. Understanding your Locus of Control helps you separate what you can control from what you can't.",
+  "underlying_mechanism": "'Locus of Control'\n\nNo matter how much you want a particular job, after the interview is over, you can't control whether or not you get the job-you've done what you could.\n\nUnderstanding your Locus of Control is being able to separate what you can control (or strongly influence) from what you can't. Trying to control things that aren't actually under your control is a recipe for eternal frustration.",
+  "concrete_examples": [
+    "No matter how much you want a particular job, after the interview is over, you can't control whether or not you get the job-you've done what you could.",
+    "Understanding your Locus of Control is being able to separate what you can control (or strongly influence) from what you can't. Trying to control things that aren't actually under your control is a recipe for eternal frustration."
+  ],
+  "diagnostic_questions": [
+    "What is within your influence or control? What is not?",
+    "Are you focusing on things that are within your Locus of Control, or are you worrying about things you can't do anything about?"
+  ],
+  "system_dependencies": [
+    "Comparison Fallacy",
+    "Attachment",
+    "Mystique"
+  ]
+}

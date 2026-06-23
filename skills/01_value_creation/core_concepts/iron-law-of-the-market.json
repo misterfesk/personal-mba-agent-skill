@@ -1,0 +1,17 @@
+{
+  "concept_title": "The Iron Law of the Market",
+  "core_definition": "Even the most ingenious idea will fail if no one wants it \u2014 creating something no one wants is a waste. Every business is fundamentally limited by the size and quality of the market it attempts to serve.",
+  "underlying_mechanism": "Without enough revenue to sustain it, any business will fail. Revenue is completely dependent on people actually wanting what you have to offer. The Iron Law is cold, hard, and unforgiving: if you don't have a large group of people who really want what you have to offer, your chances of building a viable business are very slim. The best approach is to focus on making things people want to buy. Market research is the business equivalent of 'look before you leap.' Find ways to serve existing markets rather than building something first then finding a market to sell it to.",
+  "concrete_examples": [
+    "Segway PT: Dean Kamen poured $100M+ into development of a $5,000 self-balancing scooter, expected to sell 50,000 units/year. After 5 years, only 23,000 total units sold \u2014 less than 10% of the initial goal. The technology was sophisticated and the benefits significant, but very few people cared enough to spend $5,000 on a goofy-looking alternative to walking or riding a bike. The massive market Kamen expected didn't exist."
+  ],
+  "diagnostic_questions": [
+    "Are you sure people actually want what you're creating?",
+    "How can you find out before committing valuable time, energy, and resources to the venture?"
+  ],
+  "system_dependencies": [
+    "Economically Valuable Skills",
+    "Core Human Drives",
+    "Feedback"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "concept_title": "Four Methods to Increase Revenue",
+  "core_definition": "If you want your business to bring in more money, there are only 4 Methods to Increase Revenue: increasing the number of customers, increasing average transaction size, increasing the frequency of transactions per customer, and raising your prices.",
+  "underlying_mechanism": "There are exactly four ways to increase revenue, and every revenue-boosting strategy maps to one of them. 1) Increase the number of customers — bring more people in the door. 2) Increase average transaction size — get each customer to purchase more through upselling (e.g., offering appetizers, drinks, dessert). 3) Increase the frequency of transactions per customer — encourage people to purchase more often. 4) Raise your prices — collect more revenue from every purchase. Always focus the majority of your efforts on serving ideal customers who buy early, buy often, spend the most, spread the word, and are willing to pay a premium.",
+  "concrete_examples": [
+    "Restaurant example: 1) More visitors = more tabs. 2) Upselling appetizers, drinks, and dessert increases each customer's spend. 3) Convincing once-a-month customers to visit weekly increases revenue. 4) Raising prices collects more revenue per purchase for the same effort.",
+    "Not every customer is a good customer — some sap time and energy without providing results. Focus on ideal customers.",
+    "Ideal customers: buy early, buy often, spend the most, spread the word, willing to pay a premium."
+  ],
+  "diagnostic_questions": [
+    "How can you use the 4 methods to increase your business' revenue?",
+    "What can you do to encourage your customers to become more like your ideal customer?"
+  ],
+  "system_dependencies": [
+    "Number of Customers — one of the four levers",
+    "Average Transaction Size — second lever, increased via upselling",
+    "Transaction Frequency — third lever, encourages repeat business",
+    "Price — fourth lever, affects revenue per unit",
+    "Qualification — not every customer is worth pursuing"
+  ]
+}

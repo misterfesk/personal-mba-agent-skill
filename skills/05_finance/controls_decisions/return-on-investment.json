@@ -1,0 +1,21 @@
+{
+  "concept_title": "Return on Investment (ROI)",
+  "core_definition": "Return on Investment (ROI) is the value created from an investment of time or resources. ROI can help you make decisions between competing alternatives. Every future ROI calculation is a semi-educated guess. Nothing is a sure bet.",
+  "underlying_mechanism": "ROI is the value created from an investment of time or resources. You invest $1,000 and earn $100, that's a 10% return: ($1,000 + $100) / $1,000 = 1.10, or 10%. ROI extends beyond money — you can use it for other Universal Currencies. 'Return on Invested Time' is useful: if you were forced to work 24 hours a day for a year in exchange for $1 million, would you do it? The more you spend (money and time), the lower your return. Every ROI estimate is speculative — you can only know your ROI for certain after the investment is made.",
+  "concrete_examples": [
+    "You invest $1,000 and earn $100, that's a 10% return: ($1,000 + $100) / $1,000 = 1.10, or 10%.",
+    "'Return on Invested Time' is useful: if you were forced to work 24 hours a day for a year in exchange for $1 million, would you do it?"
+  ],
+  "diagnostic_questions": [
+    "What is the expected return on this investment of time or money relative to the alternatives?",
+    "Are you accounting for all costs (including time) when calculating your expected return?",
+    "Is this ROI estimate realistic, or are you overconfident in a speculative future projection?"
+  ],
+  "system_dependencies": [
+    "Opportunity Cost — what you give up by choosing one investment over another",
+    "Universal Currencies — time, energy, attention, and other non-monetary resources",
+    "Investment — the commitment of resources for future gain",
+    "Compounding — the accumulation of returns over time",
+    "Risk — the uncertainty of future returns"
+  ]
+}

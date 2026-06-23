@@ -1,0 +1,23 @@
+{
+  "concept_title": "Purchasing Power",
+  "core_definition": "Purchasing Power is the sum total of all liquid assets a business has at its disposal. The more the better, as long as you use that power wisely.",
+  "underlying_mechanism": "You can have millions of dollars in orders on the books, but without cash in the bank, it doesn't matter. IOUs don't pay the bills. Purchasing Power is the sum total of all liquid assets a business has at its disposal, including cash, credit, and any outside financing available. More purchasing power is always better, provided you use that power wisely. Purchasing Power is what you use to pay your Overhead and suppliers. As soon as you run out, you're finished. Keeping track of available Purchasing Power makes it easier to run a business — it gives you room to breathe and frees up mental/emotional energy for improving the business.",
+  "concrete_examples": [
+    "Cash is king — you can have millions in orders but without cash in the bank, it doesn't matter.",
+    "A business with ample purchasing power can handle unexpected expenses without stress.",
+    "When you run out of purchasing power, you can't pay employees or keep the lights on — game over."
+  ],
+  "diagnostic_questions": [
+    "How much purchasing power do you have at your disposal?",
+    "Have you utilized it all, or do you have reserves to draw upon if needed?",
+    "How could you increase your total available purchasing power?"
+  ],
+  "system_dependencies": [
+    "Cash — the most liquid asset",
+    "Credit — available borrowing capacity",
+    "Financing — outside capital sources",
+    "Overhead — what purchasing power is used to pay",
+    "Suppliers — who must be paid to stay in business",
+    "Resilience — more purchasing power means more resilience"
+  ]
+}

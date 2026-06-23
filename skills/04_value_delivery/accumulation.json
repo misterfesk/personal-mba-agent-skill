@@ -1,0 +1,24 @@
+{
+  "concept_title": "Accumulation",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/accumulation/",
+  "core_definition": "Accumulation is about small helpful or harmful inputs and behaviors that produce huge results over time. Accumulation isn't always positive.",
+  "underlying_mechanism": "Many small improvements (or degradations), consistently applied over time, inevitably produce large results. This is the principle behind Kaizen (continuous improvement) — eliminating waste through many small changes. Small changes to the Value-Delivery process compound into significant time and effort savings in the long run.",
+  "concrete_examples": [
+    "Toyota Production System: Toyota engineers implement over 1 million small improvements to the TPS every year, making Toyota the world's largest and most valuable automotive manufacturer.",
+    "Health analogy: Eating one candy bar is harmless; eating hundreds over a decade is harmful. Conversely, small diet/exercise/sleep improvements compound into major health benefits.",
+    "Incremental Augmentation + Iteration Cycle: An offer that improves slightly with every iteration quickly becomes many times more valuable."
+  ],
+  "diagnostic_questions": [
+    "What small improvements can you make to your offer or business system right now?",
+    "What would happen if you made a few small improvements every single day?"
+  ],
+  "system_dependencies": [
+    "Scale",
+    "Amplification",
+    "Value Stream",
+    "Incremental Augmentation",
+    "Iteration Cycle",
+    "Feedback Loop"
+  ]
+}

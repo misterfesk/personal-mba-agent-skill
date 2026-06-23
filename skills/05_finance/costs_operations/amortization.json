@@ -1,0 +1,22 @@
+{
+  "concept_title": "Amortization",
+  "core_definition": "Amortization is the process of spreading the cost of a resource investment over its estimated useful life. Amortization can help you determine if a potential investment is worth it.",
+  "underlying_mechanism": "Amortization is the process of spreading the cost of a resource investment over the estimated useful life of that investment. It helps determine whether or not a big expense is a good idea by converting large upfront costs into per-unit costs. Amortization depends on an accurate assessment of useful life, which is a prediction. If you're wrong in your estimate (equipment wears out more quickly than expected, or sales don't materialize), your per-unit cost may be much higher than originally assumed.",
+  "concrete_examples": [
+    "Faux dog factory: $100 million factory capable of producing 10 million units. Per-unit cost = $10. Selling each unit for $100 yields a very healthy Profit Margin.",
+    "Book designer buys Adobe InDesign for $700. Used for 10 books at $1,000 each = $10,000 revenue. Amortized cost = $70 per project (less than 1% of revenue).",
+    "Crocs: After becoming an unexpected hit, they opened a factory in China producing millions of shoes. Sales plummeted (Crocs were a fad), and the company was stuck with expensive manufacturing capacity and huge inventory it couldn't sell."
+  ],
+  "diagnostic_questions": [
+    "Does your business require expensive investments?",
+    "By making this investment, can you do things you otherwise couldn't?",
+    "Assuming your estimates are accurate, what's the per-unit amortized cost of the investment?"
+  ],
+  "system_dependencies": [
+    "Useful Life — the estimated period over which the investment provides value",
+    "Unit Volume — the number of units produced or projects completed",
+    "Capital — the upfront investment cost",
+    "Profit Margin — calculated after amortizing the investment cost",
+    "Prediction — amortization is only as good as the accuracy of the estimates"
+  ]
+}

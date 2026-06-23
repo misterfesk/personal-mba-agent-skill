@@ -1,0 +1,19 @@
+{
+  "concept_title": "The Mercenary Rule",
+  "core_definition": "Don't start a business for the money alone \u2014 it always takes more effort than you first expect. Find a market that interests you enough to work on it every day. Don't ignore 'boring' businesses; if you can find something that interests you, those markets can be very attractive.",
+  "underlying_mechanism": "Starting and running a business always takes more effort than initially expected. Even businesses that will largely run themselves require persistence and dedication to set up the necessary systems. If only money interests you about an opportunity, you'll probably quit before finding the pot of gold. Pay close attention to what you find yourself returning to repeatedly \u2014 building anything is mostly a matter of starting over and over again. The trick: find an attractive market that interests you enough to keep improving your offering every single day. 'Boring' or 'dirty' businesses (plumbing, garbage collection) can be lucrative \u2014 significant ongoing need + relatively few people willing to meet the demand.",
+  "concrete_examples": [
+    "'Dirty' businesses like plumbing and garbage collection: not sexy, but lucrative because of significant ongoing need and few willing competitors",
+    "Finding a necessary but dull market that interests you: discovering a hidden vein of gold"
+  ],
+  "diagnostic_questions": [
+    "How interested are you in the market you're evaluating?",
+    "Does your mind return to the market of its own accord, or do you have to push yourself to work on it?",
+    "How can you make the market more interesting?"
+  ],
+  "system_dependencies": [
+    "The Hidden Benefit of Competition",
+    "The Crusader Rule",
+    "Option"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "concept_title": "Value Stream",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/value-stream/",
+  "core_definition": "A Value Stream is the set of all steps from the start of your value creation until the delivery of the end result to your customer. It is the combination of your Value Creation and Value Delivery processes.",
+  "underlying_mechanism": "By diagramming and analyzing the entire end-to-end process, you can identify unnecessary steps, awkward transitions, and inefficiencies. Making the Value Stream as small and efficient as possible reduces risk, improves manageability, and enhances the ability to deliver value quickly, reliably, and consistently.",
+  "concrete_examples": [
+    "Procter & Gamble's Dawn dishwashing detergent: Raw materials delivered → combined into liquid stored in vats → plastic bottles blown, filled, capped → labels applied → inspected, boxed, palleted → pallets wrapped, stored in warehouse → trucked to distribution center → delivered to store → transferred to shelf → purchased by consumer.",
+    "Toyota Production System (TPS): First large-scale manufacturing system to regularly examine its entire value stream, with Toyota engineers making over 1 million improvements each year, resulting in huge gains in speed, consistency, and reliability."
+  ],
+  "diagnostic_questions": [
+    "What does the process you use to create and deliver value to real paying customers look like? Can you diagram it?",
+    "Do the value-creation and value-delivery processes fit together seamlessly?"
+  ],
+  "system_dependencies": [
+    "Systemization",
+    "Distribution Channel",
+    "Predictability",
+    "Throughput",
+    "Value Creation",
+    "Value Delivery"
+  ]
+}

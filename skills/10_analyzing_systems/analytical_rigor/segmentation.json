@@ -1,0 +1,21 @@
+{
+  "concept_title": "Segmentation",
+  "core_definition": "Segmentation means splitting data into well-defined subgroups to add additional Context and find unknown relationships.",
+  "underlying_mechanism": "Aggregate data sets contain hidden connections that segmentation can reveal. Splitting data into pre-defined groups (by past performance, demographics, or psychographics) uncovers patterns that are invisible at the aggregate level. This allows targeted action on specific subgroups.",
+  "concrete_examples": [
+    "Knowing orders increased 87% is good\u2014knowing 90% of those orders came from women in Seattle is much more actionable.",
+    "Demographics: segmenting customers by age, gender, income, nationality, and location to identify probable purchasers.",
+    "Psychographics: segmenting by attitudes and worldviews\u2014selling home security to people who believe the world is dangerous."
+  ],
+  "diagnostic_questions": [
+    "What segmentation strategy makes the most sense for your measurements, given what you're trying to achieve?",
+    "How can you use segmentation to understand what different groups or people or processes are doing?"
+  ],
+  "system_dependencies": [
+    "Proxy",
+    "Humanization",
+    "Correlation and Causation",
+    "Context",
+    "Lifetime Value"
+  ]
+}

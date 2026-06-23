@@ -1,0 +1,20 @@
+{
+  "concept_title": "Context",
+  "core_definition": "Context is the use of related measurements to provide additional useful information about the data you're examining. Aggregate measures are worthless by themselves\u2014they lack Context.",
+  "underlying_mechanism": "A single number in isolation tells you nothing useful. Knowing a metric without context\u2014previous values, related metrics, external factors\u2014blinds you from noticing important changes in the data. No measures should be examined in isolation; always look at them in context with other measurements.",
+  "concrete_examples": [
+    "$200,000 in revenue this month: good if you brought in $100,000 last month, bad if expenses are $400,000 this month.",
+    "Knowing 2 million people visited your website this month tells you nothing useful without context of previous months or conversion rates."
+  ],
+  "diagnostic_questions": [
+    "How often do you rely on a single measurement to tell the whole story?",
+    "Does that single measure relate all appropriate context?",
+    "If not, which measures would help make your understanding more comprehensive and accurate?"
+  ],
+  "system_dependencies": [
+    "Analytical Honesty",
+    "Sampling",
+    "Ratio",
+    "Norms"
+  ]
+}

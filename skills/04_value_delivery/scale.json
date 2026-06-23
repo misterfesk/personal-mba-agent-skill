@@ -1,0 +1,25 @@
+{
+  "concept_title": "Scale",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/scale/",
+  "core_definition": "Scale is the ability to reliably duplicate or multiply a process as volume increases. Scalability determines your maximum potential volume and is limited by the amount of human involvement required in the process.",
+  "underlying_mechanism": "The smaller the level of required human attention in a process, the more scalable the business. Humans don't scale — individual capacity is fixed and effectiveness decreases as demands increase (Performance Load). Products are easiest to Duplicate; Shared Resources are easiest to Multiply. Services are hardest to scale due to heavy reliance on direct human involvement.",
+  "concrete_examples": [
+    "Handmade quilt business: One quilt per week maximum — a thousand orders would be impossible to fulfill.",
+    "Starbucks: Semi-automated drink production (machine makes espresso, pre-prepared ingredients) allows high throughput per store; building more stores across the street solves capacity issues.",
+    "Netbook vs. iPad: Apple skipped the commodity netbook market and created the iPad — an offer that redefined the category rather than competing on features."
+  ],
+  "diagnostic_questions": [
+    "Is your business system scalable?",
+    "What is the maximum volume your business system could currently deliver?",
+    "How would you go about expanding the business as volume increases?"
+  ],
+  "system_dependencies": [
+    "Multiplication",
+    "Accumulation",
+    "Throughput",
+    "Duplication",
+    "Automation",
+    "Performance Load"
+  ]
+}

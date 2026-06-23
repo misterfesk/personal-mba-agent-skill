@@ -1,0 +1,13 @@
+{
+  "concept_title": "Performance-Based Hiring",
+  "core_definition": "_Performance-Based Hiring_ is a method of ensuring the people you hire are fit for the job before you hire them. Mistakes in hiring are almost always expensive.",
+  "underlying_mechanism": "'Performance-Based Hiring'\n\nThe golden rule of hiring: the best predictor of future behavior is past performance. If you want to hire people who will perform well for you, look for people who have performed well in the past.\n\nStep 1: Publicize that you're looking for help. Describe what the applicant will actually do on a day to day basis.\nStep 2: Identify a basic \"acid test\" to screen applicants.\nStep 3: Ask promising candidates to show you examples of their best projects.\nStep 4: Check references. Ask: would they work with the candidate again? If they hesitate, it's a \"no.\"\nStep 5: Give promising candidates a short-turnaround project to see how they think, work, and communicate first-hand.",
+  "concrete_examples": [
+    "The golden rule of hiring: the best predictor of future behavior is past performance. If you want to hire people who will perform well for you, look for people who have performed well in the past."
+  ],
+  "diagnostic_questions": [
+    "*   What does your current hiring process look like?",
+    "*   Are you evaluating prospective hires based on past behavior and real work experience?"
+  ],
+  "system_dependencies": []
+}

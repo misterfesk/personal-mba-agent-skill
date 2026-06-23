@@ -1,0 +1,18 @@
+{
+  "concept_title": "Insurance",
+  "core_definition": "Insurance involves the transfer of risk from the purchaser to the seller. In exchange for a series of premium payments, the insurer takes on the risk of a specific bad event. If the bad thing happens, the insurer pays; if not, the insurer keeps the money. Works by spreading risk over a large number of individuals.",
+  "underlying_mechanism": "To provide value via Insurance: (1) Create a binding legal agreement that transfers the risk of a specific loss from the policy holder to you; (2) Estimate the risk of that bad thing actually happening using available data; (3) Collect agreed-upon premium payments over time; (4) Pay out legitimate claims. Works because it spreads risk over large numbers \u2014 if an insurer writes policies for thousands/millions of homes, it's highly unlikely every single one will burn to the ground at once. As long as premiums collected exceed claims paid, the insurer makes money. Insurers must be constantly vigilant to avoid fraudulent activity \u2014 both preventing fraudulent claims and not defrauding purchasers by collecting premiums without paying legitimate claims (which would land them in court).",
+  "concrete_examples": [
+    "Homeowners' insurance: a house can catch fire in many ways \u2014 most homeowners don't have enough cash to buy another if their home burns. Insurance transfers this risk. If the home is destroyed, the insurer compensates the homeowner. If not, the insurer keeps the premiums.",
+    "Car insurance, health insurance, warranty coverage for consumer goods \u2014 all work on the same risk-spreading principle"
+  ],
+  "diagnostic_questions": [
+    "Does delivering value via offering insurance make sense for your business idea?",
+    "If so, what do you need to plan for to make it successful?"
+  ],
+  "system_dependencies": [
+    "Option",
+    "Capital",
+    "12 Standard Forms of Value"
+  ]
+}

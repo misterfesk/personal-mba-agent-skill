@@ -1,0 +1,16 @@
+{
+  "concept_title": "Prototype",
+  "core_definition": "A Prototype is an early representation of what your offer will look like. For best results, create your prototype as similar as possible to the finished model — the more realistic your prototype is, the easier it'll be for people to understand it and give you valuable feedback.",
+  "underlying_mechanism": "The classic MBA product development model is shrouded in secrecy and mystique: develop the offering in private, raise millions, spend years perfecting it, then unveil it. This mentality ruins careers and empties bank accounts. On their own, ideas are largely worthless — discovering whether or not you can actually make them work in reality is the most important job of any entrepreneur. 'Stealth mode' diminishes early learning opportunities, putting you at a huge early disadvantage. A Prototype is an early representation of what your offering will look like — a physical model, a computer rendering, a diagram, a flowchart, or a one-page paper. It doesn't have to be fancy; it just has to represent what you're offering in a tangible way so potential customers can understand it well enough to give good feedback. For best results, create your prototype in the same form as the finished product. The prototype is your first attempt at creating something useful, but it won't be your last. Your first will be embarrassingly poor and incomplete, and that's okay. Prototypes are valuable because they allow you to get good feedback from real people before you invest a huge amount of time, money, and effort into the project. The purpose is not to make it perfect: it's to quickly create a tangible focus for your efforts — something you and other people can see, evaluate, and improve.",
+  "concrete_examples": [],
+  "diagnostic_questions": [
+    "How quickly can you create a prototype to show your potential customers?",
+    "How tangible and realistic can you make it?",
+    "Who can you ask for feedback?"
+  ],
+  "system_dependencies": [
+    "Bundling & Unbundling",
+    "The Iteration Cycle",
+    "Economically Valuable Skills"
+  ]
+}

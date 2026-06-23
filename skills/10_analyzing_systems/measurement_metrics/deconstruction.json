@@ -1,0 +1,22 @@
+{
+  "concept_title": "Deconstruction",
+  "core_definition": "Deconstruction is the process of separating complex systems into the smallest subsystems possible to help understand it.",
+  "underlying_mechanism": "Instead of trying to understand the system all at once, you break the system up into parts, then work on understanding the sub-systems and how they interact with each other. Deconstruction is the reverse engineering aspect of Gall's Law. Identifying triggers and endpoints\u2014the parts of the system that interact with other sub-systems\u2014is just as important as understanding the sub-systems themselves.",
+  "concrete_examples": [
+    "Popping the hood of a car and identifying important sub-systems like the engine, transmission, and radiator to understand how the entire vehicle functions.",
+    "An engine requires an inflow of gasoline vapor to operate; a spark from the spark plug ignites it, providing energy that pushes a piston\u2014if either inflow is absent, the system stops."
+  ],
+  "diagnostic_questions": [
+    "Can you break down the system you're analyzing into smaller sub-systems, then isolate them to understand how they work?",
+    "Can you diagram the inflows, processes, and outflows?",
+    "Where does one sub-system begin, and where does it end? How do the sub-systems fit together?"
+  ],
+  "system_dependencies": [
+    "Interdependence",
+    "Flow",
+    "Stock",
+    "Cognitive Scope Limitation",
+    "Gall's Law",
+    "Feedback Loop"
+  ]
+}

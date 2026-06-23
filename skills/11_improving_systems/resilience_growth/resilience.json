@@ -1,0 +1,24 @@
+{
+  "concept_title": "Resilience",
+  "core_definition": "Resilience is having the toughness and flexibility to handle whatever is thrown at you. Resilience is a massively under-rated quality in business. Planning for both Resilience and performance is the mark of good management.",
+  "underlying_mechanism": "Resilience is never 'optimal' if you evaluate a system solely on Throughput\u2014flexibility always comes at a price. A turtle's shell is heavy but saves its life. Businesses that trade resilience for short-term returns (high leverage, no cash reserves) are explosively vulnerable. Preparing for the unexpected makes you more Resilient.",
+  "concrete_examples": [
+    "Turtles vs. tigers: turtles have multiple protective strategies (swim away, camouflage, snap, retract into shell, hibernate) and can survive. Tigers rely on strength and speed\u2014if prey becomes scarce, death comes quickly.",
+    "Investment banks with high leverage and no cash reserves: explosive vulnerability to small revenue declines.",
+    "What makes a business resilient: low debt, low overhead, substantial cash reserve, multiple product lines, flexible workers, no single points of failure, fail-safes."
+  ],
+  "diagnostic_questions": [
+    "How resilient is your business? Your personal life?",
+    "What could you do to increase your flexibility and toughness in the face of the unexpected?"
+  ],
+  "system_dependencies": [
+    "Cessation",
+    "Fail-safe",
+    "Paradox of Automation",
+    "Leverage",
+    "Uncertainty",
+    "Throughput",
+    "Insurance",
+    "Absence Blindness"
+  ]
+}

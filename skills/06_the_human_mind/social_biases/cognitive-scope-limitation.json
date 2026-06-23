@@ -1,0 +1,17 @@
+{
+  "concept_title": "Cognitive Scope Limitation",
+  "core_definition": "_Cognitive Scope Limitation_ is the way the human mind tends to simplify reality when it becomes too overwhelming. It's not possible to expand the scope of information our minds can handle. Personalizing an issue is the best way to overcome this limitation.",
+  "underlying_mechanism": "Walk through Times Square - to most people, you're an obstacle, not a person. There's an upper bound on information a single mind can process. Dunbar's Number (~150) is a theoretical limit on stable social relationships.",
+  "concrete_examples": [
+    "Walk through Times Square - to most people, you're an obstacle, not a person. There's an upper bound on information a single mind can process. Dunbar's Number (~150) is a theoretical limit on stable social relationships."
+  ],
+  "diagnostic_questions": [
+    "How can you personalize the results of actions or decisions that affect people outside your circle?",
+    "How can you remember to use the 'newspaper rule' and 'grandchild rule' before major decisions?"
+  ],
+  "system_dependencies": [
+    "threat-lockdown",
+    "association",
+    "loss-aversion"
+  ]
+}

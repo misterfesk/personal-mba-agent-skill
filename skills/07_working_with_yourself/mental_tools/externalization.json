@@ -1,0 +1,18 @@
+{
+  "concept_title": "Externalization",
+  "core_definition": "Externalization is the process of transforming our thoughts into some sort of external form, typically by writing or speaking. We respond better to stimuli in our Environment than our own internal thoughts. We can improve our productivity by converting our internal thoughts into an external form.",
+  "underlying_mechanism": "'Externalization'\n\nOne of the quirks about how your mind works is that it handles information from outside of your head better than the thoughts that are rattling around inside of your head.\n\nIf you've ever worked with a personal trainer or coach, you know what I mean. When exercising by yourself, it's very easy to listen to the little voice inside your head that says, \"this really hurts — you should stop\" — even if you'll get better results by continuing.",
+  "concrete_examples": [
+    "One of the quirks about how your mind works is that it handles information from outside of your head better than the thoughts that are rattling around inside of your head.",
+    "If you've ever worked with a personal trainer or coach, you know what I mean. When exercising by yourself, it's very easy to listen to the little voice inside your head that says, \"this really hurts — you should stop\" — even if you'll get better resu"
+  ],
+  "diagnostic_questions": [
+    "How often do you externalize your thoughts, either by writing, drawing, or discussing them with others?",
+    "What could you do make externalization a regular practice?"
+  ],
+  "system_dependencies": [
+    "Next Action",
+    "Self-Elicitation",
+    "Limiting Belief"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "concept_title": "Uncertainty",
+  "core_definition": "The difference between _Uncertainty_ and Risk is that Risks are known unknowns: you know what might happen. Uncertainties are unknown unknowns, there's no way to expect that could happen. You can't know if something unexpected will occur, all you can do is remain flexible, prepared and Resilient to react properly.",
+  "underlying_mechanism": "There's an enormous difference between risk and _Uncertainty_.",
+  "concrete_examples": [
+    "There's an enormous difference between risk and _Uncertainty_.",
+    "_Risks_ are known unknowns. If you're picking up a friend from the airport, the probability that the flight will arrive late is a risk."
+  ],
+  "diagnostic_questions": [
+    "How much does your plan rely on accurately predicting or forecasting the future?",
+    "Can you prepare for several different scenarios instead of relying on making an accurate prediction?"
+  ],
+  "system_dependencies": []
+}

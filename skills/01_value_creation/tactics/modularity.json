@@ -1,0 +1,20 @@
+{
+  "concept_title": "Modularity",
+  "core_definition": "Most successful businesses combine multiple Forms of Value to offer value in multiple ways. By making offers Modular, the business can create and improve offers in isolation, and later mix them as necessary. Usually these offers are handled separately and the customer can choose which ones to purchase, dramatically increasing the number of offers the business can create.",
+  "underlying_mechanism": "The 12 Standard Forms of Value aren't mutually exclusive: you can offer any number or combination of these forms as options to your potential customers to see which ones they like best. Most successful businesses offer value in multiple separate forms. In most companies, each of these offers is handled separately, and the customer can pick and choose which offers they want to take advantage of. By making offers modular, the business can create and improve each offer in isolation, then mix-and-match offers as necessary to better serve their customers. It's like playing with Legos: once you have a set of pieces to work with, you can put them together in all sorts of interesting ways.",
+  "concrete_examples": [
+    "Magazines charge a monthly or annual subscription fee in exchange for a printed magazine delivered by mail on a periodic basis. Simultaneously, they use audience aggregation to sell access to their subscribers via advertising, which is included in the magazine alongside the content.",
+    "Travel Web sites like Orbitz.com sell Products (airplane tickets) alongside trip-cancellation Insurance, and display advertising (Audience Aggregation) to website visitors.",
+    "Movie theaters combine movie showings (a Shared Resource) with tickets (an Option) and concession sales (Products)."
+  ],
+  "diagnostic_questions": [
+    "Could you offer value in multiple forms?",
+    "What is the smallest unit of value you can create in each form?",
+    "How could those forms be combined?"
+  ],
+  "system_dependencies": [
+    "Perceived Value",
+    "Bundling & Unbundling",
+    "Agency"
+  ]
+}

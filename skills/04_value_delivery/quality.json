@@ -1,0 +1,24 @@
+{
+  "concept_title": "Quality",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/quality/",
+  "core_definition": "Quality is 'fitness for purpose' — whether the offer delivers the intended benefits and is suitable for use in the intended Environment.",
+  "underlying_mechanism": "David A. Garvin's eight dimensions of Quality provide a framework to define, measure, and improve quality: Performance, Features, Reliability, Conformance, Durability, Serviceability, Aesthetics, and Perception. These dimensions serve as a Checklist for continuous improvement — nothing is ever perfect, so there is always something to improve.",
+  "concrete_examples": [
+    "Garvin's 8 dimensions applied to any product: Performance (how well it serves purpose), Features (useful benefits), Reliability (probability of failure), Conformance (meeting standards, defect rate), Durability (lifespan), Serviceability (ease of repair), Aesthetics (subjective experience), Perception (reputation and exceeding expectations).",
+    "Rolls-Royce: Henry Royce's philosophy of 'Strive for perfection in everything... Accept nothing nearly right or good enough.'"
+  ],
+  "diagnostic_questions": [
+    "How well does your offer serve its intended purpose?",
+    "Which of Garvin's eight dimensions is your weakest area?",
+    "What is one thing you can do today to improve the quality of your offer?"
+  ],
+  "system_dependencies": [
+    "Expectation Effect",
+    "Predictability",
+    "Quality Signals",
+    "Deconstruction",
+    "Checklist",
+    "Tolerance"
+  ]
+}

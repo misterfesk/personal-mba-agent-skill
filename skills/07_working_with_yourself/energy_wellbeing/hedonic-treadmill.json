@@ -1,0 +1,17 @@
+{
+  "concept_title": "Hedonic Treadmill",
+  "core_definition": "The 'Hedonic Treadmill'?",
+  "underlying_mechanism": "The 'Hedonic Treadmill'\n\nLet's assume that you believe buying a fancy new car will make you happy. In the short term, it might: for the first week or so, you'll probably experience great pleasure when you drive. Over time, however, your joy will fade, a phenomenon psychologists call hedonic adaptation. Before long, your new car will blend into your surroundings, and your mind will fixate on something else to pursue in the quest for happiness.\n\nThis cycle is called the Hedonic Treadmill: we pursue pleasurable things because we think they'll make us happy. When we finally achieve or acquire what we're seeking, we adapt to our success in a very short period of time, and our success no longer gives us pleasure.",
+  "concrete_examples": [
+    "This cycle is called the Hedonic Treadmill: we pursue pleasurable things because we think they'll make us happy. When we finally achieve or acquire what we're seeking, we adapt to our success in a very short period of time, and our success no longer "
+  ],
+  "diagnostic_questions": [
+    "Are you pursuing pleasure beyond the point of Diminishing Returns?",
+    "What can you do to move off of the Hedonic Treadmill?"
+  ],
+  "system_dependencies": [
+    "Mystique",
+    "Comparison Fallacy",
+    "Five-Fold How"
+  ]
+}

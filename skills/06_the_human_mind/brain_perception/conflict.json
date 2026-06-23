@@ -1,0 +1,18 @@
+{
+  "concept_title": "Conflict",
+  "core_definition": "_Conflict_ occurs when two control systems try to change the same perception. This is what happens in procrastination: one system wants to rest, and one wants to work. Conflicts can only be solved by changing Reference Levels.",
+  "underlying_mechanism": "Procrastination: everyone does it. Part of us wants to work, and part wants to not work. Conflicts occur when two control systems try to change the same perception. When procrastinating, one subsystem controls \"getting things done\" while another controls \"getting enough rest.\" The situation is like a heater and air conditioner fighting.",
+  "concrete_examples": [
+    "Conflicts happen between people too - like two children fighting over the same toy. Conflicts can only be resolved by changing Reference Levels."
+  ],
+  "diagnostic_questions": [
+    "Where are conflicts occurring?",
+    "What control systems are involved, and what are their current reference levels?",
+    "How can you change the situation to change those reference levels?"
+  ],
+  "system_dependencies": [
+    "reorganization",
+    "pattern-matching",
+    "performance-requirements"
+  ]
+}

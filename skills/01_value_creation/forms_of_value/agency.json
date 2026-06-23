@@ -1,0 +1,18 @@
+{
+  "concept_title": "Agency",
+  "core_definition": "Agency involves marketing and selling an asset you don't own. By establishing a new relationship between a source and a buyer, you earn a commission. Sellers benefit from sales that might not otherwise happen; buyers benefit from finding assets the agent filters for them.",
+  "underlying_mechanism": "To provide value via Agency: (1) Find a seller who has a valuable asset; (2) Establish contact and trust with potential buyers of that asset; (3) Negotiate until agreement is reached on terms of sale; (4) Collect the agreed-upon fee or commission from the seller. Key: ensure the fee/commission is high enough to make the effort worth it. Since most agency relationships depend on closing a sale, spend time on activities that will result in a completed transaction and ensure the commission compensates for the time and effort.",
+  "concrete_examples": [
+    "Literary agents: authors may have a book idea but no publishing connections. The agent's preexisting industry connections make landing a publishing contract far more likely. The agent gets a percentage of advance and royalties.",
+    "Residential real estate buyer's agent: working with an experienced agent who knows the area makes purchasing a home in a new town much easier. Agent filters for good deals and steers away from bad ones."
+  ],
+  "diagnostic_questions": [
+    "Does delivering value via acting as an agent or affiliate make sense for your business idea?",
+    "If so, what do you need to plan for to make it successful?"
+  ],
+  "system_dependencies": [
+    "Audience Aggregation",
+    "Loan",
+    "12 Standard Forms of Value"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "concept_title": "Contrast",
+  "core_definition": "Humans are wired to notice _Contrast_, not to compare what we perceive with things that aren't there (the root of Absence Blindness). Contrast is often used to influence buying decisions. In business, it's often used as pricing camouflage.",
+  "underlying_mechanism": "Walk into a department store to buy a suit. You'll notice abnormally expensive options. Compared to a $3,000 suit, a $400 suit sounds reasonable - even if it's $200 elsewhere. After buying the suit, $100 shoes, $80 belt, $60 shirts seem inexpensive by contrast.",
+  "concrete_examples": [
+    "Our perceptions are influenced by surrounding environment. Everything we notice and decide is based on environmental information. Camouflage works by reducing contrast. Framing controls perception of Contrast."
+  ],
+  "diagnostic_questions": [
+    "What are your prospects currently contrasting your offer against?",
+    "Can you offer an alternate contrast that frames your offer more attractively?"
+  ],
+  "system_dependencies": [
+    "absence-blindness",
+    "scarcity",
+    "guiding-structure"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "concept_title": "Guiding Structure",
+  "core_definition": "_Guiding Structure_ means the structure of your Environment is the largest determinant of your behavior. If you want to successfully change a behavior, change the structure that influences or supports the behavior first, and the behavior will follow.",
+  "underlying_mechanism": "For three years, I experimented with a vegan diet. Instead of relying on willpower, we changed the structure of our environment. We threw out food we didn't want and replaced it with healthier options. We changed where we shopped. As a result, we didn't have to use much willpower.",
+  "concrete_examples": [
+    "Guiding Structure means the structure of your Environment is the largest determinant of your behavior. Change the structure that influences the behavior, and the behavior will change. The FAA's \"Sterile Cockpit Rule\" is a great example - below 10,000 feet, only flight-related discussion is permitted."
+  ],
+  "diagnostic_questions": [
+    "How is your current environment affecting your behavior?",
+    "How can you change the structure of your environment to make it easier to get things done?"
+  ],
+  "system_dependencies": [
+    "conservation-of-energy",
+    "reorganization",
+    "the-onion-brain"
+  ]
+}

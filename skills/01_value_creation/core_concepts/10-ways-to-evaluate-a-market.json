@@ -1,0 +1,27 @@
+{
+  "concept_title": "10 Ways to Evaluate a Market",
+  "core_definition": "A checklist for identifying the overall attractiveness of a new market across 10 factors: urgency, market size, pricing potential, cost of customer acquisition, cost of value delivery, uniqueness of offer, speed to market, up-front investment, up-sell potential, and evergreen potential. Rate each 0-10; below 50 = move on, above 75 = full speed ahead.",
+  "underlying_mechanism": "Rate each factor 0-10 (conservative when in doubt): (1) Urgency \u2014 how badly do people want/need this right now? (2) Market Size \u2014 how many people actively purchase things like this? (3) Pricing Potential \u2014 highest average price a purchaser would pay? (4) Cost of Customer Acquisition \u2014 how easy/costly to acquire a new customer? (5) Cost of Value-Delivery \u2014 cost to create and deliver the value? (6) Uniqueness of Offer \u2014 how unique vs. competitors, and how easy to copy? (7) Speed to Market \u2014 how quickly can you create something to sell? (8) Up-Front Investment \u2014 how much before you're ready to sell? (9) Up-Sell Potential \u2014 are there related secondary offers? (10) Evergreen Potential \u2014 how much ongoing work to continue selling? Scoring: \u226450 = move on; 50-75 = potential but won't be a home run without huge investment; \u226575 = very promising.",
+  "concrete_examples": [
+    "Urgency: renting old movie (low) vs. opening night of new film (high)",
+    "Market Size: underwater basket weaving courses (tiny) vs. cancer cures (massive)",
+    "Pricing Potential: lollipops ($0.05) vs. aircraft carriers (billions)",
+    "Cost of Customer Acquisition: interstate highway restaurant (low) vs. government contractors spending millions",
+    "Cost of Value-Delivery: delivering files via internet (nearly free) vs. inventing product + building factory (millions)",
+    "Uniqueness: hair salons (many) vs. private space travel (very few)",
+    "Speed to Market: mowing a neighbor's lawn (minutes) vs. opening a bank (years)",
+    "Up-Front Investment: housekeeping (inexpensive cleaning products) vs. gold mining (millions for land and equipment)",
+    "Up-Sell Potential: razors \u2192 shaving cream + extra blades (high) vs. Frisbee \u2192 no follow-on purchase (low)",
+    "Evergreen Potential: business consulting (ongoing work) vs. book (produce once, sell repeatedly)"
+  ],
+  "diagnostic_questions": [
+    "How attractive is the market for your idea?",
+    "Are there other markets that may be more promising?",
+    "Can you alter the idea to appeal to a more attractive market?"
+  ],
+  "system_dependencies": [
+    "Status Seeking",
+    "The Hidden Benefit of Competition",
+    "Iteration Velocity"
+  ]
+}

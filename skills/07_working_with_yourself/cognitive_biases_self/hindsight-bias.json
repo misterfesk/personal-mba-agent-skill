@@ -1,0 +1,19 @@
+{
+  "concept_title": "Hindsight Bias",
+  "core_definition": "Hindsight Bias is the tendency to kick yourself for things \"you should have known.\"",
+  "underlying_mechanism": "'Hindsight Bias'\n\nHow do you feel when you realize that you've made a mistake? Hindsight Bias is the natural tendency to kick yourself for things you \"should have known.\"\n\nIf you lose your job, you \"should have known it was coming.\" If the price of a particular stock you own drops 80% overnight, you \"should have sold it.\" If you launch a product and no one buys it, you \"should have known it wouldn't work.\"",
+  "concrete_examples": [
+    "How do you feel when you realize that you've made a mistake? Hindsight Bias is the natural tendency to kick yourself for things you \"should have known.\"",
+    "If you lose your job, you \"should have known it was coming.\" If the price of a particular stock you own drops 80% overnight, you \"should have sold it.\" If you launch a product and no one buys it, you \"should have known it wouldn't work.\""
+  ],
+  "diagnostic_questions": [
+    "Do you still feel bad about something that happened in the past?",
+    "How does your understanding of sunk cost and hindsight bias change the way you think about that situation?",
+    "Is there anything that you can to improve the situation instead of continuing to feel bad?"
+  ],
+  "system_dependencies": [
+    "Confirmation Bias",
+    "Performance Load",
+    "Next Action"
+  ]
+}

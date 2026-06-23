@@ -1,0 +1,21 @@
+{
+  "concept_title": "Automation",
+  "core_definition": "Automation refers to a system or process that can operate without human intervention. Automation is best for repetitive, well-defined tasks. The less human intervention, the more efficient the Automation.",
+  "underlying_mechanism": "Remove enough Friction and people may not need to be involved at all. Automation minimizes the amount of human involvement necessary to complete a task. It is the best way to Scale via Duplication and Multiplication.",
+  "concrete_examples": [
+    "Factory production lines, utility networks, and computer programs use automation to minimize human involvement.",
+    "Putting a recommended book list on a website\u2014delivered to hundreds of thousands automatically without any effort per request."
+  ],
+  "diagnostic_questions": [
+    "Could the process or system you're improving potentially be automated?",
+    "How could you remove human effort or intervention from the process?"
+  ],
+  "system_dependencies": [
+    "Friction",
+    "Paradox of Automation",
+    "Scenario Planning",
+    "Scale",
+    "Duplication",
+    "Multiplication"
+  ]
+}

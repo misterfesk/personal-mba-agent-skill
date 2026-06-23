@@ -1,0 +1,14 @@
+{
+  "concept_title": "Attribution Error",
+  "core_definition": "_Attribution Error_ means that when others screw up, we blame it on them, but when we screw up, we blame the situation and circumstances. When something isn't working, find out more about the situation before blaming the person.",
+  "underlying_mechanism": "'Attribution Error'\n\nLet's assume you hire a contractor to build a house, and give him a clear deadline for completion. The deadline comes and goes, and the project isn't done. Three months go by before the house is complete.\n\nUnless you're feeling particularly charitable, you're likely to think the contractor is unprofessional, lazy, or inexperienced. You tell all of your friends who are interested in building a house not to hire that contractor.",
+  "concrete_examples": [
+    "Let's assume you hire a contractor to build a house, and give him a clear deadline for completion. The deadline comes and goes, and the project isn't done. Three months go by before the house is complete.",
+    "Unless you're feeling particularly charitable, you're likely to think the contractor is unprofessional, lazy, or inexperienced. You tell all of your friends who are interested in building a house not to hire that contractor."
+  ],
+  "diagnostic_questions": [
+    "*   Do you usually attribute a person's behavior to character or circumstance?",
+    "*   How could you make it easy to remind yourself about the possibility of attribution error?"
+  ],
+  "system_dependencies": []
+}

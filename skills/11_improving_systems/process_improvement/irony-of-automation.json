@@ -1,0 +1,23 @@
+{
+  "concept_title": "Irony of Automation",
+  "core_definition": "The Irony of Automation is that the more reliable the system, the less human operators have to do, so the less Attention they pay to the system while it's operating. Reliable systems tend to make it hard for operators to notice when something's wrong.",
+  "underlying_mechanism": "Humans get bored extremely quickly if things stay the same. Reliable systems dull the operator's senses, making it harder to notice when things go wrong\u2014the moment when attention is most needed. Left long enough, small errors become the 'new normal.' The best approach is rigorous, ongoing Testing to keep operators engaged.",
+  "concrete_examples": [
+    "The Mackworth Clock vigilance studies from WWII: operators' attention drops rapidly when nothing changes.",
+    "Toyota's billion-dollar recall resulted from small errors becoming the 'new normal' in a highly reliable system.",
+    "Pilots on long-haul flights with reliable autopilot systems may miss subtle instrument changes."
+  ],
+  "diagnostic_questions": [
+    "How can you keep the operators of your automated system engaged enough to notice when things go wrong?",
+    "What means of testing do you have at your disposal to quickly identify errors in automation?"
+  ],
+  "system_dependencies": [
+    "Automation",
+    "Paradox of Automation",
+    "Standard Operating Procedure",
+    "Testing",
+    "Novelty",
+    "Normal Accidents",
+    "Attribution Error"
+  ]
+}

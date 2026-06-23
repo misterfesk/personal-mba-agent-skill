@@ -1,0 +1,20 @@
+{
+  "concept_title": "Measurement",
+  "core_definition": "Measurement is the process of collecting data as the system operates. Measurement also makes it possible to compare systems with one another.",
+  "underlying_mechanism": "By collecting information related to the core functions of the system, it's much easier to understand exactly how well the system itself is performing. Measurement helps us avoid Absence Blindness when analyzing a system. The first step to improving any system is collecting data\u2014'What gets measured gets managed.'",
+  "concrete_examples": [
+    "Measuring various characteristics of microprocessors (cycle time, power consumption, heat generation) to choose the best processor for a computer.",
+    "People with diabetes measure their blood glucose and insulin levels throughout the day to avoid dangerous conditions.",
+    "A business measures revenue and spending to know if changes actually improve the system."
+  ],
+  "diagnostic_questions": [
+    "What are the critical parts of the system you're analyzing?",
+    "What could you measure to determine how well the system is operating?"
+  ],
+  "system_dependencies": [
+    "Absence Blindness",
+    "Feedback Loop",
+    "Deconstruction",
+    "Key Performance Indicator"
+  ]
+}

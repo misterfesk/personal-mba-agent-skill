@@ -1,0 +1,21 @@
+{
+  "concept_title": "Cost-Benefit Analysis",
+  "core_definition": "Cost-Benefit Analysis is the process of examining potential changes to your business to see if the benefits outweigh the costs. When conducting a Cost-Benefit Analysis, it's important to include costs and benefits that aren't purely financial.",
+  "underlying_mechanism": "The purpose of financial analysis isn't to produce impressive-looking spreadsheets — it's to make better decisions. If the data you're examining doesn't lead to changes that improve your business, you're wasting your time. Instead of acting on a change the moment you think of it, you take a step back to evaluate the true cost of the action, and whether or not you believe it's the best thing you can do with your limited time, energy, and resources. Non-economic costs, like enjoyment, can play a large role in whether a project is worth pursuing.",
+  "concrete_examples": [
+    "Google's famous cafeteria benefits: free, high-quality food around the clock looks like a huge cost until you consider the benefit — encouraging employees to be at work as much as possible, offset by increases in productivity and team cohesion.",
+    "Upgrading a computer's hard disk to a solid state drive for a few hundred dollars, making applications launch instantly instead of requiring 5-10 second waits — small improvements Accumulate over time.",
+    "Removing chronic frustrations and small inefficiencies can be just as beneficial as adding new features."
+  ],
+  "diagnostic_questions": [
+    "Do you consistently do Cost-Benefit Analysis before making financial decisions?",
+    "Do you consider non-financial as well as financial costs and benefits?"
+  ],
+  "system_dependencies": [
+    "Financial Data — the data used to evaluate costs and benefits",
+    "Opportunity Cost — the value of alternatives foregone",
+    "Time — the period over which costs and benefits are evaluated",
+    "Resources — limited time, energy, and capital available",
+    "Accumulation — small improvements compound over time"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "concept_title": "Decision",
+  "core_definition": "A 'Decision'?",
+  "underlying_mechanism": "'Decisions'\n\nA Decision is the act of committing to a specific plan of action.\n\nThe word \"decide\" comes from the Latin decidere, which means \"to cut off.\" When you make a decision, you're cutting off the other possible avenues that you could explore, leaving only the path you're committing to.",
+  "concrete_examples": [
+    "A Decision is the act of committing to a specific plan of action.",
+    "The word \"decide\" comes from the Latin decidere, which means \"to cut off.\" When you make a decision, you're cutting off the other possible avenues that you could explore, leaving only the path you're committing to."
+  ],
+  "diagnostic_questions": [
+    "Are you resisting making a clear choice to take a certain action?",
+    "Where is the resistance coming from, and how can you come to a clear decision quickly, based on available information?"
+  ],
+  "system_dependencies": [
+    "Priming",
+    "Five-Fold Why",
+    "Hedonic Treadmill"
+  ]
+}

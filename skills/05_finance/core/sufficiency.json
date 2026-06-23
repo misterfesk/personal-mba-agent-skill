@@ -1,0 +1,21 @@
+{
+  "concept_title": "Sufficiency",
+  "core_definition": "Financial Sufficiency is the point where a business is bringing enough profit that people find it worthwhile to keep going for the foreseeable future. If you reach the point of financial sufficiency, you are successful, regardless of how much money you make.",
+  "underlying_mechanism": "Business is not necessarily about maximizing profits. Profits are important, but they're a means to an end: creating value, paying expenses, compensating the people who run the business, and buying what you need or want. Money is a tool, and the usefulness of that tool depends on what you intend to do with it. Paul Graham calls this 'ramen profitable' — being profitable enough to pay your rent, keep the utilities running, and buy inexpensive food. You can track financial sufficiency using Target Monthly Revenue (TMR). As long as you bring in more than your TMR, you're sufficient. The more quickly you can reach the point of Sufficiency, the better the chance your business will survive and thrive.",
+  "concrete_examples": [
+    "The Fisherman parable: An executive tries to convince a fisherman to scale his business over 15-25 years to make millions, only to realize the fisherman already has the lifestyle the executive describes as the endpoint.",
+    "'Ramen profitable' — being profitable enough to pay rent, utilities, and buy inexpensive food like ramen noodles while building your venture.",
+    "A business spending millions on payroll, office space, and expensive systems needs much more revenue to maintain sufficiency than a lean operation."
+  ],
+  "diagnostic_questions": [
+    "What is your point of financial sufficiency? Have you reached it yet?",
+    "How could you reduce the time it'd take to be sufficient?"
+  ],
+  "system_dependencies": [
+    "Profit — the incoming surplus that determines sufficiency",
+    "Revenue — money coming in",
+    "Expenses — money going out (payroll, rent, utilities, etc.)",
+    "Target Monthly Revenue (TMR) — the metric used to track sufficiency",
+    "Owners/Employees — the people who must find the venture worthwhile"
+  ]
+}

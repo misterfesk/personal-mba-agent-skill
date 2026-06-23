@@ -1,0 +1,24 @@
+{
+  "concept_title": "The 5 Parts of Every Business",
+  "core_definition": "A business is a repeatable process that (1) creates and delivers something of value, (2) that other people want or need, (3) at a price they're willing to pay, (4) in a way that satisfies the customer's needs and expectations, (5) so that the business brings in sufficient profit to make it worthwhile for the owners to continue operation.",
+  "underlying_mechanism": "Five interdependent processes, each flowing into the next: Value Creation (discovering what people need/want, then creating it) \u2192 Marketing (attracting attention and building demand) \u2192 Sales (turning prospects into paying customers) \u2192 Value Delivery (giving customers what was promised and ensuring satisfaction) \u2192 Finance (bringing in enough money to sustain operations). Take away any one of these five, and it's not a business. A venture without value creation is a hobby; without marketing is a flop; without sales is a non-profit; without value delivery is a scam; without sufficient finance will inevitably close.",
+  "concrete_examples": [
+    "A venture that doesn't create value for others = hobby",
+    "A venture that doesn't attract attention = flop",
+    "A venture that doesn't sell the value it creates = non-profit",
+    "A venture that doesn't deliver what it promises = scam",
+    "A venture that doesn't bring in enough money = inevitably closes"
+  ],
+  "diagnostic_questions": [
+    "Think of the business you're working on: what are the five core processes?",
+    "Can you describe or diagram them in detail?",
+    "How do they fit together?"
+  ],
+  "system_dependencies": [
+    "Value Creation",
+    "Marketing",
+    "Sales",
+    "Value Delivery",
+    "Finance"
+  ]
+}

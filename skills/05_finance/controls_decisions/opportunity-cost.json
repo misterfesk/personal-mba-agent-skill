@@ -1,0 +1,19 @@
+{
+  "concept_title": "Opportunity Cost",
+  "core_definition": "Opportunity Cost is the value you're giving up when you make a decision. Whenever you invest time, energy or resources in something, you are implicitly choosing not to invest it in something else. Paying attention to what you're giving up helps you evaluate past actions and make better future decisions.",
+  "underlying_mechanism": "Opportunity Cost is the value you're giving up by making a Decision. Whenever you invest time, energy, or resources, you're implicitly choosing not to invest that time, energy, and resources in any other way. Opportunity Cost is important because it's hidden — humans have a hard time paying attention to what's not present (Absence Blindness).",
+  "concrete_examples": [
+    "Let's say you decide to quit your $50,000/year job and start a business. Starting the business will have costs of its own, but it will also cost you the $50,000 you would have made had you stayed at your job.",
+    "If you're working for $30,000/year and have the option to move to $200,000/year for the same work, why would you stay? If your customers can spend $20 to get something you're charging $200 for, why would they buy from you?"
+  ],
+  "diagnostic_questions": [
+    "What am I giving up by choosing this option?",
+    "What else could I do with this time, energy, or resources that would create more value?"
+  ],
+  "system_dependencies": [
+    "Decision — the act of choosing between alternatives",
+    "Absence Blindness — the difficulty of paying attention to what is not present",
+    "Time Value of Money — comparing the value of money received at different times",
+    "Tradeoffs — the fundamental nature of choice"
+  ]
+}

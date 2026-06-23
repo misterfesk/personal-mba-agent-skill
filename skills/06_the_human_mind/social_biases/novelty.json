@@ -1,0 +1,17 @@
+{
+  "concept_title": "Novelty",
+  "core_definition": "_Novelty_ is the presence of new sensory data. Novelty is critical if you want to attract and maintain attention over a long period of time. Even the most Remarkable object gets boring over time. Human attention needs novelty to sustain itself.",
+  "underlying_mechanism": "Norman Mackworth studied radar operators during WWII. He created the \"Mackworth Clock\" that randomly skipped a second. After 10 minutes, attention quality dropped dramatically. Maximum sustained attention was 30 minutes.",
+  "concrete_examples": [
+    "Novelty - the presence of new sensory data - is critical for maintaining attention. Games and the Internet hold attention because of novelty. John Medina plans classes in 10-minute modules with hooks."
+  ],
+  "diagnostic_questions": [
+    "Are you offering something new on a regular basis to maintain attention?",
+    "What can you do to keep people from getting bored with what you offer?"
+  ],
+  "system_dependencies": [
+    "pattern-matching",
+    "mental-simulation",
+    "cognitive-scope-limitation"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "concept_title": "Intermediation and Disintermediation",
+  "core_definition": "Intermediation involves adding a party between a buyer and seller. Disintermediation involves removing a party between a buyer and seller.",
+  "underlying_mechanism": "Another way of thinking about value creation involves a simple question: how much help would your Probable Purchaser find useful? Intermediation is useful in complex situations where the purchaser benefits from guidance and help from experts. You'll often find intermediaries in areas where there are a lot of options to choose from — like Retailers who decide which items to stock. They're also common in complex negotiations and purchases, like business brokerages who help entrepreneurs put a price on their current business operations, then help them find potential acquiring companies willing to pay what their business is worth. In most cases, the intermediary also acts as a Buffer between the parties, which can shield them from unnecessary pressure or uncomfortable situations. The opposite of Intermediation is Disintermediation: removing unnecessary parties to a Transaction in favor of direct contact between the buyer and seller. Before the internet, most manufacturers had to deal with retailers if they wanted to sell their goods, since mass advertising and distribution opportunities were expensive and limited. The internet allowed manufacturers to attract the Attention of potential customers, complete purchases, and deliver their goods direct to their consumers: no retailer required. As a result, more Product and Service companies can exist in a profitable and sustainable way: the margins that would otherwise be captured by an intermediary can be redirected toward lower prices, targeted advertising, product development, or Profit. Opportunities exist at both ends of the spectrum.",
+  "concrete_examples": [
+    "Residential real estate agents assist in the search, purchase decision, and closing process, and home buyers are often happy to work with someone who knows what they're doing.",
+    "Business brokerages who help entrepreneurs put a price on their current business operations, then help them find potential acquiring companies willing to pay what their business is worth.",
+    "Before the internet, most manufacturers had to deal with retailers if they wanted to sell their goods, since mass advertising and distribution opportunities were expensive and limited.",
+    "The internet allowed manufacturers to attract the Attention of potential customers, complete purchases, and deliver their goods direct to their consumers: no retailer required."
+  ],
+  "diagnostic_questions": [
+    "How much help would your Probable Purchaser find useful?",
+    "Would your potential customers benefit from more help, or less?"
+  ],
+  "system_dependencies": []
+}

@@ -1,0 +1,15 @@
+{
+  "concept_title": "Autocatalysis",
+  "core_definition": "_Autocatalysis_ is a reaction whose output produces the raw materials necessary for an identical reaction. An autocatalyzing system will produce the inputs needed for the next cycle as a by-product of the previous cycle. This results in a positive, self-reinforcing Feedback Loop. Example: money spent on direct marketing that brings in more revenue, which the company spends on more direct marketing. If your system has an autocatalyzing element, it'll grow more quickly.",
+  "underlying_mechanism": "Autocatalysis comes from chemistry: a reaction whose output produces the raw materials necessary for an identical reaction.",
+  "concrete_examples": [
+    "Television advertising in the 1950s-1990s is an excellent example. Companies could spend $1 in advertising and get $2 or more in return. That $2 re-invested became $4, which became $8, etc.",
+    "Autocatalysis doesn't always have to be money: \"network effects\" and \"viral loops\" are also examples. Every time someone signs up for Facebook, they'll naturally invite more users.",
+    "If your business includes some autocatalyzing element, it'll grow more quickly than you expect."
+  ],
+  "diagnostic_questions": [
+    "How can you build an autocatalyzing loop into your business structure?",
+    "What can you do to ensure every new customer makes it easier to attract more customers?"
+  ],
+  "system_dependencies": []
+}

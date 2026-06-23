@@ -1,0 +1,21 @@
+{
+  "concept_title": "3 Dimensions of Negotiation",
+  "core_definition": "The 3 Dimensions of Negotiation are setup, structure, and discussion. Setup involves setting a stage for a positive outcome of the negotiation. Structure is the terms of the proposal. Discussion is actually presenting the offer to the other party.",
+  "underlying_mechanism": "Most people think of negotiation as sitting down across from the other party and presenting offers and counteroffers. But that's the last phase of the process; the other two happen well before you ever sit down at the negotiating table.\n\nThe Three Dimensions of Negotiation are setup, structure, and discussion.\n\n1. Setup: The first phase of every negotiation. Setting the stage for a satisfying outcome. The more you can stack the odds in your favor before you start negotiating, the better the deal you'll be able to strike. Key questions: Who is involved? Who are you negotiating with? What are you proposing? What's the setting? What are all of the Environmental factors around the deal? Setup is the negotiation equivalent of Guiding Structure.\n\n2. Structure: The terms of the proposal. In this phase, you put together your draft proposal in a way they're likely to appreciate and accept. Key questions: What exactly will you propose? What are the primary benefits? What is the other party's Next Best Alternative? How will you overcome objections and Barriers to Purchase? Are there Trade-offs or concessions you're willing to make?\n\n3. Discussion: Actually presenting the offer to the other party. The end result of every round of discussion is either (1) 'Yes, we have a deal on these terms,' (2) 'We don't have a deal quite yet—here's a counteroffer,' or (3) 'No, we don't have a deal—there's clearly no Common Ground.' Discussion continues until a final agreement is reached or the parties decide to quit negotiating.",
+  "concrete_examples": [
+    "Example — Setup: By thinking about the setup, you can make sure you're negotiating with the right person—the person who has the Power to give you what you want. Research is what gives this dimension of negotiation its power—the more knowledge you gain about your negotiating partner during this phase, the more power you have in the entire negotiation, so do your homework before presenting an offer.",
+    "Example — Structure: If you're expecting the other party to balk at the price, for instance, you can prepare arguments to overcome the objection, lower-cost options that provide less value, or alternative offers that would better fit their needs.",
+    "Example — Discussion: Sometimes the discussion happens the way you see it in the movies: in a mahogany-walled boardroom, across the table, toe-to-toe with the CEO. Sometimes, it happens over the phone or over e-mail."
+  ],
+  "diagnostic_questions": [
+    "Have you thought through the set-up of your deal?",
+    "How will you structure and frame your proposal?",
+    "What's your plan walking into the discussion phase?",
+    "How can you prepare as thoroughly for this negotiation as possible, given your available time?"
+  ],
+  "system_dependencies": [
+    "3 Universal Currencies",
+    "Buffer",
+    "Pricing Uncertainty Principle"
+  ]
+}

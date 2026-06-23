@@ -1,0 +1,18 @@
+{
+  "concept_title": "Five-Fold Why Technique",
+  "core_definition": "The 'Five-Fold Why' Technique?",
+  "underlying_mechanism": "The 'Five-Fold Why'\n\nVery often, we're not consciously aware of why we want what we want. Conducting a \"root cause analysis\" is a useful way to discover the motivations behind our desires.\n\nThe Five-Fold Why is a technique to help you discover what you actually want. Instead of taking your desires at face value, examining the root cause of what you want can help you define your core desires more accurately.",
+  "concrete_examples": [
+    "Why don't you want to be stressed about money? So I don't feel anxious.",
+    "Why do I want a million dollars? Because I don't want to be stressed about money."
+  ],
+  "diagnostic_questions": [
+    "Look at your current goals - are they ends in themselves, or could there be deeper reasons behind your desires?",
+    "How can you use the Five-Fold Why to discover the root causes behind your goals?"
+  ],
+  "system_dependencies": [
+    "Decision",
+    "Five-Fold How",
+    "Priming"
+  ]
+}

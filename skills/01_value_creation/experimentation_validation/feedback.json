@@ -1,0 +1,15 @@
+{
+  "concept_title": "Feedback",
+  "core_definition": "Feedback helps you understand how well your offering is meeting your potential customers' needs before development is complete, which allows you to make changes before you start selling.",
+  "underlying_mechanism": "Getting useful Feedback from your potential customers is the core of the Iteration Process. Useful feedback from real potential customers helps you understand how well your offering is meeting your potential customer's needs before development is complete, which allows you to make any necessary changes before you start selling. Tips to maximize the value of feedback: (1) Get feedback from real potential customers instead of friends and family — your inner circle typically wants you to succeed and may unintentionally sugarcoat their feedback. (2) Ask open-ended questions — when collecting feedback, you should be listening more than you talk. (3) Steady yourself and keep calm — asking for genuine feedback requires thick skin. (4) Take what you hear with a grain of salt — even the most discouraging feedback contains crucial information. The worst response you can get isn't emphatic dislike: it's total apathy. (5) Give potential customers the opportunity to pre-order — one of the most important pieces of feedback you can receive is the other person's willingness to actually purchase what you're creating. If no one is willing to pre-order, you know you have more work to do — by asking why they're not willing to purchase right now, you'll discover their major Barriers to Purchase.",
+  "concrete_examples": [],
+  "diagnostic_questions": [
+    "Where can you find potential customers to ask for feedback? What will you ask them?",
+    "How can you pre-test their willingness to purchase the offering when it's ready?"
+  ],
+  "system_dependencies": [
+    "Iteration Velocity",
+    "Alternatives",
+    "Shadow Testing"
+  ]
+}

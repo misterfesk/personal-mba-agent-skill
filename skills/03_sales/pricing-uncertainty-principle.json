@@ -1,0 +1,21 @@
+{
+  "concept_title": "Pricing Uncertainty Principle",
+  "core_definition": "The Pricing Uncertainty Principle states that all prices are arbitrary and malleable. Pricing is an executive decision. You can charge whatever you want!",
+  "underlying_mechanism": "The key is being able to support the asking price for a customer to accept it. You must be able to provide a Reason Why the price is worth paying. In general, people prefer to pay as little as possible for what they want (with some exceptions, discussed in Social Signals). The Pricing Uncertainty Principle has an important corollary: you must be able to support your asking price before a customer will accept it. Auctions are an example of the Pricing Uncertainty Principle at work — prices change constantly, rising in proportion to how many people are interested and how much they're each willing to spend.",
+  "concrete_examples": [
+    "You could try to sell a small rock for $350 million dollars. If that rock is the Hope Diamond — a 45.5 carat deep-blue diamond with a long and distinguished history — you could support that price.",
+    "If the Smithsonian decided to sell the Hope Diamond, they could easily set an asking price of $1 billion.",
+    "The most expensive diamond ever sold was the rough 507.5 carat Cullinan Heritage diamond, which went for $35.3 million dollars at auction."
+  ],
+  "diagnostic_questions": [
+    "How are you currently deciding to set your prices?",
+    "How are you supporting that price?"
+  ],
+  "system_dependencies": [
+    "Common Ground",
+    "Four Pricing Methods",
+    "Reciprocation",
+    "Reason Why",
+    "Social Signals"
+  ]
+}

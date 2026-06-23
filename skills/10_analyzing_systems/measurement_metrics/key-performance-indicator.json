@@ -1,0 +1,22 @@
+{
+  "concept_title": "Key Performance Indicator (KPI)",
+  "core_definition": "Key Performance Indicators (KPIs) are measurements of the critical parts of a system. Not all Measurements are equally important\u2014paying attention to critical measurements can help you improve your business system.",
+  "underlying_mechanism": "Some measurements are more important than others. Measurements that don't help you make improvements to your system are worse than worthless\u2014they're a waste of limited attention and energy. Typical business KPIs relate directly to the 5 Core Business Processes or Throughput. Limit yourself to only 3-5 KPIs per system to avoid drowning in data.",
+  "concrete_examples": [
+    "Revenue alone is not a KPI\u2014it matters only as a component of profit. As Theo Paphitis said: 'Profit is sanity. Turnover is vanity.'",
+    "Measuring programmer output in 'lines of code' is a poor KPI\u2014a talented programmer can improve a program by removing thousands of lines.",
+    "Value-Creation KPI: how quickly is the system creating value? Sales KPI: how many prospects become paying customers?"
+  ],
+  "diagnostic_questions": [
+    "What are the key components of the system you're analyzing? How can you measure them?",
+    "Of those measurements, what is the set of 3-5 KPIs that will give you the most important information you need to know about how the system is operating?"
+  ],
+  "system_dependencies": [
+    "Measurement",
+    "Cognitive Scope Limitation",
+    "Incentive-Caused Bias",
+    "5 Parts of Every Business",
+    "Throughput",
+    "Garbage In Garbage Out"
+  ]
+}

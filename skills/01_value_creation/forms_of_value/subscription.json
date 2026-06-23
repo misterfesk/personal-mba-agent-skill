@@ -1,0 +1,18 @@
+{
+  "concept_title": "Subscription",
+  "core_definition": "A Subscription provides predefined benefits on an ongoing basis in exchange for a recurring fee. The key distinctions from other forms: expectation of additional future value, and fees collected until cancellation. Attractiveness comes from predictable revenue.",
+  "underlying_mechanism": "To create a successful subscription: (1) Provide significant value to each subscriber on a regular basis; (2) Build a subscriber base and continually attract new subscribers to compensate for attrition; (3) Bill customers on a recurring basis; (4) Retain each subscriber as long as possible. Subscriptions provide more predictable revenue \u2014 instead of reselling to existing customers every day, subscriptions build a steady base of loyal customers over time, ensuring a certain level of revenue each billing period. Key: keep customer attrition as low as possible by keeping customers happy. Any attrition can be overcome by signing up more customers.",
+  "concrete_examples": [
+    "Cable/satellite TV: service continues as long as payments are made \u2014 no need to call monthly to buy another 30 days",
+    "Netflix, gym memberships, SaaS products"
+  ],
+  "diagnostic_questions": [
+    "Does delivering value as a subscription / continuity program make sense for your business idea?",
+    "If so, what do you need to plan for to make it successful?"
+  ],
+  "system_dependencies": [
+    "Resale",
+    "Lease",
+    "12 Standard Forms of Value"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "concept_title": "Fail-Safe",
+  "core_definition": "A Fail-Safe is a backup system designed to prevent or allow recovery from a primary system failure. Fail-safes must be developed before they are needed.",
+  "underlying_mechanism": "Fail-safes are not efficient in the sense that you're investing in a system you hope to never use. But by the time you need one, it's too late to develop it. Separate the fail-safe from the primary system as much as possible\u2014interdependent fail-safes introduce additional risks. Eliminate single points of failure.",
+  "concrete_examples": [
+    "A backup generator that automatically kicks in when primary electricity fails, with enough fuel to run for a week.",
+    "Actors in Broadway shows have understudies and 'swing' actors ready for any role.",
+    "External hard drives for computer data backup, with off-site storage for disasters.",
+    "Airplane cabin pressure failure systems that automatically deploy oxygen masks."
+  ],
+  "diagnostic_questions": [
+    "Have you developed fail-safes you can rely on if critical systems fail?",
+    "Are your backups reliable, and accessible if you need them?"
+  ],
+  "system_dependencies": [
+    "Resilience",
+    "Stress Testing",
+    "Cessation",
+    "Insurance",
+    "Automation",
+    "Interdependence"
+  ]
+}

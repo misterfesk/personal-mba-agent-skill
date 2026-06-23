@@ -1,0 +1,12 @@
+{
+  "concept_title": "Externality",
+  "core_definition": "Externalities are side effects of a primary process that affects parties beyond the primary beneficiaries or decision makers.",
+  "underlying_mechanism": "Between 1868 and 1969, the Cuyahoga River caught fire on at least thirteen separate occasions. The root cause: pollution from petrochemicals, sewage, and manufacturing by-products.",
+  "concrete_examples": [
+    "The technical term is _Externality_: a side effect of a primary process that affects parties beyond the primary beneficiaries or decision makers. The companies responsible shifted the cost of waste disposal to society at large.",
+    "Pollution isn't the only negative Externality. Many businesses collect Personally Identifiable Information (PII). If hackers gain access, it creates issues for customers - an Externality of data collection.",
+    "Some Externalities are positive. Communications technology like the internet: each additional user makes the network more valuable."
+  ],
+  "diagnostic_questions": [],
+  "system_dependencies": []
+}

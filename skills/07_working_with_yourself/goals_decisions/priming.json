@@ -1,0 +1,17 @@
+{
+  "concept_title": "Priming",
+  "core_definition": "Priming is a method of consciously programming your brain to alert you when particular information is present in your environment.",
+  "underlying_mechanism": "'Priming'\n\nHave you ever been interested in a particular type of car, only to start noticing them everywhere? I certainly have-it feels like someone suddenly unloaded hundreds of the exact make and model of the car you like all over the highway.\n\nThat's not true, of course-the universe isn't playing tricks on you. The cars were always there; you just never noticed them before.",
+  "concrete_examples": [
+    "Jotting down a few notes before picking up the book is helpful in reinforcing exactly what you're looking to find."
+  ],
+  "diagnostic_questions": [
+    "What are you looking for right now?",
+    "How can you take advantage of priming techniques to enhance your ability to learn quickly and capitalize on unexpected opportunities?"
+  ],
+  "system_dependencies": [
+    "Habits",
+    "Decision",
+    "Five-Fold How"
+  ]
+}

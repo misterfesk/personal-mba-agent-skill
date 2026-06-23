@@ -1,0 +1,24 @@
+{
+  "concept_title": "Multiplication",
+  "chapter": "04_value_delivery",
+  "url": "https://personalmba.com/multiplication/",
+  "core_definition": "Multiplication is duplication for an entire process or system. By creating identical business systems based on a proven model, a business can deliver value to more customers beyond the upper limit of a single system.",
+  "underlying_mechanism": "There is an upper bound on what a single business system can produce. Multiplication scales by replicating entire systems (stores, distribution centers, franchises) rather than just individual products. The easier it is to multiply the business system, the more value can ultimately be delivered.",
+  "concrete_examples": [
+    "McDonald's: Began as a single restaurant in California; multiplied by duplicating entire stores worldwide.",
+    "Starbucks: Began as a single coffee shop in Seattle; multiplied into thousands of locations globally.",
+    "Walmart: Starting from one store in Arkansas, multiplied by building interconnected systems of stores and distribution centers across the US and globally.",
+    "Franchising model: Opening a franchise multiplies a proven business model instead of reinventing from scratch."
+  ],
+  "diagnostic_questions": [
+    "Can your business multiply as well as duplicate?",
+    "How could you take advantage of multiplication to serve more customers?"
+  ],
+  "system_dependencies": [
+    "Duplication",
+    "Scale",
+    "Expectation Effect",
+    "Systemization",
+    "Standard Operating Procedure"
+  ]
+}

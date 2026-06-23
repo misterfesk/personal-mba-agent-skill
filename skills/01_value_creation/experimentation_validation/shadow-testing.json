@@ -1,0 +1,17 @@
+{
+  "concept_title": "Shadow Testing",
+  "core_definition": "Shadow Testing means selling an offer before it actually exists (you have to be upfront with your customers that the offering is still in development). Shadow Testing allows you to get critical feedback: whether or not people are willing to buy your offering.",
+  "underlying_mechanism": "The best way to validate the truth of your Critical Assumptions is to test them directly, but going through the entire process of starting the business is needlessly risky and expensive. Shadow Testing is the process of selling an offering before it actually exists. As long as you're completely up-front with your potential customers that the offering is still in development, shadow testing is a very useful strategy to actually test your CAs with real customers quickly and inexpensively. Real paying customers are always different than hypothetical customers. Shadow Testing allows you to get a critical piece of customer feedback you can get in no other way: whether or not people will actually pay for what you're developing. Your objective should be to start gathering data from real paying customers as soon as possible.",
+  "concrete_examples": [
+    "FitBit (founded by Eric Friedman and James Park, September 2008): The same day they announced the FitBit idea, they started allowing customers to pre-order based on nothing but a description and a few renderings. The system collected names, addresses, and verified credit card numbers, but no charges were processed until the product was ready to ship. Orders started rolling in, and one month later investors had the confidence to pony up $2 million dollars to make the FitBit a reality. A year later, the first real FitBit was shipped to customers."
+  ],
+  "diagnostic_questions": [
+    "How can you test the accuracy of your critical assumptions quickly and inexpensively, before you commit to moving forward?",
+    "What can you test before creating your entire offering?"
+  ],
+  "system_dependencies": [
+    "Critical Assumptions",
+    "Minimum Viable Offer",
+    "10 Ways To Evaluate A Market"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "concept_title": "Alternatives",
+  "core_definition": "As you develop your offer, you have to choose between the competing Alternatives. You should appreciate the Alternatives your customers face to decide what to include and what to leave out.",
+  "underlying_mechanism": "As you develop your offering, you can't avoid making choices between competing Alternatives. Should you add a particular feature, or not? Should you optimize for market A, market B, or attempt to please both? If you invest more in the offering, will your customers be willing to pay more to defray the expense? Examining the possible Alternatives and considering the customer's perspective results in better choices. As you make decisions about what to include and what to leave out, it's essential to appreciate the Alternatives that your potential customers face when they decide whether or not to purchase your offering. Once you're aware of the options, you can examine the combinations and permutations of those alternatives to present an attractive offer.",
+  "concrete_examples": [
+    "It's Friday night. If you go to the neighborhood diner, you'll have access to a large variety of decent food at a reasonable price. If you go to a swanky hot spot, you'll be treated to attractive decor and sophisticated cuisine with a heftier tab. You won't patronize both on the same evening — it's an either/or decision."
+  ],
+  "diagnostic_questions": [
+    "What alternatives are you facing right now as you develop your offering?",
+    "What choices are your customers facing when they decide whether or not to patronize your business?"
+  ],
+  "system_dependencies": [
+    "Feedback",
+    "Trade-offs",
+    "Shadow Testing"
+  ]
+}

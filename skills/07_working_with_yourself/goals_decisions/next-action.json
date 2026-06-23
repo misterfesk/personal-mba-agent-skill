@@ -1,0 +1,18 @@
+{
+  "concept_title": "Next Action",
+  "core_definition": "A 'Next Action'?",
+  "underlying_mechanism": "'Next Actions'\n\nOften, what we want to achieve can't be done in a single sitting.\n\nProjects are goals that take more than one action to complete, and the larger the project is, the more difficult it is to anticipate all of the actions that must be done. Climbing Mt. Everest is a project-one fraught with complexity and Uncertainty.",
+  "concrete_examples": [
+    "Often, what we want to achieve can't be done in a single sitting.",
+    "Projects are goals that take more than one action to complete, and the larger the project is, the more difficult it is to anticipate all of the actions that must be done. Climbing Mt. Everest is a project-one fraught with complexity and Uncertainty."
+  ],
+  "diagnostic_questions": [
+    "Make a list - what projects are you currently working on?",
+    "For every project on your list, what's the very next action you could take right now that would move the project forward?"
+  ],
+  "system_dependencies": [
+    "Five-Fold How",
+    "Externalization",
+    "Mystique"
+  ]
+}

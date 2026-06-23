@@ -1,0 +1,22 @@
+{
+  "concept_title": "Cessation",
+  "core_definition": "Cessation refers to the conscious choice to stop doing something that's counterproductive. Doing nothing may be the best path in many cases.",
+  "underlying_mechanism": "Due to Absence Blindness, we're predisposed to attempt to improve a system by doing something\u2014it 'feels wrong' to do nothing. But doing nothing is often more effective than doing something. Cessation takes guts\u2014it's often unpopular, even when it's the right solution.",
+  "concrete_examples": [
+    "Masanobu Fukuoka's natural farming: mostly letting nature take its course, intervening as little as possible, while other farms used chemicals and machinery. His fields were among the most productive.",
+    "Firing customers, quitting a job, discontinuing a product, or pulling out of an unviable market are tough decisions that put you in a better long-term position.",
+    "Government intervention in pricing bubbles often causes worse bubbles later\u2014doing nothing may be the better response."
+  ],
+  "diagnostic_questions": [
+    "Are you actually causing some of the problems you're experiencing by trying to do too much?",
+    "What could you stop doing to make things better?"
+  ],
+  "system_dependencies": [
+    "Checklist",
+    "Resilience",
+    "Diminishing Returns",
+    "Absence Blindness",
+    "Intervention Bias",
+    "Second-Order Effects"
+  ]
+}
